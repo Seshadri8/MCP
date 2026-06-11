@@ -1,0 +1,2068 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "Shortcuts menu" [ref=e3]:
+      - heading "Skip to" [level=2] [ref=e4]
+      - list "Skip to" [ref=e5]:
+        - listitem [ref=e6]:
+          - link "main content" [ref=e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=e8]:
+          - link "About this item" [ref=e9] [cursor=pointer]:
+            - /url: "#featurebullets_feature_div"
+        - listitem [ref=e10]:
+          - link "Buying options" [ref=e11] [cursor=pointer]:
+            - /url: "#buybox"
+        - listitem [ref=e12]:
+          - link "Videos" [ref=e13] [cursor=pointer]:
+            - /url: "#va-related-videos-widget_feature_div"
+        - listitem [ref=e14]:
+          - link "Reviews" [ref=e15] [cursor=pointer]:
+            - /url: "#customerReviews"
+      - separator [ref=e16]
+      - heading "Keyboard shortcuts" [level=2] [ref=e17]
+      - list "Keyboard shortcuts" [ref=e18]:
+        - listitem [ref=e19]:
+          - link "Search, alt, forward slash" [ref=e20] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e21]:
+              - generic [ref=e22]: Search
+              - generic [ref=e23]:
+                - generic [ref=e24]: alt
+                - generic [ref=e25]: +
+                - generic [ref=e26]: /
+        - listitem [ref=e27]:
+          - link "Cart, shift, alt, c" [ref=e28] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e29]:
+              - generic [ref=e30]: Cart
+              - generic [ref=e31]:
+                - generic [ref=e32]: shift
+                - generic [ref=e33]: +
+                - generic [ref=e34]: alt
+                - generic [ref=e35]: +
+                - generic [ref=e36]: C
+        - listitem [ref=e37]:
+          - link "Home, shift, alt, h" [ref=e38] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e39]:
+              - generic [ref=e40]: Home
+              - generic [ref=e41]:
+                - generic [ref=e42]: shift
+                - generic [ref=e43]: +
+                - generic [ref=e44]: alt
+                - generic [ref=e45]: +
+                - generic [ref=e46]: H
+        - listitem [ref=e47]:
+          - link "Your orders, shift, alt, o" [ref=e48] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [ref=e49]:
+              - generic [ref=e50]: Orders
+              - generic [ref=e51]:
+                - generic [ref=e52]: shift
+                - generic [ref=e53]: +
+                - generic [ref=e54]: alt
+                - generic [ref=e55]: +
+                - generic [ref=e56]: O
+        - listitem [ref=e57]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=e58] [cursor=pointer]:
+            - generic [ref=e59]:
+              - generic [ref=e60]: Show/Hide shortcuts
+              - generic [ref=e61]:
+                - generic [ref=e62]: shift
+                - generic [ref=e63]: +
+                - generic [ref=e64]: alt
+                - generic [ref=e65]: +
+                - generic [ref=e66]: Z
+      - generic [ref=e72]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=e73]:
+      - navigation "Primary" [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - link "Amazon" [ref=e78] [cursor=pointer]:
+              - /url: /ref=nav_logo
+            - button "Deliver to India" [ref=e81] [cursor=pointer]:
+              - generic [ref=e83]:
+                - generic [ref=e84]: Deliver to
+                - generic [ref=e85]: India
+          - search [ref=e88]:
+            - generic [ref=e91]:
+              - generic [ref=e93]: All
+              - combobox "Select the department you want to search in" [ref=e95] [cursor=pointer]:
+                - option "All Departments" [selected]
+                - option "Arts & Crafts"
+                - option "Automotive"
+                - option "Baby"
+                - option "Beauty & Personal Care"
+                - option "Books"
+                - option "Boys' Fashion"
+                - option "Computers"
+                - option "Deals"
+                - option "Digital Music"
+                - option "Electronics"
+                - option "Girls' Fashion"
+                - option "Health & Household"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Kindle Store"
+                - option "Luggage"
+                - option "Men's Fashion"
+                - option "Movies & TV"
+                - option "Music, CDs & Vinyl"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Software"
+                - option "Sports & Outdoors"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Video Games"
+                - option "Women's Fashion"
+            - searchbox "Search Amazon" [ref=e98]: iphone 15
+            - generic "Go" [ref=e101] [cursor=pointer]:
+              - button "Go" [ref=e102]
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=e106] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+                - generic [ref=e109]:
+                  - img "United States" [ref=e110]
+                  - generic [ref=e111]: EN
+              - button "Expand to Change Language or Country" [ref=e112] [cursor=pointer]
+            - generic [ref=e113]:
+              - link "Hello, sign in Account & Lists" [ref=e114] [cursor=pointer]:
+                - /url: https://www.amazon.com/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2FApple-iPhone-15-128GB-Black%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dnav_ya_signin%3Fdib%3DeyJ2IjoiMSJ9.etxCJ_IZKch5tK5629ioGbHPfW__b15z5maDaCTdrmm-PvJmF4Bn99Cp1OhJKoivPOfyCAOfDo72Icp-z_Opy7eGQOTaGx24ULPhCsgcTLkkf0fvPZs3gIdZXO2IGXeTgV0f9mFRzutJ8EfPcHGIwocjLKIqnTbGbDzbztuRMHUWL1fIDa9vUWe6tcpaEiX7l8Kw8Flhn-hJ_Rb6Enq2hQyBcVgc99BIJiUpLxFKrng.v_JemYdAx1d-QEY1dcdgr1d-Xhp1D-b2kWALUl6RjrY%26dib_tag%3Dse%26keywords%3Diphone%2B15%26qid%3D1774195269%26sr%3D8-1&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=e116]: Hello, sign in
+                - generic [ref=e117]: Account & Lists
+              - button "Expand Account and Lists" [ref=e118] [cursor=pointer]
+            - link "Returns & Orders" [ref=e119] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=e120]: Returns
+              - generic [ref=e121]: "& Orders"
+            - link "0 items in cart" [ref=e122] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [ref=e124]: "0"
+              - generic [ref=e127]: Cart
+        - alertdialog "International Shopping Transition Alert" [ref=e128]:
+          - generic [ref=e129]:
+            - generic [ref=e133]:
+              - text: We're showing you items that ship to
+              - strong [ref=e134]: India
+              - text: . To see items that ship to a different country, change your delivery address.
+            - generic [ref=e135]:
+              - generic [ref=e137] [cursor=pointer]:
+                - button "Dismiss" [ref=e138]
+                - generic [ref=e139]: Dismiss
+              - generic [ref=e141] [cursor=pointer]:
+                - button "Change Address" [ref=e142]
+                - generic [ref=e143]: Change Address
+        - generic [ref=e144]:
+          - button "Open All Categories Menu" [ref=e146] [cursor=pointer]:
+            - generic [ref=e148]: All
+          - list [ref=e152]:
+            - listitem [ref=e153]:
+              - link "Today's Deals" [ref=e155] [cursor=pointer]:
+                - /url: /gp/goldbox?ref_=nav_cs_gb
+            - listitem [ref=e156]:
+              - link "Gift Cards" [ref=e158] [cursor=pointer]:
+                - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+            - listitem [ref=e159]:
+              - link "Sell" [ref=e161] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+            - listitem [ref=e162]:
+              - link "Registry" [ref=e164] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+            - listitem [ref=e165]:
+              - link "Prime Video" [ref=e167] [cursor=pointer]:
+                - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+            - listitem [ref=e168]:
+              - link "Customer Service" [ref=e170] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+            - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=e171] [cursor=pointer]:
+              - /url: /gp/help/customer/accessibility
+              - text: Disability Customer Support
+        - dialog [ref=e174]
+    - main [ref=e177]:
+      - generic [ref=e178]:
+        - generic [ref=e181]:
+          - iframe [ref=e182]:
+            - generic [ref=f6e3]:
+              - generic [ref=f6e4]: Sponsored Ad. Brand logo. Product image. TCL 60 XE NXTPAPER 5G Cell Phone, AT&T, T-Mobile & Verizon Unlocked Android Smartphone, 8GB+128GB, 6.8" 120Hz Paper-Like Display, AI Features, 5010mAh Battery, Advanced Camera System, Space Blue 199.97 Shop now
+              - generic [ref=f6e5]:
+                - link "Sponsored Ad. Brand logo. Product image. TCL 60 XE NXTPAPER 5G Cell Phone, AT&T, T-Mobile & Verizon Unlocked Android Smartphone, 8GB+128GB, 6.8\" 120Hz Paper-Like Display, AI Features, 5010mAh Battery, Advanced Camera System, Space Blue 199.97 Shop now" [ref=f6e7] [cursor=pointer]:
+                  - /url: https://aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com/x/c/RFnF0pZz6OL5GHxQzKUEtBwAAAGdFkeIFQEAAAH0AQBvbm9fdHhuX2JpZDcgICBvbm9fdHhuX2ltcDIgICCmKkmX/clv1c_ek_QggHWLcTCSxHuumfx6aL8md2ZOM8ffmZLfqURO55vvjQhSVHz5FIpZVZP0ycaDHHATM91uF7ROt6S-VD-B4nj92HQroDfhP7a9fRu34dIyh3iehgB7eXxYShmFU1D8JaGIhPhmEIagN9QzMdl9gTesWxtb117i41K7j3e3zoHIVofIvHlBlxpdQ-ngEOOyN4NrF1fChPaZGb1s9B4y1uLmR1KK1et-J8gQYf3EmcG9etgwnmlbNDu9B9UHmNZp7ZrImsm4MyMBajW8wbj85j7yeqVK2_0IGHcWd-zZ4gLKiKmwY4rB3PaRlh295RUQXyCnMxHxd_cXHCwV3bbjUgpZyd3Zx86xmDJMxlrrmYAChr0k1DHkyXQyXsLrRsnuqXGPPzoNzkHJxKIYc9W443oR9aV6TeL8fRBTqPzVOdQ55Xzva7JZ50-Ez_1FPAt4J7ah48f98l_r67Yl4PH5AW3wCHa6Zr6lP3T9rL1EmLi7YWA-pjhynT6KldPQ3-22bVgDJr8YJutTzpyiXfLp6-1NaROwECVH8BZjoGR-YLuzWvllS4VY-BFMZI63H3Q77JBj7y71BVS7_CNUcptHOXHsPmL0A5A0mcvho-ztUjrvilFeHBUawiay5Z2PTaQPEShGSeJa8p_xr1AVA6JrsuDPrdq4xv6mDssGCCgJnjZVAIR2VvuIIHhfXU9QmHz0GI7sGGO7jjqIjvHxLX6oJ48E86-riGFrCLT5CYN1CRnXpnBO_ukM8hPPqeQuHx4cMH1XH1uC8xI7Fdf61xFksPho5V6FAVz97pPd1g7SWSz9pFvQDpgz-bZFHGlaOpdtoBqAyYfEELu5_q2qaQa7WL-nfihcgukHCdrytXKPehOKhPymUu-jeuxVKPqrgeolswfvTDmnllnQ04CBbk_nO0VRvgnd3U7BY8xR1SM_XX_4ojPNv6r5gw_z4dVXiNuf8Iu1xzi6uYkRhyKTS9TtbHGLlCE3thuTPoJJJCq5Od8P2puI1yjhq-vGf-qro8MvOJFR2FDFHgIZ0qJ6-e_j6RT_IGeNeGfx0FZ_sQ6QM89owXIAPeGvvQqj0t0GS2gnlUWzySlpVksSPOexWXyX65q-vULD-EG4zg/http://www.amazon.com/dp/B0GGGQDY9H/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pf_rd_p=ac089011-39e0-4727-8d57-b81a53d96ba8&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Xv1Rb&pd_rd_w=GZYlc&pd_rd_r=4b7fd7bc-276f-448a-934a-43309f9a7230&aref=MflrUqfYue
+                - generic [ref=f6e8]:
+                  - img [ref=f6e10]
+                  - img [ref=f6e16]
+              - generic [ref=f6e21]:
+                - img "Brand logo" [ref=f6e25]
+                - img "Product image" [ref=f6e29]
+                - generic [ref=f6e32]:
+                  - generic [ref=f6e33]:
+                    - generic [ref=f6e34]: Feels Like Paper, With Smart Performance
+                    - generic [ref=f6e35]: TCL 60 XE NXTPAPER 5G Cell Phone, AT&T, T-Mobile & Verizon Unlocked Android Smartphone, 8GB+128GB, 6.8" 120Hz Paper-Like Display, AI Features, 5010mAh Battery, Advanced Camera System, Space Blue
+                  - generic [ref=f6e36]:
+                    - generic [ref=f6e41]: Ends in 08:38
+                    - generic [ref=f6e43]:
+                      - generic [ref=f6e44]: $199.97
+                      - generic [ref=f6e45]:
+                        - generic [ref=f6e46]: $
+                        - generic [ref=f6e47]: "199"
+                        - generic [ref=f6e48]: .
+                        - generic [ref=f6e49]: "97"
+                      - generic [ref=f6e50]: List price was $249.99
+                      - generic [ref=f6e51]: $249.99
+                      - img [ref=f6e53]
+          - button "Leave feedback on Sponsored ad" [ref=e184] [cursor=pointer]:
+            - generic [ref=e185]: Sponsored
+        - list [ref=e191]:
+          - listitem [ref=e192]:
+            - link "Cell Phones & Accessories" [ref=e194] [cursor=pointer]:
+              - /url: /cell-phones-service-plans-accessories/b/ref=dp_bc_1?ie=UTF8&node=2335752011
+          - listitem [ref=e195]: ›
+          - listitem [ref=e196]:
+            - link "Cell Phones" [ref=e198] [cursor=pointer]:
+              - /url: /cell-phone-devices/b/ref=dp_bc_2?ie=UTF8&node=7072561011
+      - generic [ref=e199]:
+        - generic [ref=e200]:
+          - generic [ref=e205]:
+            - generic [ref=e206]: No featured offers available
+            - button "Learn more" [ref=e208] [cursor=pointer]: Learn more
+          - generic [ref=e217]:
+            - generic [ref=e218]:
+              - text: This item cannot be shipped to your selected delivery location. Please choose a different delivery location.
+              - button "Deliver to India" [ref=e220] [cursor=pointer]:
+                - generic [ref=e226]: Deliver to India
+            - separator [ref=e227]
+            - link "Add to List" [ref=e232] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Faw%2Fd%2FB0CMPMY9ZZ&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&
+        - generic [ref=e234]:
+          - generic [ref=e236]:
+            - button "Share" [ref=e237]:
+              - button "Share" [ref=e238] [cursor=pointer]
+            - generic [ref=e241]:
+              - radiogroup "Image thumbnails" [ref=e243]:
+                - listitem [ref=e244]:
+                  - radio [ref=e249] [cursor=pointer]
+                - listitem [ref=e251]:
+                  - radio [ref=e256] [cursor=pointer]
+                - listitem [ref=e258]:
+                  - radio [ref=e263] [cursor=pointer]
+                - listitem [ref=e265]:
+                  - radio [ref=e270] [cursor=pointer]
+                - listitem [ref=e272]:
+                  - radio [ref=e277] [cursor=pointer]
+              - generic [ref=e279]:
+                - generic [ref=e281]:
+                  - list
+                  - list [ref=e282]:
+                    - listitem [ref=e283] [cursor=pointer]:
+                      - button "Apple iPhone 15, 128GB, Black - Unlocked (Renewed)" [ref=e286]:
+                        - img "Apple iPhone 15, 128GB, Black - Unlocked (Renewed)" [ref=e287]
+                - link "Click to see full view" [ref=e291] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e293]:
+            - generic:
+              - button
+          - generic:
+            - link:
+              - generic:
+                - list
+        - generic [ref=e294]:
+          - heading "Apple iPhone 15, 128GB, Black - Unlocked (Renewed)" [level=1] [ref=e297]
+          - link "Visit the Amazon Renewed Store" [ref=e300] [cursor=pointer]:
+            - /url: /Amazon-Renewed/b/ref=bl_dp_s_web_12653393011?ie=UTF8&node=12653393011&field-lbr_brands_browse-bin=Amazon+Renewed
+          - generic [ref=e302]:
+            - generic "4.1 out of 5 stars" [ref=e304]:
+              - button "4.1 out of 5 stars" [ref=e306] [cursor=pointer]:
+                - text: "4.1"
+                - generic [ref=e308]: 4.1 out of 5 stars
+            - link "4,985 Reviews" [ref=e311] [cursor=pointer]:
+              - /url: "#averageCustomerReviewsAnchor"
+              - text: (4,985)
+          - separator [ref=e312]
+          - generic [ref=e316]: This item cannot be shipped to your selected delivery location. Please choose a different delivery location.
+          - generic [ref=e321]:
+            - generic [ref=e322]:
+              - generic "Selected Size is 128GB. Tap to collapse." [ref=e323] [cursor=pointer]:
+                - generic [ref=e325]: "Size: 128GB"
+              - generic "There are 3 options." [ref=e326]:
+                - group "Make a Size selection" [ref=e328]:
+                  - radiogroup [ref=e329]:
+                    - listitem [ref=e330]:
+                      - generic [ref=e333] [cursor=pointer]:
+                        - radio "128GB" [checked] [ref=e334]
+                        - generic [ref=e338]: 128GB
+                    - listitem [ref=e339]:
+                      - generic [ref=e342] [cursor=pointer]:
+                        - radio "256GB" [ref=e343]
+                        - generic [ref=e347]: 256GB
+                    - listitem [ref=e348]:
+                      - generic [ref=e351] [cursor=pointer]:
+                        - radio "512GB" [ref=e352]
+                        - generic [ref=e356]: 512GB
+            - generic [ref=e357]:
+              - generic "Selected Color is Black. Tap to collapse." [ref=e358] [cursor=pointer]:
+                - generic [ref=e360]: "Color: Black"
+              - generic "There are 5 options." [ref=e361]:
+                - group "Make a Color selection" [ref=e363]:
+                  - radiogroup [ref=e364]:
+                    - listitem [ref=e365]:
+                      - generic [ref=e368] [cursor=pointer]:
+                        - radio "Blue $369.98 with 9 percent savings $369.98 $407.89 $407.89 Refurbished Only 6 left in stock - order soon." [ref=e369]
+                        - generic [ref=e370]:
+                          - img [ref=e373]
+                          - separator [ref=e374]
+                          - generic [ref=e378]:
+                            - generic [ref=e379]:
+                              - generic [ref=e380]:
+                                - generic [ref=e381]: $369.98 with 9 percent savings
+                                - generic [ref=e382]: $369.98
+                              - generic [ref=e385]:
+                                - generic [ref=e386]: $407.89
+                                - text: $407.89
+                            - generic [ref=e388]: Refurbished
+                    - listitem [ref=e389]:
+                      - generic [ref=e392] [cursor=pointer]:
+                        - radio "Black This item cannot be shipped to your selected delivery location. Please choose a different delivery location." [checked] [ref=e393]
+                        - generic [ref=e394]:
+                          - img [ref=e397]
+                          - separator [ref=e398]
+                          - generic [ref=e401]: This item cannot be shipped to your selected delivery location. Please choose a different delivery location.
+                    - listitem [ref=e402]:
+                      - generic [ref=e405] [cursor=pointer]:
+                        - radio "Green This item cannot be shipped to your selected delivery location. Please choose a different delivery location." [ref=e406]
+                        - generic [ref=e407]:
+                          - img [ref=e410]
+                          - separator [ref=e411]
+                          - generic [ref=e414]: This item cannot be shipped to your selected delivery location. Please choose a different delivery location.
+                    - listitem [ref=e415]:
+                      - generic [ref=e418] [cursor=pointer]:
+                        - radio "Pink This item cannot be shipped to your selected delivery location. Please choose a different delivery location." [ref=e419]
+                        - generic [ref=e420]:
+                          - img [ref=e423]
+                          - separator [ref=e424]
+                          - generic [ref=e427]: This item cannot be shipped to your selected delivery location. Please choose a different delivery location.
+                    - listitem [ref=e428]:
+                      - generic [ref=e431] [cursor=pointer]:
+                        - radio "Yellow This item cannot be shipped to your selected delivery location. Please choose a different delivery location." [ref=e432]
+                        - generic [ref=e433]:
+                          - img [ref=e436]
+                          - separator [ref=e437]
+                          - generic [ref=e440]: This item cannot be shipped to your selected delivery location. Please choose a different delivery location.
+                  - navigation
+            - generic [ref=e441]:
+              - generic "Selected Service provider is Unlocked. Tap to collapse." [ref=e442] [cursor=pointer]:
+                - generic [ref=e444]: "Service provider: Unlocked"
+              - generic "There are 8 options." [ref=e445]:
+                - group "Make a Service provider selection" [ref=e447]:
+                  - radiogroup [ref=e448]:
+                    - listitem [ref=e449]:
+                      - generic [ref=e452] [cursor=pointer]:
+                        - radio "AT&T" [ref=e453]
+                        - generic [ref=e457]: AT&T
+                    - listitem [ref=e458]:
+                      - generic [ref=e461] [cursor=pointer]:
+                        - radio "Boost Mobile" [ref=e462]
+                        - generic [ref=e466]: Boost Mobile
+                    - listitem [ref=e467]:
+                      - generic [ref=e470] [cursor=pointer]:
+                        - radio "Cricket" [ref=e471]
+                        - generic [ref=e475]: Cricket
+                    - listitem [ref=e476]:
+                      - generic [ref=e479] [cursor=pointer]:
+                        - radio "GSM Carriers" [ref=e480]
+                        - generic [ref=e484]: GSM Carriers
+                    - listitem [ref=e485]:
+                      - generic [ref=e488] [cursor=pointer]:
+                        - radio "T-Mobile" [ref=e489]
+                        - generic [ref=e493]: T-Mobile
+                    - listitem [ref=e494]:
+                      - generic [ref=e497] [cursor=pointer]:
+                        - radio "Tracfone" [ref=e498]
+                        - generic [ref=e502]: Tracfone
+                    - listitem [ref=e503]:
+                      - generic [ref=e506] [cursor=pointer]:
+                        - radio "Unlocked" [checked] [ref=e507]
+                        - generic [ref=e511]: Unlocked
+                    - listitem [ref=e512]:
+                      - generic [ref=e515] [cursor=pointer]:
+                        - radio "Verizon" [ref=e516]
+                        - generic [ref=e520]: Verizon
+            - generic [ref=e521]:
+              - generic "Selected Product grade is Renewed. Tap to collapse." [ref=e522] [cursor=pointer]:
+                - generic [ref=e524]: "Product grade: Renewed"
+              - generic "There are 2 options." [ref=e525]:
+                - group "Make a Product grade selection" [ref=e527]:
+                  - radiogroup [ref=e528]:
+                    - listitem [ref=e529]:
+                      - generic [ref=e532] [cursor=pointer]:
+                        - radio "Renewed" [checked] [ref=e533]
+                        - generic [ref=e537]: Renewed
+                    - listitem [ref=e538]:
+                      - generic [ref=e541] [cursor=pointer]:
+                        - radio "Renewed Premium" [ref=e542]
+                        - generic [ref=e546]: Renewed Premium
+          - generic [ref=e548]:
+            - list [ref=e551]:
+              - rowgroup [ref=e552]:
+                - listitem [ref=e553]: Brand Apple
+                - listitem [ref=e554]: Operating System iOS 17
+                - listitem [ref=e555]: Ram Memory Installed Size 8 GB
+                - listitem [ref=e556]: CPU Model Apple A16 Bionic
+                - listitem [ref=e557]: CPU Speed 3.46 GHz
+                - listitem [ref=e558]: Memory Storage Capacity 128 GB
+                - listitem [ref=e559]: Screen Size 6.1 Inches
+                - listitem [ref=e560]: Resolution 2556 x 1179
+                - listitem [ref=e561]: Refresh Rate 60 Hz
+                - listitem [ref=e562]: Model Name Apple iPhone 15, 128GB, Black - Unlocked (Renewed)
+            - button "See more" [ref=e565] [cursor=pointer]: See more
+          - generic [ref=e568]:
+            - separator [ref=e569]
+            - heading "About this item" [level=1] [ref=e570]
+            - list [ref=e571]:
+              - listitem [ref=e572]: 6.1inch Super Retina XDR display. Aluminum with color-infused glass back. Ring/Silent switch
+              - listitem [ref=e573]: Dynamic Island. A magical way to interact with iPhone. A16 Bionic chip with 5-core GPU
+              - listitem [ref=e574]: Advanced dual-camera system. 48MP Main | Ultra Wide. Super-high-resolution photos (24MP and 48MP). Next-generation portraits with Focus and Depth Control. 4X optical zoom range
+              - listitem [ref=e575]: Emergency SOS via satellite. Crash Detection. Roadside Assistance via satellite
+              - listitem [ref=e576]: Up to 26 hours video playback. USB C, Supports USB 2. Face ID
+            - generic [ref=e577]:
+              - text: ›
+              - link "See more product details" [ref=e578] [cursor=pointer]:
+                - /url: "#productDetails"
+          - link "Report an issue with this product or seller" [ref=e584] [cursor=pointer]:
+            - /url: "#"
+            - text: Report an issue with this product or seller
+        - generic [ref=e587]:
+          - separator [ref=e588]
+          - generic [ref=e594]:
+            - link [ref=e596] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&node=214714582011&pf_rd_p=dd9845f8-7080-4770-91c0-2bc2e5afbe98&pf_rd_r=T6XAG4CVTHVG7RGBNN29
+            - generic [ref=e597]:
+              - generic [ref=e599]: "Now Even Better: Amazon Trade-In"
+              - generic [ref=e601]:
+                - text: Upgrade your phone & save
+                - 'link "Now Even Better: Amazon Trade-In" [ref=e602] [cursor=pointer]':
+                  - /url: /b/?_encoding=UTF8&node=214714582011&pf_rd_p=dd9845f8-7080-4770-91c0-2bc2e5afbe98&pf_rd_r=T6XAG4CVTHVG7RGBNN29
+                  - text: Shop now
+      - generic [ref=e606]:
+        - separator [ref=e607]
+        - group [ref=e610]:
+          - heading "Customers who viewed this item also viewed" [level=2] [ref=e615]
+          - group [ref=e620]:
+            - list [ref=e621]:
+              - listitem [ref=e622]:
+                - generic [ref=e624]:
+                  - link [ref=e625] [cursor=pointer]:
+                    - /url: /Apple-iPhone-15-Plus-128GB/dp/B0CMT4XDSC/ref=pd_sbs_d_sccl_1_1/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMT4XDSC&psc=1
+                    - img [ref=e627]
+                  - generic [ref=e629]:
+                    - link "Apple iPhone 15 Plus, 128GB, Black - Unlocked (Renewed)" [ref=e630] [cursor=pointer]:
+                      - /url: /Apple-iPhone-15-Plus-128GB/dp/B0CMT4XDSC/ref=pd_sbs_d_sccl_1_1/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMT4XDSC&psc=1
+                      - generic [ref=e632]: Apple iPhone 15 Plus, 128GB, Black - Unlocked (Renewed)
+                    - link "4.3 out of 5 stars, 2,480 ratings" [ref=e635] [cursor=pointer]:
+                      - /url: /product-reviews/B0CMT4XDSC/ref=pd_sbs_d_sccl_1_1_cr/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMT4XDSC
+                      - generic [ref=e637]: 4.3 out of 5 stars
+                      - text: 2,480
+                    - link "$365.00" [ref=e641] [cursor=pointer]:
+                      - /url: /Apple-iPhone-15-Plus-128GB/dp/B0CMT4XDSC/ref=pd_sbs_d_sccl_1_1/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMT4XDSC&psc=1
+                      - generic [ref=e643]:
+                        - generic [ref=e644]: $365.00
+                        - generic [ref=e645]:
+                          - text: $
+                          - generic [ref=e646]: "365."
+                          - text: "00"
+                    - generic [ref=e649]: Only 10 left in stock - order soon.
+              - listitem [ref=e650]:
+                - generic [ref=e652]:
+                  - link [ref=e653] [cursor=pointer]:
+                    - /url: /Apple-iPhone-14-128GB-Midnight/dp/B0BN72FYFG/ref=pd_sbs_d_sccl_1_2/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN72FYFG&psc=1
+                    - img [ref=e655]
+                  - generic [ref=e657]:
+                    - link "Apple iPhone 14, 128GB, Midnight - Unlocked (Renewed)" [ref=e658] [cursor=pointer]:
+                      - /url: /Apple-iPhone-14-128GB-Midnight/dp/B0BN72FYFG/ref=pd_sbs_d_sccl_1_2/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN72FYFG&psc=1
+                      - generic [ref=e660]: Apple iPhone 14, 128GB, Midnight - Unlocked (Renewed)
+                    - link "4.0 out of 5 stars, 2,744 ratings" [ref=e663] [cursor=pointer]:
+                      - /url: /product-reviews/B0BN72FYFG/ref=pd_sbs_d_sccl_1_2_cr/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN72FYFG
+                      - generic [ref=e665]: 4.0 out of 5 stars
+                      - text: 2,744
+                    - link "130 offers from $248.66" [ref=e667] [cursor=pointer]:
+                      - /url: /Apple-iPhone-14-128GB-Midnight/dp/B0BN72FYFG/ref=pd_sbs_d_sccl_1_2/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN72FYFG&psc=1
+                      - generic [ref=e668]:
+                        - text: 130 offers from
+                        - generic [ref=e669]: $248.66
+              - listitem [ref=e670]:
+                - generic [ref=e672]:
+                  - link [ref=e673] [cursor=pointer]:
+                    - /url: /Apple-iPhone-128GB-eSIM-Black/dp/B0F4RM7Y2L/ref=pd_sbs_d_sccl_1_3/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0F4RM7Y2L&psc=1
+                    - img [ref=e675]
+                  - generic [ref=e677]:
+                    - link "Apple iPhone 16e, 128GB, eSIM, Black - Unlocked (Renewed)" [ref=e678] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-eSIM-Black/dp/B0F4RM7Y2L/ref=pd_sbs_d_sccl_1_3/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0F4RM7Y2L&psc=1
+                      - generic [ref=e680]: Apple iPhone 16e, 128GB, eSIM, Black - Unlocked (Renewed)
+                    - link "4.4 out of 5 stars, 1,002 ratings" [ref=e683] [cursor=pointer]:
+                      - /url: /product-reviews/B0F4RM7Y2L/ref=pd_sbs_d_sccl_1_3_cr/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0F4RM7Y2L
+                      - generic [ref=e685]: 4.4 out of 5 stars
+                      - text: 1,002
+                    - link "30 offers from $369.98" [ref=e687] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-eSIM-Black/dp/B0F4RM7Y2L/ref=pd_sbs_d_sccl_1_3/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0F4RM7Y2L&psc=1
+                      - generic [ref=e688]:
+                        - text: 30 offers from
+                        - generic [ref=e689]: $369.98
+              - listitem [ref=e690]:
+                - generic [ref=e692]:
+                  - link [ref=e693] [cursor=pointer]:
+                    - /url: /Apple-iPhone-128GB-Black-Titanium/dp/B0CMZKHTQM/ref=pd_sbs_d_sccl_1_4/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZKHTQM&psc=1
+                    - img [ref=e695]
+                  - generic [ref=e697]:
+                    - link "Apple iPhone 15 Pro, 128GB, Black Titanium - Unlocked (Renewed)" [ref=e698] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-Black-Titanium/dp/B0CMZKHTQM/ref=pd_sbs_d_sccl_1_4/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZKHTQM&psc=1
+                      - generic [ref=e700]: Apple iPhone 15 Pro, 128GB, Black Titanium - Unlocked (Renewed)
+                    - link "4.0 out of 5 stars, 4,129 ratings" [ref=e703] [cursor=pointer]:
+                      - /url: /product-reviews/B0CMZKHTQM/ref=pd_sbs_d_sccl_1_4_cr/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZKHTQM
+                      - generic [ref=e705]: 4.0 out of 5 stars
+                      - text: 4,129
+                    - link "44 offers from $438.51" [ref=e707] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-Black-Titanium/dp/B0CMZKHTQM/ref=pd_sbs_d_sccl_1_4/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZKHTQM&psc=1
+                      - generic [ref=e708]:
+                        - text: 44 offers from
+                        - generic [ref=e709]: $438.51
+              - listitem [ref=e710]:
+                - generic [ref=e712]:
+                  - link [ref=e713] [cursor=pointer]:
+                    - /url: /Apple-iPhone-14-128GB-Blue/dp/B0BN733951/ref=pd_sbs_d_sccl_1_5/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN733951&psc=1
+                    - img [ref=e715]
+                  - generic [ref=e717]:
+                    - link "Apple iPhone 14, 128GB, Blue - Unlocked (Renewed)" [ref=e718] [cursor=pointer]:
+                      - /url: /Apple-iPhone-14-128GB-Blue/dp/B0BN733951/ref=pd_sbs_d_sccl_1_5/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN733951&psc=1
+                      - generic [ref=e720]: Apple iPhone 14, 128GB, Blue - Unlocked (Renewed)
+                    - link "4.1 out of 5 stars, 1,655 ratings" [ref=e723] [cursor=pointer]:
+                      - /url: /product-reviews/B0BN733951/ref=pd_sbs_d_sccl_1_5_cr/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN733951
+                      - generic [ref=e725]: 4.1 out of 5 stars
+                      - text: 1,655
+                    - link "77 offers from $249.37" [ref=e727] [cursor=pointer]:
+                      - /url: /Apple-iPhone-14-128GB-Blue/dp/B0BN733951/ref=pd_sbs_d_sccl_1_5/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN733951&psc=1
+                      - generic [ref=e728]:
+                        - text: 77 offers from
+                        - generic [ref=e729]: $249.37
+              - listitem [ref=e730]:
+                - generic [ref=e732]:
+                  - link [ref=e733] [cursor=pointer]:
+                    - /url: /Apple-iPhone-128GB-Blue-Titanium/dp/B0CMZ8ZBVN/ref=pd_sbs_d_sccl_1_6/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZ8ZBVN&psc=1
+                    - img [ref=e735]
+                  - generic [ref=e737]:
+                    - link "Apple iPhone 15 Pro, 128GB, Blue Titanium - Unlocked (Renewed)" [ref=e738] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-Blue-Titanium/dp/B0CMZ8ZBVN/ref=pd_sbs_d_sccl_1_6/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZ8ZBVN&psc=1
+                      - generic [ref=e740]: Apple iPhone 15 Pro, 128GB, Blue Titanium - Unlocked (Renewed)
+                    - link "4.0 out of 5 stars, 4,129 ratings" [ref=e743] [cursor=pointer]:
+                      - /url: /product-reviews/B0CMZ8ZBVN/ref=pd_sbs_d_sccl_1_6_cr/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZ8ZBVN
+                      - generic [ref=e745]: 4.0 out of 5 stars
+                      - text: 4,129
+                    - link "50 offers from $433.86" [ref=e747] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-Blue-Titanium/dp/B0CMZ8ZBVN/ref=pd_sbs_d_sccl_1_6/139-0182669-8630975?pd_rd_w=nyix3&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZ8ZBVN&psc=1
+                      - generic [ref=e748]:
+                        - text: 50 offers from
+                        - generic [ref=e749]: $433.86
+      - generic [ref=e754]:
+        - separator [ref=e755]
+        - group [ref=e758]:
+          - heading "Similar items that may deliver to you quickly" [level=2] [ref=e763]
+          - group [ref=e768]:
+            - list [ref=e769]:
+              - listitem [ref=e770]:
+                - generic [ref=e772]:
+                  - link [ref=e773] [cursor=pointer]:
+                    - /url: /Apple-iPhone-14-128GB-Midnight/dp/B0BN72FYFG/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_1/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN72FYFG&psc=1
+                    - img [ref=e775]
+                  - generic [ref=e777]:
+                    - link "Apple iPhone 14, 128GB, Midnight - Unlocked (Renewed)" [ref=e778] [cursor=pointer]:
+                      - /url: /Apple-iPhone-14-128GB-Midnight/dp/B0BN72FYFG/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_1/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN72FYFG&psc=1
+                      - generic [ref=e780]: Apple iPhone 14, 128GB, Midnight - Unlocked (Renewed)
+                    - link "4.0 out of 5 stars, 2,744 ratings" [ref=e783] [cursor=pointer]:
+                      - /url: /product-reviews/B0BN72FYFG/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_1_cr/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN72FYFG
+                      - generic [ref=e785]: 4.0 out of 5 stars
+                      - text: 2,744
+                    - link "130 offers from $248.66" [ref=e787] [cursor=pointer]:
+                      - /url: /Apple-iPhone-14-128GB-Midnight/dp/B0BN72FYFG/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_1/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN72FYFG&psc=1
+                      - generic [ref=e788]:
+                        - text: 130 offers from
+                        - generic [ref=e789]: $248.66
+              - listitem [ref=e790]:
+                - generic [ref=e792]:
+                  - link [ref=e793] [cursor=pointer]:
+                    - /url: /Apple-iPhone-128GB-eSIM-Black/dp/B0F4RM7Y2L/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_2/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0F4RM7Y2L&psc=1
+                    - img [ref=e795]
+                  - generic [ref=e797]:
+                    - link "Apple iPhone 16e, 128GB, eSIM, Black - Unlocked (Renewed)" [ref=e798] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-eSIM-Black/dp/B0F4RM7Y2L/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_2/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0F4RM7Y2L&psc=1
+                      - generic [ref=e800]: Apple iPhone 16e, 128GB, eSIM, Black - Unlocked (Renewed)
+                    - link "4.4 out of 5 stars, 1,002 ratings" [ref=e803] [cursor=pointer]:
+                      - /url: /product-reviews/B0F4RM7Y2L/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_2_cr/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0F4RM7Y2L
+                      - generic [ref=e805]: 4.4 out of 5 stars
+                      - text: 1,002
+                    - link "30 offers from $369.98" [ref=e807] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-eSIM-Black/dp/B0F4RM7Y2L/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_2/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0F4RM7Y2L&psc=1
+                      - generic [ref=e808]:
+                        - text: 30 offers from
+                        - generic [ref=e809]: $369.98
+              - listitem [ref=e810]:
+                - generic [ref=e812]:
+                  - link [ref=e813] [cursor=pointer]:
+                    - /url: /Apple-iPhone-16-Version-128GB/dp/B0DHJH2GZL/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_3/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0DHJH2GZL&psc=1
+                    - img [ref=e815]
+                  - generic [ref=e817]:
+                    - link "Apple iPhone 16, US Version, 128GB, Black - Unlocked (Renewed)" [ref=e818] [cursor=pointer]:
+                      - /url: /Apple-iPhone-16-Version-128GB/dp/B0DHJH2GZL/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_3/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0DHJH2GZL&psc=1
+                      - generic [ref=e820]: Apple iPhone 16, US Version, 128GB, Black - Unlocked (Renewed)
+                    - link "4.4 out of 5 stars, 1,836 ratings" [ref=e823] [cursor=pointer]:
+                      - /url: /product-reviews/B0DHJH2GZL/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_3_cr/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0DHJH2GZL
+                      - generic [ref=e825]: 4.4 out of 5 stars
+                      - text: 1,836
+                    - link "31 offers from $519.94" [ref=e827] [cursor=pointer]:
+                      - /url: /Apple-iPhone-16-Version-128GB/dp/B0DHJH2GZL/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_3/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0DHJH2GZL&psc=1
+                      - generic [ref=e828]:
+                        - text: 31 offers from
+                        - generic [ref=e829]: $519.94
+              - listitem [ref=e830]:
+                - generic [ref=e832]:
+                  - link [ref=e833] [cursor=pointer]:
+                    - /url: /Apple-iPhone-14-Pro-128GB/dp/B0BN95FRW9/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_4/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN95FRW9&psc=1
+                    - img [ref=e835]
+                  - generic [ref=e837]:
+                    - link "Apple iPhone 14 Pro, 128GB, Space Black - Unlocked (Renewed)" [ref=e838] [cursor=pointer]:
+                      - /url: /Apple-iPhone-14-Pro-128GB/dp/B0BN95FRW9/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_4/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN95FRW9&psc=1
+                      - generic [ref=e840]: Apple iPhone 14 Pro, 128GB, Space Black - Unlocked (Renewed)
+                    - link "4.0 out of 5 stars, 5,581 ratings" [ref=e843] [cursor=pointer]:
+                      - /url: /product-reviews/B0BN95FRW9/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_4_cr/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN95FRW9
+                      - generic [ref=e845]: 4.0 out of 5 stars
+                      - text: 5,581
+                    - link "45 offers from $337.99" [ref=e847] [cursor=pointer]:
+                      - /url: /Apple-iPhone-14-Pro-128GB/dp/B0BN95FRW9/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_4/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0BN95FRW9&psc=1
+                      - generic [ref=e848]:
+                        - text: 45 offers from
+                        - generic [ref=e849]: $337.99
+              - listitem [ref=e850]:
+                - generic [ref=e852]:
+                  - link [ref=e853] [cursor=pointer]:
+                    - /url: /Apple-iPhone-15-128GB-Black/dp/B0CRJ13WM7/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_5/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CRJ13WM7&psc=1
+                    - img [ref=e855]
+                  - generic [ref=e857]:
+                    - link "Apple iPhone 15, 128GB, Black - Unlocked (Renewed Premium)" [ref=e858] [cursor=pointer]:
+                      - /url: /Apple-iPhone-15-128GB-Black/dp/B0CRJ13WM7/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_5/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CRJ13WM7&psc=1
+                      - generic [ref=e860]: Apple iPhone 15, 128GB, Black - Unlocked (Renewed Premium)
+                    - link "4.1 out of 5 stars, 4,985 ratings" [ref=e863] [cursor=pointer]:
+                      - /url: /product-reviews/B0CRJ13WM7/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_5_cr/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CRJ13WM7
+                      - generic [ref=e865]: 4.1 out of 5 stars
+                      - text: 4,985
+                    - link "9 offers from $435.99" [ref=e867] [cursor=pointer]:
+                      - /url: /Apple-iPhone-15-128GB-Black/dp/B0CRJ13WM7/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_5/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CRJ13WM7&psc=1
+                      - generic [ref=e868]:
+                        - text: 9 offers from
+                        - generic [ref=e869]: $435.99
+              - listitem [ref=e870]:
+                - generic [ref=e872]:
+                  - link [ref=e873] [cursor=pointer]:
+                    - /url: /Apple-iPhone-128GB-Blue-Titanium/dp/B0CMZ8ZBVN/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_6/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZ8ZBVN&psc=1
+                    - img [ref=e875]
+                  - generic [ref=e877]:
+                    - link "Apple iPhone 15 Pro, 128GB, Blue Titanium - Unlocked (Renewed)" [ref=e878] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-Blue-Titanium/dp/B0CMZ8ZBVN/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_6/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZ8ZBVN&psc=1
+                      - generic [ref=e880]: Apple iPhone 15 Pro, 128GB, Blue Titanium - Unlocked (Renewed)
+                    - link "4.0 out of 5 stars, 4,129 ratings" [ref=e883] [cursor=pointer]:
+                      - /url: /product-reviews/B0CMZ8ZBVN/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_6_cr/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZ8ZBVN
+                      - generic [ref=e885]: 4.0 out of 5 stars
+                      - text: 4,129
+                    - link "50 offers from $433.86" [ref=e887] [cursor=pointer]:
+                      - /url: /Apple-iPhone-128GB-Blue-Titanium/dp/B0CMZ8ZBVN/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_2_6/139-0182669-8630975?pd_rd_w=1CUAJ&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pd_rd_i=B0CMZ8ZBVN&psc=1
+                      - generic [ref=e888]:
+                        - text: 50 offers from
+                        - generic [ref=e889]: $433.86
+      - generic [ref=e890]:
+        - generic [ref=e894]:
+          - separator [ref=e895]
+          - generic [ref=e896]:
+            - heading "What is Amazon Renewed?" [level=2] [ref=e897]
+            - generic [ref=e898]: Amazon Renewed is your trusted destination for products that are inspected, tested, and refurbished as necessary to be fully functional.
+          - generic [ref=e899]:
+            - generic [ref=e901]:
+              - heading "Quality you can afford" [level=4] [ref=e902]
+              - generic [ref=e903]: Amazon Renewed products offer an affordable option so you can save on the brands you love.
+            - generic [ref=e905]:
+              - heading "Products you can trust" [level=4] [ref=e906]
+              - generic [ref=e907]: All products have been professionally inspected, tested, cleaned, and refurbished as necessary by Amazon-qualified suppliers. Products are not certified by Apple.
+            - generic [ref=e909]:
+              - heading "Purchases with an impact" [level=4] [ref=e910]
+              - generic [ref=e911]: Your Amazon Renewed purchase extends the lifetime of this product and reduces electronic waste.
+            - generic [ref=e913]:
+              - heading "Trusted coverage" [level=4] [ref=e914]
+              - generic [ref=e915]: Your purchase is eligible for Amazon Renewed coverage in conjunction with Amazon's Return Policy and the A-to-z Guarantee.
+          - generic [ref=e916]:
+            - heading "What should I expect to receive with my Amazon Renewed purchase?" [level=4] [ref=e917]
+            - generic [ref=e918]: All Amazon Renewed purchases will come with accessories equivalent to those that shipped in the box when new. These items may not be original but will be compatible and fully functional. Amazon Renewed products will be packaged in either original packaging or in a new and clean cardboard box.
+          - generic [ref=e919]:
+            - heading "Model Year" [level=4] [ref=e920]
+            - generic [ref=e921]: "2023"
+          - generic [ref=e922]:
+            - heading "In what condition can I expect my Amazon Renewed product to be?" [level=4] [ref=e923]
+            - generic [ref=e924]:
+              - text: Product will be restored to its original factory settings and will be in one of the following cosmetic conditions Premium, Excellent, Good or Acceptable.
+              - link "Learn more" [ref=e925] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=202089470
+          - generic [ref=e926]:
+            - text: Shop for smartphones, computers, laptops, tablets, home and kitchen appliances, game consoles, office products, and more.
+            - link "Visit Amazon Renewed" [ref=e927] [cursor=pointer]:
+              - /url: /renewed
+        - generic [ref=e930]:
+          - heading "Product Description" [level=2] [ref=e933]
+          - paragraph [ref=e935]: Apple iPhone 15, 128GB, Black - Unlocked (Renewed)
+        - generic [ref=e937]:
+          - separator [ref=e938]
+          - heading "From the manufacturer" [level=2] [ref=e939]
+          - generic [ref=e942]:
+            - img "smartphone-en-dt 01" [ref=e947]
+            - img "smartphone-en-dt 02" [ref=e952]
+            - img "smartphone-en-dt 03" [ref=e957]
+        - generic [ref=e963]:
+          - heading "Product Videos" [level=2] [ref=e965]
+          - generic [ref=e970]:
+            - region "Video Player" [ref=e971]:
+              - application [ref=e972]
+              - generic [ref=e974]:
+                - button "Play" [ref=e975] [cursor=pointer]
+                - slider "Progress Bar" [ref=e978] [cursor=pointer]: .
+                - generic [ref=e979]: "-0:00"
+                - generic [ref=e981]:
+                  - menu
+                - button "Mute" [ref=e982] [cursor=pointer]
+            - generic [ref=e985]:
+              - link [ref=e986] [cursor=pointer]:
+                - /url: /shop/derage
+              - generic [ref=e987]:
+                - generic [ref=e988]:
+                  - link "Derage Technologies" [ref=e989] [cursor=pointer]:
+                    - /url: /shop/derage
+                  - link "Click to go to amazon influencer info page" [ref=e991] [cursor=pointer]:
+                    - /url: /shop/info
+                    - text: Earns commissions
+                - generic [ref=e992]: Looks Brand New Came Unlocked and Saved a Ton
+            - button "Play" [ref=e993] [cursor=pointer]
+        - generic [ref=e1065]:
+          - separator [ref=e1066]
+          - generic [ref=e1068]:
+            - heading "Product information" [level=1] [ref=e1069]
+            - generic [ref=e1073]:
+              - generic [ref=e1074]:
+                - generic [ref=e1076]:
+                  - button "Additional details" [ref=e1079] [cursor=pointer]:
+                    - heading "Additional details" [level=5] [ref=e1081]
+                  - button "Camera" [ref=e1084] [cursor=pointer]:
+                    - heading "Camera" [level=5] [ref=e1086]
+                  - button "Battery" [ref=e1089] [cursor=pointer]:
+                    - heading "Battery" [level=5] [ref=e1091]
+                  - button "Battery Life" [ref=e1094] [cursor=pointer]:
+                    - heading "Battery Life" [level=5] [ref=e1096]
+                  - button "Navigation" [ref=e1099] [cursor=pointer]:
+                    - heading "Navigation" [level=5] [ref=e1101]
+                - generic [ref=e1104]:
+                  - heading "Feedback" [level=3] [ref=e1105]
+                  - generic [ref=e1110]:
+                    - text: Would you like to
+                    - button "tell us about a lower price?" [ref=e1112] [cursor=pointer]: tell us about a lower price?
+              - generic [ref=e1116]:
+                - button "Display" [ref=e1119] [cursor=pointer]:
+                  - heading "Display" [level=5] [ref=e1121]
+                - button "Connectivity" [ref=e1124] [cursor=pointer]:
+                  - heading "Connectivity" [level=5] [ref=e1126]
+                - button "Item details" [ref=e1129] [cursor=pointer]:
+                  - heading "Item details" [level=5] [ref=e1131]
+                - button "Measurements" [ref=e1134] [cursor=pointer]:
+                  - heading "Measurements" [level=5] [ref=e1136]
+                - button "Video" [ref=e1139] [cursor=pointer]:
+                  - heading "Video" [level=5] [ref=e1141]
+      - generic:
+        - navigation:
+          - navigation "Navigate within the product detail page":
+            - navigation "Back to top jump link":
+              - generic:
+                - generic: Top
+            - navigation "About this item widget jump link":
+              - generic:
+                - generic: About this item
+            - navigation "Similar widget jump link":
+              - generic:
+                - generic: Similar
+            - navigation "From the brand widget jump link":
+              - generic:
+                - generic: From the Brand
+            - navigation "Product information widget jump link":
+              - generic:
+                - generic: Product information
+            - navigation "Customer reviews widget jump link":
+              - generic:
+                - generic: Reviews
+          - navigation "Back to top Image jump link":
+            - img "Apple iPhone 15, 128GB, Black - Unlocked (Renewed)"
+          - navigation "Back to top title jump link":
+            - generic: Apple iPhone 15, 128GB, Black - Unlocked (Renewed)
+      - generic [ref=e1144]:
+        - separator [ref=e1145]
+        - generic [ref=e1149]:
+          - heading "WARNING:" [level=4] [ref=e1150]
+          - generic [ref=e1152]: CHOKING HAZARD -- Small parts. Not for children under 3 yrs.
+      - generic [ref=e1154]:
+        - separator [ref=e1155]
+        - heading "What's in the box" [level=2] [ref=e1156]
+        - generic [ref=e1157]:
+          - listitem [ref=e1158]: Apple iPhone 15
+          - listitem [ref=e1159]: USB Cable
+      - generic [ref=e1161]:
+        - separator [ref=e1162]
+        - generic [ref=e1163]:
+          - 'heading "Top Brand: Amazon Renewed" [level=2] [ref=e1164]'
+          - generic [ref=e1165]:
+            - generic [ref=e1168]:
+              - generic [ref=e1169]: Highly Rated
+              - generic [ref=e1170]: 100K+ customers rate items from this brand highly
+            - generic [ref=e1173]:
+              - generic [ref=e1174]: Trending
+              - generic [ref=e1175]: 100K+ orders for this brand in past 3 months
+            - generic [ref=e1178]:
+              - generic [ref=e1179]: Low Returns
+              - generic [ref=e1180]: Customers usually keep items from this brand
+      - generic [ref=e1184]:
+        - heading "Important information" [level=2] [ref=e1185]
+        - generic [ref=e1186]:
+          - heading "Legal Disclaimer" [level=4] [ref=e1187]
+          - paragraph
+          - paragraph [ref=e1188]: This product contains a chemical known to the State of California to cause cancer and birth defects or other reproductive harm. For more information go to www.P65warnings.ca.gov
+          - paragraph
+      - generic [ref=e1191]:
+        - separator [ref=e1192]
+        - group "Related products with free delivery on eligible orders" [ref=e1193]:
+          - generic [ref=e1195]:
+            - heading "Related products with free delivery on eligible orders" [level=2] [ref=e1196]
+            - generic [ref=e1198]:
+              - link "Sponsored" [ref=e1200] [cursor=pointer]:
+                - /url: "#sp_detail2-prime_theme_for_non_prime_members_feedbackForm"
+                - generic [ref=e1201]:
+                  - text: Sponsored
+                  - img [ref=e1202]
+              - text: "| Try Prime for unlimited fast, free shipping"
+          - group [ref=e1209]:
+            - list [ref=e1210]:
+              - listitem [ref=e1211]:
+                - generic [ref=e1212]:
+                  - link "15 PMAX Unlocked Phone,Smartphone Battery 6800mAh 6.8\" HD Screen The Phone,Android ..." [ref=e1213] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDAxODMyMzU2NzQ0MDI6Ojo6&url=%2Fdp%2FB0DSWQ4W5G%2Fref%3Dsspa_dk_detail_0%3Fpsc%3D1%26pd_rd_i%3DB0DSWQ4W5G%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img [ref=e1216]
+                    - generic [ref=e1217]: 15 PMAX Unlocked Phone,Smartphone Battery 6800mAh 6.8" HD Screen The…
+                  - link "5.0 out of 5 stars 2 ratings" [ref=e1219] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDAxODMyMzU2NzQ0MDI6Ojo6&url=%2Fdp%2FB0DSWQ4W5G%2Fref%3Dsspa_dk_detail_0%3Fpsc%3D1%26pd_rd_i%3DB0DSWQ4W5G%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy#customerReviews
+                    - text: "2"
+                  - link "Amazon Prime" [ref=e1221] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDAxODMyMzU2NzQ0MDI6Ojo6&url=%2Fdp%2FB0DSWQ4W5G%2Fref%3Dsspa_dk_detail_0%3Fpsc%3D1%26pd_rd_i%3DB0DSWQ4W5G%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img "Amazon Prime" [ref=e1223]
+              - listitem [ref=e1224]:
+                - generic [ref=e1225]:
+                  - link "Janmitta Case for iPhone 15 Phone Cover Built in Slide Camera Lens Cover+Screen Protector,Heavy Duty Shockproof Full Body PhoneCase with Finger Ring Holder Kickstand,Black" [ref=e1226] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDExNDA0NTQ3ODc3MDI6Ojo6&url=%2Fdp%2FB0F8HVDF7X%2Fref%3Dsspa_dk_detail_1%3Fpsc%3D1%26pd_rd_i%3DB0F8HVDF7X%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img [ref=e1229]
+                    - generic [ref=e1230]: Janmitta Case for iPhone 15 Phone Cover Built in Slide Camera Lens Cover+Screen Pro...
+                  - link "4.5 out of 5 stars 3,389 ratings" [ref=e1232] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDExNDA0NTQ3ODc3MDI6Ojo6&url=%2Fdp%2FB0F8HVDF7X%2Fref%3Dsspa_dk_detail_1%3Fpsc%3D1%26pd_rd_i%3DB0F8HVDF7X%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy#customerReviews
+                    - text: 3,389
+                  - link "Amazon Prime" [ref=e1234] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDExNDA0NTQ3ODc3MDI6Ojo6&url=%2Fdp%2FB0F8HVDF7X%2Fref%3Dsspa_dk_detail_1%3Fpsc%3D1%26pd_rd_i%3DB0F8HVDF7X%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img "Amazon Prime" [ref=e1236]
+              - listitem [ref=e1237]:
+                - generic [ref=e1238]:
+                  - link "16PROMA X Unlocked Phone,6.99\" HD Screen The Phone,8+256GB with 128GB Memory Card C..." [ref=e1239] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA0NTE0MzQ4OTEyMDI6Ojo6&url=%2Fdp%2FB0DDVBBSWH%2Fref%3Dsspa_dk_detail_2%3Fpsc%3D1%26pd_rd_i%3DB0DDVBBSWH%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img [ref=e1242]
+                    - generic [ref=e1243]: 16PROMA X Unlocked Phone,6.99" HD Screen The Phone,8+256GB with 128GB Memory…
+                  - link "5.0 out of 5 stars 5 ratings" [ref=e1245] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA0NTE0MzQ4OTEyMDI6Ojo6&url=%2Fdp%2FB0DDVBBSWH%2Fref%3Dsspa_dk_detail_2%3Fpsc%3D1%26pd_rd_i%3DB0DDVBBSWH%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy#customerReviews
+                    - text: "5"
+                  - link "Amazon Prime" [ref=e1247] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA0NTE0MzQ4OTEyMDI6Ojo6&url=%2Fdp%2FB0DDVBBSWH%2Fref%3Dsspa_dk_detail_2%3Fpsc%3D1%26pd_rd_i%3DB0DDVBBSWH%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img "Amazon Prime" [ref=e1249]
+              - listitem [ref=e1250]:
+                - generic [ref=e1251]:
+                  - link "Shockproof for iPhone 15 Case,[15 FT Military Grade Drop Protection],with 2X [Tempe..." [ref=e1252] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDAwNzUyNjA1MzI0MDI6Ojo6&url=%2Fdp%2FB0CHRCPDLC%2Fref%3Dsspa_dk_detail_3%3Fpsc%3D1%26pd_rd_i%3DB0CHRCPDLC%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img [ref=e1255]
+                    - generic [ref=e1256]: Shockproof for iPhone 15 Case,[15 FT Military Grade Drop Protection],with 2X…
+                  - link "4.6 out of 5 stars 2,038 ratings" [ref=e1258] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDAwNzUyNjA1MzI0MDI6Ojo6&url=%2Fdp%2FB0CHRCPDLC%2Fref%3Dsspa_dk_detail_3%3Fpsc%3D1%26pd_rd_i%3DB0CHRCPDLC%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy#customerReviews
+                    - text: 2,038
+                  - generic [ref=e1260]:
+                    - link "Amazon's Choice":
+                      - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDAwNzUyNjA1MzI0MDI6Ojo6&url=%2Fdp%2FB0CHRCPDLC%2Fref%3Dsspa_dk_detail_3%3Fpsc%3D1%26pd_rd_i%3DB0CHRCPDLC%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                      - generic [ref=e1262] [cursor=pointer]: Amazon's Choice
+                  - link "Amazon Prime" [ref=e1263] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDAwNzUyNjA1MzI0MDI6Ojo6&url=%2Fdp%2FB0CHRCPDLC%2Fref%3Dsspa_dk_detail_3%3Fpsc%3D1%26pd_rd_i%3DB0CHRCPDLC%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img "Amazon Prime" [ref=e1265]
+              - listitem [ref=e1266]:
+                - generic [ref=e1267]:
+                  - link "Nothing Phone (3) Cell Phone, 5G Unlocked Phones 256GB, Android 15, Snapdragon 8s Gen4, AI Mobile Phones with Four 50MP Cameras & AMOLED Display, 5150mAh, Glyph Interface, Smartphone White" [ref=e1268] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA4NzQ5MTAyODM4MDI6Ojo6&url=%2Fdp%2FB0F9XZD976%2Fref%3Dsspa_dk_detail_4%3Fpsc%3D1%26pd_rd_i%3DB0F9XZD976%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img [ref=e1271]
+                    - generic [ref=e1272]: Nothing Phone (3) Cell Phone, 5G Unlocked Phones 256GB, Android 15, Snapdragon 8s G...
+                  - link "4.4 out of 5 stars 272 ratings" [ref=e1274] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA4NzQ5MTAyODM4MDI6Ojo6&url=%2Fdp%2FB0F9XZD976%2Fref%3Dsspa_dk_detail_4%3Fpsc%3D1%26pd_rd_i%3DB0F9XZD976%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy#customerReviews
+                    - text: "272"
+                  - 'link "-20% $639.00 List: $799.00 List: $799.00" [ref=e1277] [cursor=pointer]':
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA4NzQ5MTAyODM4MDI6Ojo6&url=%2Fdp%2FB0F9XZD976%2Fref%3Dsspa_dk_detail_4%3Fpsc%3D1%26pd_rd_i%3DB0F9XZD976%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - text: "-20%"
+                    - generic [ref=e1278]:
+                      - generic [ref=e1279]: $639.00
+                      - generic [ref=e1280]:
+                        - text: $
+                        - generic [ref=e1281]:
+                          - text: "639"
+                          - generic [ref=e1282]: .
+                        - text: "00"
+                    - generic [ref=e1283]: "List: $799.00"
+                    - generic [ref=e1284]:
+                      - text: "List:"
+                      - generic [ref=e1285]:
+                        - generic [ref=e1286]: $799.00
+                        - text: $799.00
+                  - link "Amazon Prime" [ref=e1287] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA4NzQ5MTAyODM4MDI6Ojo6&url=%2Fdp%2FB0F9XZD976%2Fref%3Dsspa_dk_detail_4%3Fpsc%3D1%26pd_rd_i%3DB0F9XZD976%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img "Amazon Prime" [ref=e1289]
+              - listitem [ref=e1290]:
+                - generic [ref=e1291]:
+                  - link "16PM Unlocked Phone,6.99\" HD Screen The Phone,8+256GB with 128GB Memory Card Cell P..." [ref=e1292] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA0NTE0MzQ4OTE0MDI6Ojo6&url=%2Fdp%2FB0DYVBKCML%2Fref%3Dsspa_dk_detail_5%3Fpsc%3D1%26pd_rd_i%3DB0DYVBKCML%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img [ref=e1295]
+                    - generic [ref=e1296]: 16PM Unlocked Phone,6.99" HD Screen The Phone,8+256GB with 128GB Memory…
+                  - link "5.0 out of 5 stars 1 rating" [ref=e1298] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA0NTE0MzQ4OTE0MDI6Ojo6&url=%2Fdp%2FB0DYVBKCML%2Fref%3Dsspa_dk_detail_5%3Fpsc%3D1%26pd_rd_i%3DB0DYVBKCML%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy#customerReviews
+                    - text: "1"
+                  - link "Amazon Prime" [ref=e1300] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA0NTE0MzQ4OTE0MDI6Ojo6&url=%2Fdp%2FB0DYVBKCML%2Fref%3Dsspa_dk_detail_5%3Fpsc%3D1%26pd_rd_i%3DB0DYVBKCML%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img "Amazon Prime" [ref=e1302]
+              - listitem [ref=e1303]:
+                - generic [ref=e1304]:
+                  - link "Case for iPhone 15 Case, Apple 15 Case with Wallet Cover Detachable Card Holder, Bu..." [ref=e1305] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA4MTM0MjIwNjkxMDI6Ojo6&url=%2Fdp%2FB0DG2JP81P%2Fref%3Dsspa_dk_detail_6%3Fpsc%3D1%26pd_rd_i%3DB0DG2JP81P%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img [ref=e1308]
+                    - generic [ref=e1309]: Case for iPhone 15 Case, Apple 15 Case with Wallet Cover Detachable Card Holder, Bu...
+                  - link "Amazon Prime" [ref=e1310] [cursor=pointer]:
+                    - /url: /sspa/click?ie=UTF8&spc=MToxNDYwOTQ3Nzk1MTYyOTA2OjE3NzQxOTUyNzk6c3BfZGV0YWlsMjozMDA4MTM0MjIwNjkxMDI6Ojo6&url=%2Fdp%2FB0DG2JP81P%2Fref%3Dsspa_dk_detail_6%3Fpsc%3D1%26pd_rd_i%3DB0DG2JP81P%26pd_rd_w%3Dg6ebC%26content-id%3Damzn1.sym.953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_p%3D953c7d66-4120-4d22-a777-f19dbfa69309%26pf_rd_r%3DT6XAG4CVTHVG7RGBNN29%26pd_rd_wg%3DIxxho%26pd_rd_r%3D2ce92cc5-e0c6-4b77-97e8-c5220882c50f%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9kZXRhaWwy
+                    - img "Amazon Prime" [ref=e1312]
+      - group [ref=e1317]:
+        - heading "Similar brands on Amazon" [level=2] [ref=e1320]
+        - button "Leave feedback on Sponsored ad" [ref=e1325] [cursor=pointer]: Sponsored
+        - group [ref=e1330]:
+          - list [ref=e1331]:
+            - listitem [ref=e1332]:
+              - generic [ref=e1337]:
+                - generic [ref=e1341]:
+                  - link "Sponsored video, click to navigate to featured page." [ref=e1342] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB8Pq_E4wEQ6pPxdYtnUdnEAAAGdFkeIGAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICDPr-bt/clv1c_ek-wBXfWVcba3TK2Z2JsQWs_3Eq20AMDxGSy6PFIXROsuXKFhBmJ0f79w3lMMzkvHuepu4bdwtD8JXCz4kDpzXJkSi2q25sXTzN7M-rq0v08YQsDROlgBGRQMpgUDxnBxhXSuZIxrIeovPEnTKkm-8zzgPyc0BLqnc_4m7f7nOYPfE0LP_Y3WsZhwbQQ2ABDv2eC-F0_xwr8lbWx7o7pMki4_u9Hn--OkFvTvLwWexwBlI52b72GAf7LeIGPYWm4oTLdy-JV3H11xgwdu4p1VeIKoz3d8Uraac_uoJlO6ojOWTyMtlwIM5s8Kc0rEgq86MkC2hB2joLEfsQb4oyxAHUytvT3JAbmTkRSlZYuzA70bBp9Dr911221_vwjGmwMYnsuODIOW6WxllSXu-x7o-SejF-Q8ceFO3fQapvRjq9QfXkpJGmIm7sS83c9zpEv-Vx_5y0hg5cuBnQMiCOrI-R6JlSrMTyAsJSUg8KX3LC4uWJQqVZaSw24Obbw2LYdQO2VzGT7OeUfrRuigPd8NjFGMb8rItPcX0kPEaXKMQUrtd3Q-tHcNKwkZtLkuDD5unEtvS95009J2AHNwqg8vXzbQUNfz1kc82nQ_FZ2wZ-ElvmKDyUOrzCdpdbNZyGf5r9PKfGSiw57nQp7W_I5MbA6JrA1dDzhRPXzui-24HRRB6Y45ivV-y_-nLT6NLIgFgtO0ykvkiHED6Nt9gdjiPpjTAxSCMzqJJsgiAD2cSwA5Wx_ljztOeZwdyHePlPoPK3Neoi36K60llLFDqDG5DV6AFeK3D3lNSgOGgKzo5DvZHGuXQFuocLyD87cPrBwW413aKm2GL6_nY4ivJ3NhisovmD4ctlaNTMQOBUnXVbugesKfwEvusMHcfLoIEA-LpfiBH6JIeP4YIbkeYFQ-HxJQoFFafRhm2IN3k55MmW4yBdIahUSGf8SOO3JOHAbt3LDIjetb-JxLV9NtqpuQU6KXYSHDym1jntrLZED4o6jzGBJyuJD87KDxEMEnu9Q_YN3Zy5h9Wa1X2hHwg6yuozEhIicCyfCP9Ejrx1h-J0nzvCDgq_cRKSi0Xllh6tHTkg6kSFRdYbOdQypTFdgjog0qbPPT5faMO4iSqsM7NbxjNeF8DyaM1UION6D6oAR9O2Ffe1gKWNgvlWJm6V5W9-DkFi--FYRem640wJb_ngF3to_iESjrHZKmFzFTIqBdjWi35Yg9VMIwIIKpnbx8Pn-LOf3BMnqh4HR4e5PWwu5O0UEWgG017sA7DFzEBPKVQkp-XMWBmeavZxuMGGdO1ik2IN3XZotXLjWVvnLmV2NcXW7jm-JjuEkVJAOWV6ykc1KhlUpDaCPQaWq8cy39Uo0MLBFmU6TIxFRSQSRp76VJOInHxzV587oPMs30iRwMbYkaFS6uG9o0PVc1AkmcqKyXzO3x9eJ3sCsaWPSvKBNbTMmqTWV8Ddank99WaF25KWwP3ql4Yc0sdMTyNxt6Zx3vCGh3knhDVOfkEB4cGNdkWmrCi5h3YZ91ddJmD34Uyw/https://www.amazon.com/dp/B0DFY7C98Y/?_encoding=UTF8&pd_rd_i=B0DFY7C98Y&pd_rd_i=B0DFY7C98Y&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic "Sponsored video, click to navigate to featured page." [ref=e1343]
+                  - button "Play Sponsored Video" [ref=e1346] [cursor=pointer]:
+                    - img [ref=e1347]
+                - generic [ref=e1365]:
+                  - link "Wired Earphones for iPhone Earbuds with Lightning Connector Plug&Play Built-in Microphone & Remote Control Headsets Compatible with iPhone 14/13/12/11/XR/XS/X/8/SE/Pro/Pro Max Ear Buds Corded Headsets" [ref=e1368] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB8Pq_E4wEQ6pPxdYtnUdnEAAAGdFkeIGAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICDPr-bt/clv1c_ek-wBXfWVcba3TK2Z2JsQWs_3Eq20AMDxGSy6PFIXROsuXKFhBmJ0f79w3lMMzkvHuepu4bdwtD8JXCz4kDpzXJkSi2q25sXTzN7M-rq0v08YQsDROlgBGRQMpgUDxnBxhXSuZIxrIeovPEnTKkm-8zzgPyc0BLqnc_4m7f7nOYPfE0LP_Y3WsZhwbQQ2ABDv2eC-F0_xwr8lbWx7o7pMki4_u9Hn--OkFvTvLwWexwBlI52b72GAf7LeIGPYWm4oTLdy-JV3H11xgwdu4p1VeIKoz3d8Uraac_uoJlO6ojOWTyMtlwIM5s8Kc0rEgq86MkC2hB2joLEfsQb4oyxAHUytvT3JAbmTkRSlZYuzA70bBp9Dr911221_vwjGmwMYnsuODIOW6WxllSXu-x7o-SejF-Q8ceFO3fQapvRjq9QfXkpJGmIm7sS83c9zpEv-Vx_5y0hg5cuBnQMiCOrI-R6JlSrMTyAsJSUg8KX3LC4uWJQqVZaSw24Obbw2LYdQO2VzGT7OeUfrRuigPd8NjFGMb8rItPcX0kPEaXKMQUrtd3Q-tHcNKwkZtLkuDD5unEtvS95009J2AHNwqg8vXzbQUNfz1kc82nQ_FZ2wZ-ElvmKDyUOrzCdpdbNZyGf5r9PKfGSiw57nQp7W_I5MbA6JrA1dDzhRPXzui-24HRRB6Y45ivV-y_-nLT6NLIgFgtO0ykvkiHED6Nt9gdjiPpjTAxSCMzqJJsgiAD2cSwA5Wx_ljztOeZwdyHePlPoPK3Neoi36K60llLFDqDG5DV6AFeK3D3lNSgOGgKzo5DvZHGuXQFuocLyD87cPrBwW413aKm2GL6_nY4ivJ3NhisovmD4ctlaNTMQOBUnXVbugesKfwEvusMHcfLoIEA-LpfiBH6JIeP4YIbkeYFQ-HxJQoFFafRhm2IN3k55MmW4yBdIahUSGf8SOO3JOHAbt3LDIjetb-JxLV9NtqpuQU6KXYSHDym1jntrLZED4o6jzGBJyuJD87KDxEMEnu9Q_YN3Zy5h9Wa1X2hHwg6yuozEhIicCyfCP9Ejrx1h-J0nzvCDgq_cRKSi0Xllh6tHTkg6kSFRdYbOdQypTFdgjog0qbPPT5faMO4iSqsM7NbxjNeF8DyaM1UION6D6oAR9O2Ffe1gKWNgvlWJm6V5W9-DkFi--FYRem640wJb_ngF3to_iESjrHZKmFzFTIqBdjWi35Yg9VMIwIIKpnbx8Pn-LOf3BMnqh4HR4e5PWwu5O0UEWgG017sA7DFzEBPKVQkp-XMWBmeavZxuMGGdO1ik2IN3XZotXLjWVvnLmV2NcXW7jm-JjuEkVJAOWV6ykc1KhlUpDaCPQaWq8cy39Uo0MLBFmU6TIxFRSQSRp76VJOInHxzV587oPMs30iRwMbYkaFS6uG9o0PVc1AkmcqKyXzO3x9eJ3sCsaWPSvKBNbTMmqTWV8Ddank99WaF25KWwP3ql4Yc0sdMTyNxt6Zx3vCGh3knhDVOfkEB4cGNdkWmrCi5h3YZ91ddJmD34Uyw/https://www.amazon.com/dp/B0DFY7C98Y/?_encoding=UTF8&pd_rd_i=B0DFY7C98Y&pd_rd_i=B0DFY7C98Y&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - img "Wired Earphones for iPhone Earbuds with Lightning Connector Plug&Play Built-in Microphone & Remote Control Headsets Compatible with iPhone 14/13/12/11/XR/XS/X/8/SE/Pro/Pro Max Ear Buds Corded Headsets" [ref=e1370]
+                  - generic [ref=e1372]:
+                    - link [ref=e1373] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB8Pq_E4wEQ6pPxdYtnUdnEAAAGdFkeIGAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICDPr-bt/clv1c_ek-wBXfWVcba3TK2Z2JsQWs_3Eq20AMDxGSy6PFIXROsuXKFhBmJ0f79w3lMMzkvHuepu4bdwtD8JXCz4kDpzXJkSi2q25sXTzN7M-rq0v08YQsDROlgBGRQMpgUDxnBxhXSuZIxrIeovPEnTKkm-8zzgPyc0BLqnc_4m7f7nOYPfE0LP_Y3WsZhwbQQ2ABDv2eC-F0_xwr8lbWx7o7pMki4_u9Hn--OkFvTvLwWexwBlI52b72GAf7LeIGPYWm4oTLdy-JV3H11xgwdu4p1VeIKoz3d8Uraac_uoJlO6ojOWTyMtlwIM5s8Kc0rEgq86MkC2hB2joLEfsQb4oyxAHUytvT3JAbmTkRSlZYuzA70bBp9Dr911221_vwjGmwMYnsuODIOW6WxllSXu-x7o-SejF-Q8ceFO3fQapvRjq9QfXkpJGmIm7sS83c9zpEv-Vx_5y0hg5cuBnQMiCOrI-R6JlSrMTyAsJSUg8KX3LC4uWJQqVZaSw24Obbw2LYdQO2VzGT7OeUfrRuigPd8NjFGMb8rItPcX0kPEaXKMQUrtd3Q-tHcNKwkZtLkuDD5unEtvS95009J2AHNwqg8vXzbQUNfz1kc82nQ_FZ2wZ-ElvmKDyUOrzCdpdbNZyGf5r9PKfGSiw57nQp7W_I5MbA6JrA1dDzhRPXzui-24HRRB6Y45ivV-y_-nLT6NLIgFgtO0ykvkiHED6Nt9gdjiPpjTAxSCMzqJJsgiAD2cSwA5Wx_ljztOeZwdyHePlPoPK3Neoi36K60llLFDqDG5DV6AFeK3D3lNSgOGgKzo5DvZHGuXQFuocLyD87cPrBwW413aKm2GL6_nY4ivJ3NhisovmD4ctlaNTMQOBUnXVbugesKfwEvusMHcfLoIEA-LpfiBH6JIeP4YIbkeYFQ-HxJQoFFafRhm2IN3k55MmW4yBdIahUSGf8SOO3JOHAbt3LDIjetb-JxLV9NtqpuQU6KXYSHDym1jntrLZED4o6jzGBJyuJD87KDxEMEnu9Q_YN3Zy5h9Wa1X2hHwg6yuozEhIicCyfCP9Ejrx1h-J0nzvCDgq_cRKSi0Xllh6tHTkg6kSFRdYbOdQypTFdgjog0qbPPT5faMO4iSqsM7NbxjNeF8DyaM1UION6D6oAR9O2Ffe1gKWNgvlWJm6V5W9-DkFi--FYRem640wJb_ngF3to_iESjrHZKmFzFTIqBdjWi35Yg9VMIwIIKpnbx8Pn-LOf3BMnqh4HR4e5PWwu5O0UEWgG017sA7DFzEBPKVQkp-XMWBmeavZxuMGGdO1ik2IN3XZotXLjWVvnLmV2NcXW7jm-JjuEkVJAOWV6ykc1KhlUpDaCPQaWq8cy39Uo0MLBFmU6TIxFRSQSRp76VJOInHxzV587oPMs30iRwMbYkaFS6uG9o0PVc1AkmcqKyXzO3x9eJ3sCsaWPSvKBNbTMmqTWV8Ddank99WaF25KWwP3ql4Yc0sdMTyNxt6Zx3vCGh3knhDVOfkEB4cGNdkWmrCi5h3YZ91ddJmD34Uyw/https://www.amazon.com/dp/B0DFY7C98Y/?_encoding=UTF8&pd_rd_i=B0DFY7C98Y&pd_rd_i=B0DFY7C98Y&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic [ref=e1374]:
+                      - link [ref=e1375] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB8Pq_E4wEQ6pPxdYtnUdnEAAAGdFkeIGAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICDPr-bt/clv1c_ek-wBXfWVcba3TK2Z2JsQWs_3Eq20AMDxGSy6PFIXROsuXKFhBmJ0f79w3lMMzkvHuepu4bdwtD8JXCz4kDpzXJkSi2q25sXTzN7M-rq0v08YQsDROlgBGRQMpgUDxnBxhXSuZIxrIeovPEnTKkm-8zzgPyc0BLqnc_4m7f7nOYPfE0LP_Y3WsZhwbQQ2ABDv2eC-F0_xwr8lbWx7o7pMki4_u9Hn--OkFvTvLwWexwBlI52b72GAf7LeIGPYWm4oTLdy-JV3H11xgwdu4p1VeIKoz3d8Uraac_uoJlO6ojOWTyMtlwIM5s8Kc0rEgq86MkC2hB2joLEfsQb4oyxAHUytvT3JAbmTkRSlZYuzA70bBp9Dr911221_vwjGmwMYnsuODIOW6WxllSXu-x7o-SejF-Q8ceFO3fQapvRjq9QfXkpJGmIm7sS83c9zpEv-Vx_5y0hg5cuBnQMiCOrI-R6JlSrMTyAsJSUg8KX3LC4uWJQqVZaSw24Obbw2LYdQO2VzGT7OeUfrRuigPd8NjFGMb8rItPcX0kPEaXKMQUrtd3Q-tHcNKwkZtLkuDD5unEtvS95009J2AHNwqg8vXzbQUNfz1kc82nQ_FZ2wZ-ElvmKDyUOrzCdpdbNZyGf5r9PKfGSiw57nQp7W_I5MbA6JrA1dDzhRPXzui-24HRRB6Y45ivV-y_-nLT6NLIgFgtO0ykvkiHED6Nt9gdjiPpjTAxSCMzqJJsgiAD2cSwA5Wx_ljztOeZwdyHePlPoPK3Neoi36K60llLFDqDG5DV6AFeK3D3lNSgOGgKzo5DvZHGuXQFuocLyD87cPrBwW413aKm2GL6_nY4ivJ3NhisovmD4ctlaNTMQOBUnXVbugesKfwEvusMHcfLoIEA-LpfiBH6JIeP4YIbkeYFQ-HxJQoFFafRhm2IN3k55MmW4yBdIahUSGf8SOO3JOHAbt3LDIjetb-JxLV9NtqpuQU6KXYSHDym1jntrLZED4o6jzGBJyuJD87KDxEMEnu9Q_YN3Zy5h9Wa1X2hHwg6yuozEhIicCyfCP9Ejrx1h-J0nzvCDgq_cRKSi0Xllh6tHTkg6kSFRdYbOdQypTFdgjog0qbPPT5faMO4iSqsM7NbxjNeF8DyaM1UION6D6oAR9O2Ffe1gKWNgvlWJm6V5W9-DkFi--FYRem640wJb_ngF3to_iESjrHZKmFzFTIqBdjWi35Yg9VMIwIIKpnbx8Pn-LOf3BMnqh4HR4e5PWwu5O0UEWgG017sA7DFzEBPKVQkp-XMWBmeavZxuMGGdO1ik2IN3XZotXLjWVvnLmV2NcXW7jm-JjuEkVJAOWV6ykc1KhlUpDaCPQaWq8cy39Uo0MLBFmU6TIxFRSQSRp76VJOInHxzV587oPMs30iRwMbYkaFS6uG9o0PVc1AkmcqKyXzO3x9eJ3sCsaWPSvKBNbTMmqTWV8Ddank99WaF25KWwP3ql4Yc0sdMTyNxt6Zx3vCGh3knhDVOfkEB4cGNdkWmrCi5h3YZ91ddJmD34Uyw/https://www.amazon.com/dp/B0DFY7C98Y/?_encoding=UTF8&pd_rd_i=B0DFY7C98Y&pd_rd_i=B0DFY7C98Y&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - link "Wired Earphones for iPhone Earbuds with Lightning Connector Plug&Play Built-in Microphone & Remote Control Headsets Compatible with iPhone 14/13/12/11/XR/XS/X/8/SE/Pro/Pro Max Ear Buds Corded Headsets" [ref=e1376] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB8Pq_E4wEQ6pPxdYtnUdnEAAAGdFkeIGAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICDPr-bt/clv1c_ek-wBXfWVcba3TK2Z2JsQWs_3Eq20AMDxGSy6PFIXROsuXKFhBmJ0f79w3lMMzkvHuepu4bdwtD8JXCz4kDpzXJkSi2q25sXTzN7M-rq0v08YQsDROlgBGRQMpgUDxnBxhXSuZIxrIeovPEnTKkm-8zzgPyc0BLqnc_4m7f7nOYPfE0LP_Y3WsZhwbQQ2ABDv2eC-F0_xwr8lbWx7o7pMki4_u9Hn--OkFvTvLwWexwBlI52b72GAf7LeIGPYWm4oTLdy-JV3H11xgwdu4p1VeIKoz3d8Uraac_uoJlO6ojOWTyMtlwIM5s8Kc0rEgq86MkC2hB2joLEfsQb4oyxAHUytvT3JAbmTkRSlZYuzA70bBp9Dr911221_vwjGmwMYnsuODIOW6WxllSXu-x7o-SejF-Q8ceFO3fQapvRjq9QfXkpJGmIm7sS83c9zpEv-Vx_5y0hg5cuBnQMiCOrI-R6JlSrMTyAsJSUg8KX3LC4uWJQqVZaSw24Obbw2LYdQO2VzGT7OeUfrRuigPd8NjFGMb8rItPcX0kPEaXKMQUrtd3Q-tHcNKwkZtLkuDD5unEtvS95009J2AHNwqg8vXzbQUNfz1kc82nQ_FZ2wZ-ElvmKDyUOrzCdpdbNZyGf5r9PKfGSiw57nQp7W_I5MbA6JrA1dDzhRPXzui-24HRRB6Y45ivV-y_-nLT6NLIgFgtO0ykvkiHED6Nt9gdjiPpjTAxSCMzqJJsgiAD2cSwA5Wx_ljztOeZwdyHePlPoPK3Neoi36K60llLFDqDG5DV6AFeK3D3lNSgOGgKzo5DvZHGuXQFuocLyD87cPrBwW413aKm2GL6_nY4ivJ3NhisovmD4ctlaNTMQOBUnXVbugesKfwEvusMHcfLoIEA-LpfiBH6JIeP4YIbkeYFQ-HxJQoFFafRhm2IN3k55MmW4yBdIahUSGf8SOO3JOHAbt3LDIjetb-JxLV9NtqpuQU6KXYSHDym1jntrLZED4o6jzGBJyuJD87KDxEMEnu9Q_YN3Zy5h9Wa1X2hHwg6yuozEhIicCyfCP9Ejrx1h-J0nzvCDgq_cRKSi0Xllh6tHTkg6kSFRdYbOdQypTFdgjog0qbPPT5faMO4iSqsM7NbxjNeF8DyaM1UION6D6oAR9O2Ffe1gKWNgvlWJm6V5W9-DkFi--FYRem640wJb_ngF3to_iESjrHZKmFzFTIqBdjWi35Yg9VMIwIIKpnbx8Pn-LOf3BMnqh4HR4e5PWwu5O0UEWgG017sA7DFzEBPKVQkp-XMWBmeavZxuMGGdO1ik2IN3XZotXLjWVvnLmV2NcXW7jm-JjuEkVJAOWV6ykc1KhlUpDaCPQaWq8cy39Uo0MLBFmU6TIxFRSQSRp76VJOInHxzV587oPMs30iRwMbYkaFS6uG9o0PVc1AkmcqKyXzO3x9eJ3sCsaWPSvKBNbTMmqTWV8Ddank99WaF25KWwP3ql4Yc0sdMTyNxt6Zx3vCGh3knhDVOfkEB4cGNdkWmrCi5h3YZ91ddJmD34Uyw/https://www.amazon.com/dp/B0DFY7C98Y/?_encoding=UTF8&pd_rd_i=B0DFY7C98Y&pd_rd_i=B0DFY7C98Y&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - link "Rated 3.8 out of 5 stars from 3,004 reviews" [ref=e1378] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JB8Pq_E4wEQ6pPxdYtnUdnEAAAGdFkeIGAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICDPr-bt/clv1c_ek-wBXfWVcba3TK2Z2JsQWs_3Eq20AMDxGSy6PFIXROsuXKFhBmJ0f79w3lMMzkvHuepu4bdwtD8JXCz4kDpzXJkSi2q25sXTzN7M-rq0v08YQsDROlgBGRQMpgUDxnBxhXSuZIxrIeovPEnTKkm-8zzgPyc0BLqnc_4m7f7nOYPfE0LP_Y3WsZhwbQQ2ABDv2eC-F0_xwr8lbWx7o7pMki4_u9Hn--OkFvTvLwWexwBlI52b72GAf7LeIGPYWm4oTLdy-JV3H11xgwdu4p1VeIKoz3d8Uraac_uoJlO6ojOWTyMtlwIM5s8Kc0rEgq86MkC2hB2joLEfsQb4oyxAHUytvT3JAbmTkRSlZYuzA70bBp9Dr911221_vwjGmwMYnsuODIOW6WxllSXu-x7o-SejF-Q8ceFO3fQapvRjq9QfXkpJGmIm7sS83c9zpEv-Vx_5y0hg5cuBnQMiCOrI-R6JlSrMTyAsJSUg8KX3LC4uWJQqVZaSw24Obbw2LYdQO2VzGT7OeUfrRuigPd8NjFGMb8rItPcX0kPEaXKMQUrtd3Q-tHcNKwkZtLkuDD5unEtvS95009J2AHNwqg8vXzbQUNfz1kc82nQ_FZ2wZ-ElvmKDyUOrzCdpdbNZyGf5r9PKfGSiw57nQp7W_I5MbA6JrA1dDzhRPXzui-24HRRB6Y45ivV-y_-nLT6NLIgFgtO0ykvkiHED6Nt9gdjiPpjTAxSCMzqJJsgiAD2cSwA5Wx_ljztOeZwdyHePlPoPK3Neoi36K60llLFDqDG5DV6AFeK3D3lNSgOGgKzo5DvZHGuXQFuocLyD87cPrBwW413aKm2GL6_nY4ivJ3NhisovmD4ctlaNTMQOBUnXVbugesKfwEvusMHcfLoIEA-LpfiBH6JIeP4YIbkeYFQ-HxJQoFFafRhm2IN3k55MmW4yBdIahUSGf8SOO3JOHAbt3LDIjetb-JxLV9NtqpuQU6KXYSHDym1jntrLZED4o6jzGBJyuJD87KDxEMEnu9Q_YN3Zy5h9Wa1X2hHwg6yuozEhIicCyfCP9Ejrx1h-J0nzvCDgq_cRKSi0Xllh6tHTkg6kSFRdYbOdQypTFdgjog0qbPPT5faMO4iSqsM7NbxjNeF8DyaM1UION6D6oAR9O2Ffe1gKWNgvlWJm6V5W9-DkFi--FYRem640wJb_ngF3to_iESjrHZKmFzFTIqBdjWi35Yg9VMIwIIKpnbx8Pn-LOf3BMnqh4HR4e5PWwu5O0UEWgG017sA7DFzEBPKVQkp-XMWBmeavZxuMGGdO1ik2IN3XZotXLjWVvnLmV2NcXW7jm-JjuEkVJAOWV6ykc1KhlUpDaCPQaWq8cy39Uo0MLBFmU6TIxFRSQSRp76VJOInHxzV587oPMs30iRwMbYkaFS6uG9o0PVc1AkmcqKyXzO3x9eJ3sCsaWPSvKBNbTMmqTWV8Ddank99WaF25KWwP3ql4Yc0sdMTyNxt6Zx3vCGh3knhDVOfkEB4cGNdkWmrCi5h3YZ91ddJmD34Uyw/https://www.amazon.com/dp/B0DFY7C98Y/?_encoding=UTF8&pd_rd_i=B0DFY7C98Y&pd_rd_i=B0DFY7C98Y&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - text: "3.8"
+                      - generic [ref=e1380]: 3.8 out of 5 stars
+                      - text: 3,004
+            - listitem [ref=e1381]:
+              - generic [ref=e1386]:
+                - generic [ref=e1390]:
+                  - link "Sponsored video, click to navigate to featured page." [ref=e1391] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JGZtJ9B_xYatF17WO7CeQO0AAAGdFkeIGQEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICA-H9k8/clv1c_ek-wxYHXFcbWDXHEa4vrJ16WtD5jqoAHTm0ZylVgHxlVKtP-TrDSmWksy3pwh5HFpdZ6RQ4nipS09hZzwB6yIsO8F9rf3vSTeT5mHuoGxME0ByDnzn3Q2O78_-mkBjDy5k4MJ6yvC6WsmJcRQs5Q52vbsa08FlHtit_u43uKXIeZWGjHd3X7nfKxr6nA8UquQHzSxs-b3sVM3578shjYVMh7SL-vlL6OVmrus3cMJs1tiwmR6osJoYHsAb_XWWxaniTKhWyEH6NwIEyPz0L6aiz7YzsIUbfR5J0WUFojNhrFqry6bFWGNz3fLLtQkTzl4q72eYhLBJEHEC8hKFEW-SzPI-WdsJYqseDUGq91aCokBZr_X7WGxZ5dKNKci69fP9t56AgL4rhX6uZczreLJA7Hysjn5YramWhaB5gvrN4_C2zKUn5aAIAUoit_p2TKUmxJ5mMpMNW-54vmXlwVC8KI6u4zAD8_gBGbIOn78MMZC7u-pZB-a4nDSglyILFtiyk-V03Hn-DcWt3HpSOp9Zp7uSMJ1PF3y9bWxLQaTl-inLicUzp9ThUfhkR3s4KfpwEiI5_J2hc3XOKwdfZoOcOowk54vCoMPMOvXbsDDJJsMxC8xLtpubChscj4sKHOhr5X4817-R4LDY6ir31nmOYy3Wq7giEe3L6p-DjzjlizFUzd5IZbbuR5QEOPTe93nsLBr74YEbVfNLYa8gxYM5nOURbW9aa7oeiBz28rNHmyjhDy8B-9u7w4fZnvvsfzjswmvJEzZdc75Rf7_zq3f9lkoqlxoCQaZCdTsFSqebw6ux_ncXFCyURaceIgP37VP-dCCvVzKo_dpBoNknAeL-jH56a_oVic57NhCAQIXWASNuAcXf0JkxTtBXs5G2lXUJ59-9FsgMbi50tV9O98xlhB_80Z_4ivQIpwUIZk_1PczkHmQ5acgrpO9NLmSd2hgqIUJAJgg6UA5RkT6fTZYBZL23N_BBUmdvEnviHBjp9Tc-W66iQZ8YiKsqj5fYXatmExFOmqRKfxa2Ujt3ZIKC568c8txJWgasv4bbnlVdxM-AanGQoJ5o-8tlYfHeObM7XyCpqGoEFTw1TCxfgq8OjL1Ebt2anZyNiBvN4x-lflhYmTM6MyzXZNo1fI0ZsVqhnJW6F6RlyC_tohRgtifodUnq6zlsM8pSSvzp2yaVrtawWGilmsgCym2T3Ovw5AJj515JUzy9LdpAaLQfaJsh2VMWeu4irwmdnHCdkPXKGjRcnftxjZSplUUXkk_QUgR8C6zyojg7fCTBWuq2BOZfJsw_64170Eeaznmqgbk-6zK6cECk96v1hW7T3asgqTpL4hxStGg5hF7EfV4cVU_QsNlYEMAQRxnGvs9McqHgvwpxySjqj2A0QTs3XxCW16e5B6E8w5sbp3tA2HE9xeUo5ZMf9kqCXozF0ywlhs8DO8jR_k51bEKv964ZtE4bZH8Wzu96MU2-rUoPyY16oJ3s2jwB8fbshR0uycQrtMLu4T_ZS0XPYzudDgeaCozWWWE_d-95Z-56AXW-HPYx97oABW7FhS9Sl-msZeZg/https://www.amazon.com/dp/B0FGD5XZKZ/?_encoding=UTF8&pd_rd_i=B0FGD5XZKZ&pd_rd_i=B0FGD5XZKZ&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic "Sponsored video, click to navigate to featured page." [ref=e1392]
+                  - button "Play Sponsored Video" [ref=e1395] [cursor=pointer]:
+                    - img [ref=e1396]
+                - generic [ref=e1414]:
+                  - link "【Apple MFi Certified】Magnetic Wireless Charger 10FT Apple Magsafe Charger,2Pack Fast Mag-Safe Charging Wireless iPhone Charge Pad 10Foot USB C Block Adapter for iPhone 17 16 15 14 13 12 Series,AirPods" [ref=e1417] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JGZtJ9B_xYatF17WO7CeQO0AAAGdFkeIGQEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICA-H9k8/clv1c_ek-wxYHXFcbWDXHEa4vrJ16WtD5jqoAHTm0ZylVgHxlVKtP-TrDSmWksy3pwh5HFpdZ6RQ4nipS09hZzwB6yIsO8F9rf3vSTeT5mHuoGxME0ByDnzn3Q2O78_-mkBjDy5k4MJ6yvC6WsmJcRQs5Q52vbsa08FlHtit_u43uKXIeZWGjHd3X7nfKxr6nA8UquQHzSxs-b3sVM3578shjYVMh7SL-vlL6OVmrus3cMJs1tiwmR6osJoYHsAb_XWWxaniTKhWyEH6NwIEyPz0L6aiz7YzsIUbfR5J0WUFojNhrFqry6bFWGNz3fLLtQkTzl4q72eYhLBJEHEC8hKFEW-SzPI-WdsJYqseDUGq91aCokBZr_X7WGxZ5dKNKci69fP9t56AgL4rhX6uZczreLJA7Hysjn5YramWhaB5gvrN4_C2zKUn5aAIAUoit_p2TKUmxJ5mMpMNW-54vmXlwVC8KI6u4zAD8_gBGbIOn78MMZC7u-pZB-a4nDSglyILFtiyk-V03Hn-DcWt3HpSOp9Zp7uSMJ1PF3y9bWxLQaTl-inLicUzp9ThUfhkR3s4KfpwEiI5_J2hc3XOKwdfZoOcOowk54vCoMPMOvXbsDDJJsMxC8xLtpubChscj4sKHOhr5X4817-R4LDY6ir31nmOYy3Wq7giEe3L6p-DjzjlizFUzd5IZbbuR5QEOPTe93nsLBr74YEbVfNLYa8gxYM5nOURbW9aa7oeiBz28rNHmyjhDy8B-9u7w4fZnvvsfzjswmvJEzZdc75Rf7_zq3f9lkoqlxoCQaZCdTsFSqebw6ux_ncXFCyURaceIgP37VP-dCCvVzKo_dpBoNknAeL-jH56a_oVic57NhCAQIXWASNuAcXf0JkxTtBXs5G2lXUJ59-9FsgMbi50tV9O98xlhB_80Z_4ivQIpwUIZk_1PczkHmQ5acgrpO9NLmSd2hgqIUJAJgg6UA5RkT6fTZYBZL23N_BBUmdvEnviHBjp9Tc-W66iQZ8YiKsqj5fYXatmExFOmqRKfxa2Ujt3ZIKC568c8txJWgasv4bbnlVdxM-AanGQoJ5o-8tlYfHeObM7XyCpqGoEFTw1TCxfgq8OjL1Ebt2anZyNiBvN4x-lflhYmTM6MyzXZNo1fI0ZsVqhnJW6F6RlyC_tohRgtifodUnq6zlsM8pSSvzp2yaVrtawWGilmsgCym2T3Ovw5AJj515JUzy9LdpAaLQfaJsh2VMWeu4irwmdnHCdkPXKGjRcnftxjZSplUUXkk_QUgR8C6zyojg7fCTBWuq2BOZfJsw_64170Eeaznmqgbk-6zK6cECk96v1hW7T3asgqTpL4hxStGg5hF7EfV4cVU_QsNlYEMAQRxnGvs9McqHgvwpxySjqj2A0QTs3XxCW16e5B6E8w5sbp3tA2HE9xeUo5ZMf9kqCXozF0ywlhs8DO8jR_k51bEKv964ZtE4bZH8Wzu96MU2-rUoPyY16oJ3s2jwB8fbshR0uycQrtMLu4T_ZS0XPYzudDgeaCozWWWE_d-95Z-56AXW-HPYx97oABW7FhS9Sl-msZeZg/https://www.amazon.com/dp/B0FGD5XZKZ/?_encoding=UTF8&pd_rd_i=B0FGD5XZKZ&pd_rd_i=B0FGD5XZKZ&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - img "【Apple MFi Certified】Magnetic Wireless Charger 10FT Apple Magsafe Charger,2Pack Fast Mag-Safe Charging Wireless iPhone Charge Pad 10Foot USB C Block Adapter for iPhone 17 16 15 14 13 12 Series,AirPods" [ref=e1419]
+                  - generic [ref=e1421]:
+                    - link [ref=e1422] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JGZtJ9B_xYatF17WO7CeQO0AAAGdFkeIGQEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICA-H9k8/clv1c_ek-wxYHXFcbWDXHEa4vrJ16WtD5jqoAHTm0ZylVgHxlVKtP-TrDSmWksy3pwh5HFpdZ6RQ4nipS09hZzwB6yIsO8F9rf3vSTeT5mHuoGxME0ByDnzn3Q2O78_-mkBjDy5k4MJ6yvC6WsmJcRQs5Q52vbsa08FlHtit_u43uKXIeZWGjHd3X7nfKxr6nA8UquQHzSxs-b3sVM3578shjYVMh7SL-vlL6OVmrus3cMJs1tiwmR6osJoYHsAb_XWWxaniTKhWyEH6NwIEyPz0L6aiz7YzsIUbfR5J0WUFojNhrFqry6bFWGNz3fLLtQkTzl4q72eYhLBJEHEC8hKFEW-SzPI-WdsJYqseDUGq91aCokBZr_X7WGxZ5dKNKci69fP9t56AgL4rhX6uZczreLJA7Hysjn5YramWhaB5gvrN4_C2zKUn5aAIAUoit_p2TKUmxJ5mMpMNW-54vmXlwVC8KI6u4zAD8_gBGbIOn78MMZC7u-pZB-a4nDSglyILFtiyk-V03Hn-DcWt3HpSOp9Zp7uSMJ1PF3y9bWxLQaTl-inLicUzp9ThUfhkR3s4KfpwEiI5_J2hc3XOKwdfZoOcOowk54vCoMPMOvXbsDDJJsMxC8xLtpubChscj4sKHOhr5X4817-R4LDY6ir31nmOYy3Wq7giEe3L6p-DjzjlizFUzd5IZbbuR5QEOPTe93nsLBr74YEbVfNLYa8gxYM5nOURbW9aa7oeiBz28rNHmyjhDy8B-9u7w4fZnvvsfzjswmvJEzZdc75Rf7_zq3f9lkoqlxoCQaZCdTsFSqebw6ux_ncXFCyURaceIgP37VP-dCCvVzKo_dpBoNknAeL-jH56a_oVic57NhCAQIXWASNuAcXf0JkxTtBXs5G2lXUJ59-9FsgMbi50tV9O98xlhB_80Z_4ivQIpwUIZk_1PczkHmQ5acgrpO9NLmSd2hgqIUJAJgg6UA5RkT6fTZYBZL23N_BBUmdvEnviHBjp9Tc-W66iQZ8YiKsqj5fYXatmExFOmqRKfxa2Ujt3ZIKC568c8txJWgasv4bbnlVdxM-AanGQoJ5o-8tlYfHeObM7XyCpqGoEFTw1TCxfgq8OjL1Ebt2anZyNiBvN4x-lflhYmTM6MyzXZNo1fI0ZsVqhnJW6F6RlyC_tohRgtifodUnq6zlsM8pSSvzp2yaVrtawWGilmsgCym2T3Ovw5AJj515JUzy9LdpAaLQfaJsh2VMWeu4irwmdnHCdkPXKGjRcnftxjZSplUUXkk_QUgR8C6zyojg7fCTBWuq2BOZfJsw_64170Eeaznmqgbk-6zK6cECk96v1hW7T3asgqTpL4hxStGg5hF7EfV4cVU_QsNlYEMAQRxnGvs9McqHgvwpxySjqj2A0QTs3XxCW16e5B6E8w5sbp3tA2HE9xeUo5ZMf9kqCXozF0ywlhs8DO8jR_k51bEKv964ZtE4bZH8Wzu96MU2-rUoPyY16oJ3s2jwB8fbshR0uycQrtMLu4T_ZS0XPYzudDgeaCozWWWE_d-95Z-56AXW-HPYx97oABW7FhS9Sl-msZeZg/https://www.amazon.com/dp/B0FGD5XZKZ/?_encoding=UTF8&pd_rd_i=B0FGD5XZKZ&pd_rd_i=B0FGD5XZKZ&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic [ref=e1423]:
+                      - link [ref=e1424] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JGZtJ9B_xYatF17WO7CeQO0AAAGdFkeIGQEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICA-H9k8/clv1c_ek-wxYHXFcbWDXHEa4vrJ16WtD5jqoAHTm0ZylVgHxlVKtP-TrDSmWksy3pwh5HFpdZ6RQ4nipS09hZzwB6yIsO8F9rf3vSTeT5mHuoGxME0ByDnzn3Q2O78_-mkBjDy5k4MJ6yvC6WsmJcRQs5Q52vbsa08FlHtit_u43uKXIeZWGjHd3X7nfKxr6nA8UquQHzSxs-b3sVM3578shjYVMh7SL-vlL6OVmrus3cMJs1tiwmR6osJoYHsAb_XWWxaniTKhWyEH6NwIEyPz0L6aiz7YzsIUbfR5J0WUFojNhrFqry6bFWGNz3fLLtQkTzl4q72eYhLBJEHEC8hKFEW-SzPI-WdsJYqseDUGq91aCokBZr_X7WGxZ5dKNKci69fP9t56AgL4rhX6uZczreLJA7Hysjn5YramWhaB5gvrN4_C2zKUn5aAIAUoit_p2TKUmxJ5mMpMNW-54vmXlwVC8KI6u4zAD8_gBGbIOn78MMZC7u-pZB-a4nDSglyILFtiyk-V03Hn-DcWt3HpSOp9Zp7uSMJ1PF3y9bWxLQaTl-inLicUzp9ThUfhkR3s4KfpwEiI5_J2hc3XOKwdfZoOcOowk54vCoMPMOvXbsDDJJsMxC8xLtpubChscj4sKHOhr5X4817-R4LDY6ir31nmOYy3Wq7giEe3L6p-DjzjlizFUzd5IZbbuR5QEOPTe93nsLBr74YEbVfNLYa8gxYM5nOURbW9aa7oeiBz28rNHmyjhDy8B-9u7w4fZnvvsfzjswmvJEzZdc75Rf7_zq3f9lkoqlxoCQaZCdTsFSqebw6ux_ncXFCyURaceIgP37VP-dCCvVzKo_dpBoNknAeL-jH56a_oVic57NhCAQIXWASNuAcXf0JkxTtBXs5G2lXUJ59-9FsgMbi50tV9O98xlhB_80Z_4ivQIpwUIZk_1PczkHmQ5acgrpO9NLmSd2hgqIUJAJgg6UA5RkT6fTZYBZL23N_BBUmdvEnviHBjp9Tc-W66iQZ8YiKsqj5fYXatmExFOmqRKfxa2Ujt3ZIKC568c8txJWgasv4bbnlVdxM-AanGQoJ5o-8tlYfHeObM7XyCpqGoEFTw1TCxfgq8OjL1Ebt2anZyNiBvN4x-lflhYmTM6MyzXZNo1fI0ZsVqhnJW6F6RlyC_tohRgtifodUnq6zlsM8pSSvzp2yaVrtawWGilmsgCym2T3Ovw5AJj515JUzy9LdpAaLQfaJsh2VMWeu4irwmdnHCdkPXKGjRcnftxjZSplUUXkk_QUgR8C6zyojg7fCTBWuq2BOZfJsw_64170Eeaznmqgbk-6zK6cECk96v1hW7T3asgqTpL4hxStGg5hF7EfV4cVU_QsNlYEMAQRxnGvs9McqHgvwpxySjqj2A0QTs3XxCW16e5B6E8w5sbp3tA2HE9xeUo5ZMf9kqCXozF0ywlhs8DO8jR_k51bEKv964ZtE4bZH8Wzu96MU2-rUoPyY16oJ3s2jwB8fbshR0uycQrtMLu4T_ZS0XPYzudDgeaCozWWWE_d-95Z-56AXW-HPYx97oABW7FhS9Sl-msZeZg/https://www.amazon.com/dp/B0FGD5XZKZ/?_encoding=UTF8&pd_rd_i=B0FGD5XZKZ&pd_rd_i=B0FGD5XZKZ&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - link "【Apple MFi Certified】Magnetic Wireless Charger 10FT Apple Magsafe Charger,2Pack Fast Mag-Safe Charging Wireless iPhone Charge Pad 10Foot USB C Block Adapter for iPhone 17 16 15 14 13 12 Series,AirPods" [ref=e1425] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JGZtJ9B_xYatF17WO7CeQO0AAAGdFkeIGQEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICA-H9k8/clv1c_ek-wxYHXFcbWDXHEa4vrJ16WtD5jqoAHTm0ZylVgHxlVKtP-TrDSmWksy3pwh5HFpdZ6RQ4nipS09hZzwB6yIsO8F9rf3vSTeT5mHuoGxME0ByDnzn3Q2O78_-mkBjDy5k4MJ6yvC6WsmJcRQs5Q52vbsa08FlHtit_u43uKXIeZWGjHd3X7nfKxr6nA8UquQHzSxs-b3sVM3578shjYVMh7SL-vlL6OVmrus3cMJs1tiwmR6osJoYHsAb_XWWxaniTKhWyEH6NwIEyPz0L6aiz7YzsIUbfR5J0WUFojNhrFqry6bFWGNz3fLLtQkTzl4q72eYhLBJEHEC8hKFEW-SzPI-WdsJYqseDUGq91aCokBZr_X7WGxZ5dKNKci69fP9t56AgL4rhX6uZczreLJA7Hysjn5YramWhaB5gvrN4_C2zKUn5aAIAUoit_p2TKUmxJ5mMpMNW-54vmXlwVC8KI6u4zAD8_gBGbIOn78MMZC7u-pZB-a4nDSglyILFtiyk-V03Hn-DcWt3HpSOp9Zp7uSMJ1PF3y9bWxLQaTl-inLicUzp9ThUfhkR3s4KfpwEiI5_J2hc3XOKwdfZoOcOowk54vCoMPMOvXbsDDJJsMxC8xLtpubChscj4sKHOhr5X4817-R4LDY6ir31nmOYy3Wq7giEe3L6p-DjzjlizFUzd5IZbbuR5QEOPTe93nsLBr74YEbVfNLYa8gxYM5nOURbW9aa7oeiBz28rNHmyjhDy8B-9u7w4fZnvvsfzjswmvJEzZdc75Rf7_zq3f9lkoqlxoCQaZCdTsFSqebw6ux_ncXFCyURaceIgP37VP-dCCvVzKo_dpBoNknAeL-jH56a_oVic57NhCAQIXWASNuAcXf0JkxTtBXs5G2lXUJ59-9FsgMbi50tV9O98xlhB_80Z_4ivQIpwUIZk_1PczkHmQ5acgrpO9NLmSd2hgqIUJAJgg6UA5RkT6fTZYBZL23N_BBUmdvEnviHBjp9Tc-W66iQZ8YiKsqj5fYXatmExFOmqRKfxa2Ujt3ZIKC568c8txJWgasv4bbnlVdxM-AanGQoJ5o-8tlYfHeObM7XyCpqGoEFTw1TCxfgq8OjL1Ebt2anZyNiBvN4x-lflhYmTM6MyzXZNo1fI0ZsVqhnJW6F6RlyC_tohRgtifodUnq6zlsM8pSSvzp2yaVrtawWGilmsgCym2T3Ovw5AJj515JUzy9LdpAaLQfaJsh2VMWeu4irwmdnHCdkPXKGjRcnftxjZSplUUXkk_QUgR8C6zyojg7fCTBWuq2BOZfJsw_64170Eeaznmqgbk-6zK6cECk96v1hW7T3asgqTpL4hxStGg5hF7EfV4cVU_QsNlYEMAQRxnGvs9McqHgvwpxySjqj2A0QTs3XxCW16e5B6E8w5sbp3tA2HE9xeUo5ZMf9kqCXozF0ywlhs8DO8jR_k51bEKv964ZtE4bZH8Wzu96MU2-rUoPyY16oJ3s2jwB8fbshR0uycQrtMLu4T_ZS0XPYzudDgeaCozWWWE_d-95Z-56AXW-HPYx97oABW7FhS9Sl-msZeZg/https://www.amazon.com/dp/B0FGD5XZKZ/?_encoding=UTF8&pd_rd_i=B0FGD5XZKZ&pd_rd_i=B0FGD5XZKZ&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - link "Rated 4.2 out of 5 stars from 91 reviews" [ref=e1427] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JGZtJ9B_xYatF17WO7CeQO0AAAGdFkeIGQEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICA-H9k8/clv1c_ek-wxYHXFcbWDXHEa4vrJ16WtD5jqoAHTm0ZylVgHxlVKtP-TrDSmWksy3pwh5HFpdZ6RQ4nipS09hZzwB6yIsO8F9rf3vSTeT5mHuoGxME0ByDnzn3Q2O78_-mkBjDy5k4MJ6yvC6WsmJcRQs5Q52vbsa08FlHtit_u43uKXIeZWGjHd3X7nfKxr6nA8UquQHzSxs-b3sVM3578shjYVMh7SL-vlL6OVmrus3cMJs1tiwmR6osJoYHsAb_XWWxaniTKhWyEH6NwIEyPz0L6aiz7YzsIUbfR5J0WUFojNhrFqry6bFWGNz3fLLtQkTzl4q72eYhLBJEHEC8hKFEW-SzPI-WdsJYqseDUGq91aCokBZr_X7WGxZ5dKNKci69fP9t56AgL4rhX6uZczreLJA7Hysjn5YramWhaB5gvrN4_C2zKUn5aAIAUoit_p2TKUmxJ5mMpMNW-54vmXlwVC8KI6u4zAD8_gBGbIOn78MMZC7u-pZB-a4nDSglyILFtiyk-V03Hn-DcWt3HpSOp9Zp7uSMJ1PF3y9bWxLQaTl-inLicUzp9ThUfhkR3s4KfpwEiI5_J2hc3XOKwdfZoOcOowk54vCoMPMOvXbsDDJJsMxC8xLtpubChscj4sKHOhr5X4817-R4LDY6ir31nmOYy3Wq7giEe3L6p-DjzjlizFUzd5IZbbuR5QEOPTe93nsLBr74YEbVfNLYa8gxYM5nOURbW9aa7oeiBz28rNHmyjhDy8B-9u7w4fZnvvsfzjswmvJEzZdc75Rf7_zq3f9lkoqlxoCQaZCdTsFSqebw6ux_ncXFCyURaceIgP37VP-dCCvVzKo_dpBoNknAeL-jH56a_oVic57NhCAQIXWASNuAcXf0JkxTtBXs5G2lXUJ59-9FsgMbi50tV9O98xlhB_80Z_4ivQIpwUIZk_1PczkHmQ5acgrpO9NLmSd2hgqIUJAJgg6UA5RkT6fTZYBZL23N_BBUmdvEnviHBjp9Tc-W66iQZ8YiKsqj5fYXatmExFOmqRKfxa2Ujt3ZIKC568c8txJWgasv4bbnlVdxM-AanGQoJ5o-8tlYfHeObM7XyCpqGoEFTw1TCxfgq8OjL1Ebt2anZyNiBvN4x-lflhYmTM6MyzXZNo1fI0ZsVqhnJW6F6RlyC_tohRgtifodUnq6zlsM8pSSvzp2yaVrtawWGilmsgCym2T3Ovw5AJj515JUzy9LdpAaLQfaJsh2VMWeu4irwmdnHCdkPXKGjRcnftxjZSplUUXkk_QUgR8C6zyojg7fCTBWuq2BOZfJsw_64170Eeaznmqgbk-6zK6cECk96v1hW7T3asgqTpL4hxStGg5hF7EfV4cVU_QsNlYEMAQRxnGvs9McqHgvwpxySjqj2A0QTs3XxCW16e5B6E8w5sbp3tA2HE9xeUo5ZMf9kqCXozF0ywlhs8DO8jR_k51bEKv964ZtE4bZH8Wzu96MU2-rUoPyY16oJ3s2jwB8fbshR0uycQrtMLu4T_ZS0XPYzudDgeaCozWWWE_d-95Z-56AXW-HPYx97oABW7FhS9Sl-msZeZg/https://www.amazon.com/dp/B0FGD5XZKZ/?_encoding=UTF8&pd_rd_i=B0FGD5XZKZ&pd_rd_i=B0FGD5XZKZ&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - text: "4.2"
+                      - generic [ref=e1429]: 4.2 out of 5 stars
+                      - text: "91"
+            - listitem [ref=e1430]:
+              - generic [ref=e1435]:
+                - generic [ref=e1439]:
+                  - link "Sponsored video, click to navigate to featured page." [ref=e1440] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJkoanO9g6YFJueMVGrOVj0AAAGdFkeIGgEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBnZGmp/clv1c_ek-wBYHXErbWznynI-MgDzpZHJmQrgjI9Ja4jnTq-T8-DdvTu-WhgdVeUS97-wv_YPTwc7PR_EUEq6Lv1vw8yt8pF1CRuOsLby1t0KpqzQ4-hrBK5SlKKkjgYnp1q0iw6R_wOUhNxcjkrk_UTnKH0coT4NyXmi3KuewQrzUnwp4FQ5_zBdCKHI28x9UgMofV3yEK-olLGBTSTdBV9-jZUELQPf-fzEoUHaQf2LOSC8qjeGLFi0PdVQuvqdJl3pzrqEAUOcOBjM8bEjZCCh2Cv3Jmssoolr6Kx00zSlLKFxMcxdV8v1bxkthoGBoduwQdAdZVUspDIF4cT5xt9jgsDwDcbd8pdw6en_nXh1MTqoKOZpJNiKvYR3EbOxE6a2bB87TUMz7d0oBW41dwts2EJ2-c6mr-EWN3L6lpiatLan-I39TMkef_RwhK7SmF0zx4mmCS1R-myZlb8R2xaETuaCZkLi-Go6QUSCB3IVd4lxfvSd0crWsTVg1WWHkJS1msD5vVu3TDaGCJblkSZBDEwTPoU0jhyUKlXJdWLmg5UpCVQ1fNv3SsxYooTzlrczNAM5khmk4UO05mU8m-qC8Y0-Noi6TbLKeGcgzm2rX-eJ3WYWstBixuDYjwLFSOAuu_eI4aIg46WXmBE0u4fH7-wZ7pxKa9UyW4FNtWubnZlPcYmdbSFe1v9fXp8D4Ecoo5Qe_qAujyEcBQWsg4xBFph-4hUYRcPlxhAU-i5Dj-ecGoK8a6qT06cW7fCHXZwhyzbxJ-8wy-kamCSZSSvjBXuIgFjPeARgdOkVhgnP6M3lbWDhZZY4NWEqONxZsbCblUXPg7w4KHHKm3VVE-8QLLebz3c0Bgst4IHhhKHvY6WXbHa23cZ5607oc-rjOoSlIvan3R2bCGn4uERSNXSbOHfJZgRf-uHjb7eR4W0_3H1unIpiBGnkQBd12q9650uEvLAsPfSPZLFAz3EGraL8AGfK8Jafb5cuzvZZr38xSlkL7ANkKnuhLi9wu3Fl7bAIa_B9MQVVaN4px8pccyEVNagkMUcZUF7RJMUY5BcalzYNDKcyAiTJdrPErafwDf7VqMMJTCoH1i5z2hB_Myd_ThAf20GXakJsfpTd6jmfddVlAl-VUgxwuki8SkopwPTbqVz-nNHGnzMI2Rm0QBY8q0hy8y-3cw0V7E3H4ApdJQlDl8A6OhNN-Cd78hekMmaT0fG1h8NsRJyW-L_DwBGTsSUt-SY7VvGjr_hZCUVQ2rF7IFeIHVOtooHZ7h-kPpem7MLMBHJ2OhybfArlKrSC1oP9sYzRjd7eiJTOqvzkHS9gQpzOvm2SAnFQ_aa-wMZxPAQ1IeC3DqCxlvlUslshaKAFra4iUXWHWwuLF-i4-xCf5UzMMGlx5gI5yLwCfFxB9QR2VBwFwxx5rTEVvGOo33672vsi-vRr43R6_bAIdZONUOHb38ZHytND48Ye24uFhYf7NASHT7TWVzUeNWEPm85T7QkM_mkzLY0yY2e0fZzA62FDbwpUc_497VccaI3CWXH8_Hc2A3CiKFix1jzllnQEZg218KT3E/https://www.amazon.com/dp/B0DCZLGJGM/?_encoding=UTF8&pd_rd_i=B0DCZLGJGM&pd_rd_i=B0DCZLGJGM&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic "Sponsored video, click to navigate to featured page." [ref=e1441]
+                  - button "Play Sponsored Video" [ref=e1444] [cursor=pointer]:
+                    - img [ref=e1445]
+                - generic [ref=e1463]:
+                  - link "Apple MFi Certified 128GB Flash Drive for iPhone Thumb Drive Photo Stick, USB Memory Stick iPhone Flash Drive for Photos Videos, High Speed Jump Drive Compatible for iPhone/iPad/Android/PC (Blue)" [ref=e1466] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJkoanO9g6YFJueMVGrOVj0AAAGdFkeIGgEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBnZGmp/clv1c_ek-wBYHXErbWznynI-MgDzpZHJmQrgjI9Ja4jnTq-T8-DdvTu-WhgdVeUS97-wv_YPTwc7PR_EUEq6Lv1vw8yt8pF1CRuOsLby1t0KpqzQ4-hrBK5SlKKkjgYnp1q0iw6R_wOUhNxcjkrk_UTnKH0coT4NyXmi3KuewQrzUnwp4FQ5_zBdCKHI28x9UgMofV3yEK-olLGBTSTdBV9-jZUELQPf-fzEoUHaQf2LOSC8qjeGLFi0PdVQuvqdJl3pzrqEAUOcOBjM8bEjZCCh2Cv3Jmssoolr6Kx00zSlLKFxMcxdV8v1bxkthoGBoduwQdAdZVUspDIF4cT5xt9jgsDwDcbd8pdw6en_nXh1MTqoKOZpJNiKvYR3EbOxE6a2bB87TUMz7d0oBW41dwts2EJ2-c6mr-EWN3L6lpiatLan-I39TMkef_RwhK7SmF0zx4mmCS1R-myZlb8R2xaETuaCZkLi-Go6QUSCB3IVd4lxfvSd0crWsTVg1WWHkJS1msD5vVu3TDaGCJblkSZBDEwTPoU0jhyUKlXJdWLmg5UpCVQ1fNv3SsxYooTzlrczNAM5khmk4UO05mU8m-qC8Y0-Noi6TbLKeGcgzm2rX-eJ3WYWstBixuDYjwLFSOAuu_eI4aIg46WXmBE0u4fH7-wZ7pxKa9UyW4FNtWubnZlPcYmdbSFe1v9fXp8D4Ecoo5Qe_qAujyEcBQWsg4xBFph-4hUYRcPlxhAU-i5Dj-ecGoK8a6qT06cW7fCHXZwhyzbxJ-8wy-kamCSZSSvjBXuIgFjPeARgdOkVhgnP6M3lbWDhZZY4NWEqONxZsbCblUXPg7w4KHHKm3VVE-8QLLebz3c0Bgst4IHhhKHvY6WXbHa23cZ5607oc-rjOoSlIvan3R2bCGn4uERSNXSbOHfJZgRf-uHjb7eR4W0_3H1unIpiBGnkQBd12q9650uEvLAsPfSPZLFAz3EGraL8AGfK8Jafb5cuzvZZr38xSlkL7ANkKnuhLi9wu3Fl7bAIa_B9MQVVaN4px8pccyEVNagkMUcZUF7RJMUY5BcalzYNDKcyAiTJdrPErafwDf7VqMMJTCoH1i5z2hB_Myd_ThAf20GXakJsfpTd6jmfddVlAl-VUgxwuki8SkopwPTbqVz-nNHGnzMI2Rm0QBY8q0hy8y-3cw0V7E3H4ApdJQlDl8A6OhNN-Cd78hekMmaT0fG1h8NsRJyW-L_DwBGTsSUt-SY7VvGjr_hZCUVQ2rF7IFeIHVOtooHZ7h-kPpem7MLMBHJ2OhybfArlKrSC1oP9sYzRjd7eiJTOqvzkHS9gQpzOvm2SAnFQ_aa-wMZxPAQ1IeC3DqCxlvlUslshaKAFra4iUXWHWwuLF-i4-xCf5UzMMGlx5gI5yLwCfFxB9QR2VBwFwxx5rTEVvGOo33672vsi-vRr43R6_bAIdZONUOHb38ZHytND48Ye24uFhYf7NASHT7TWVzUeNWEPm85T7QkM_mkzLY0yY2e0fZzA62FDbwpUc_497VccaI3CWXH8_Hc2A3CiKFix1jzllnQEZg218KT3E/https://www.amazon.com/dp/B0DCZLGJGM/?_encoding=UTF8&pd_rd_i=B0DCZLGJGM&pd_rd_i=B0DCZLGJGM&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - img "Apple MFi Certified 128GB Flash Drive for iPhone Thumb Drive Photo Stick, USB Memory Stick iPhone Flash Drive for Photos Videos, High Speed Jump Drive Compatible for iPhone/iPad/Android/PC (Blue)" [ref=e1468]
+                  - generic [ref=e1470]:
+                    - link [ref=e1471] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJkoanO9g6YFJueMVGrOVj0AAAGdFkeIGgEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBnZGmp/clv1c_ek-wBYHXErbWznynI-MgDzpZHJmQrgjI9Ja4jnTq-T8-DdvTu-WhgdVeUS97-wv_YPTwc7PR_EUEq6Lv1vw8yt8pF1CRuOsLby1t0KpqzQ4-hrBK5SlKKkjgYnp1q0iw6R_wOUhNxcjkrk_UTnKH0coT4NyXmi3KuewQrzUnwp4FQ5_zBdCKHI28x9UgMofV3yEK-olLGBTSTdBV9-jZUELQPf-fzEoUHaQf2LOSC8qjeGLFi0PdVQuvqdJl3pzrqEAUOcOBjM8bEjZCCh2Cv3Jmssoolr6Kx00zSlLKFxMcxdV8v1bxkthoGBoduwQdAdZVUspDIF4cT5xt9jgsDwDcbd8pdw6en_nXh1MTqoKOZpJNiKvYR3EbOxE6a2bB87TUMz7d0oBW41dwts2EJ2-c6mr-EWN3L6lpiatLan-I39TMkef_RwhK7SmF0zx4mmCS1R-myZlb8R2xaETuaCZkLi-Go6QUSCB3IVd4lxfvSd0crWsTVg1WWHkJS1msD5vVu3TDaGCJblkSZBDEwTPoU0jhyUKlXJdWLmg5UpCVQ1fNv3SsxYooTzlrczNAM5khmk4UO05mU8m-qC8Y0-Noi6TbLKeGcgzm2rX-eJ3WYWstBixuDYjwLFSOAuu_eI4aIg46WXmBE0u4fH7-wZ7pxKa9UyW4FNtWubnZlPcYmdbSFe1v9fXp8D4Ecoo5Qe_qAujyEcBQWsg4xBFph-4hUYRcPlxhAU-i5Dj-ecGoK8a6qT06cW7fCHXZwhyzbxJ-8wy-kamCSZSSvjBXuIgFjPeARgdOkVhgnP6M3lbWDhZZY4NWEqONxZsbCblUXPg7w4KHHKm3VVE-8QLLebz3c0Bgst4IHhhKHvY6WXbHa23cZ5607oc-rjOoSlIvan3R2bCGn4uERSNXSbOHfJZgRf-uHjb7eR4W0_3H1unIpiBGnkQBd12q9650uEvLAsPfSPZLFAz3EGraL8AGfK8Jafb5cuzvZZr38xSlkL7ANkKnuhLi9wu3Fl7bAIa_B9MQVVaN4px8pccyEVNagkMUcZUF7RJMUY5BcalzYNDKcyAiTJdrPErafwDf7VqMMJTCoH1i5z2hB_Myd_ThAf20GXakJsfpTd6jmfddVlAl-VUgxwuki8SkopwPTbqVz-nNHGnzMI2Rm0QBY8q0hy8y-3cw0V7E3H4ApdJQlDl8A6OhNN-Cd78hekMmaT0fG1h8NsRJyW-L_DwBGTsSUt-SY7VvGjr_hZCUVQ2rF7IFeIHVOtooHZ7h-kPpem7MLMBHJ2OhybfArlKrSC1oP9sYzRjd7eiJTOqvzkHS9gQpzOvm2SAnFQ_aa-wMZxPAQ1IeC3DqCxlvlUslshaKAFra4iUXWHWwuLF-i4-xCf5UzMMGlx5gI5yLwCfFxB9QR2VBwFwxx5rTEVvGOo33672vsi-vRr43R6_bAIdZONUOHb38ZHytND48Ye24uFhYf7NASHT7TWVzUeNWEPm85T7QkM_mkzLY0yY2e0fZzA62FDbwpUc_497VccaI3CWXH8_Hc2A3CiKFix1jzllnQEZg218KT3E/https://www.amazon.com/dp/B0DCZLGJGM/?_encoding=UTF8&pd_rd_i=B0DCZLGJGM&pd_rd_i=B0DCZLGJGM&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic [ref=e1472]:
+                      - link [ref=e1473] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJkoanO9g6YFJueMVGrOVj0AAAGdFkeIGgEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBnZGmp/clv1c_ek-wBYHXErbWznynI-MgDzpZHJmQrgjI9Ja4jnTq-T8-DdvTu-WhgdVeUS97-wv_YPTwc7PR_EUEq6Lv1vw8yt8pF1CRuOsLby1t0KpqzQ4-hrBK5SlKKkjgYnp1q0iw6R_wOUhNxcjkrk_UTnKH0coT4NyXmi3KuewQrzUnwp4FQ5_zBdCKHI28x9UgMofV3yEK-olLGBTSTdBV9-jZUELQPf-fzEoUHaQf2LOSC8qjeGLFi0PdVQuvqdJl3pzrqEAUOcOBjM8bEjZCCh2Cv3Jmssoolr6Kx00zSlLKFxMcxdV8v1bxkthoGBoduwQdAdZVUspDIF4cT5xt9jgsDwDcbd8pdw6en_nXh1MTqoKOZpJNiKvYR3EbOxE6a2bB87TUMz7d0oBW41dwts2EJ2-c6mr-EWN3L6lpiatLan-I39TMkef_RwhK7SmF0zx4mmCS1R-myZlb8R2xaETuaCZkLi-Go6QUSCB3IVd4lxfvSd0crWsTVg1WWHkJS1msD5vVu3TDaGCJblkSZBDEwTPoU0jhyUKlXJdWLmg5UpCVQ1fNv3SsxYooTzlrczNAM5khmk4UO05mU8m-qC8Y0-Noi6TbLKeGcgzm2rX-eJ3WYWstBixuDYjwLFSOAuu_eI4aIg46WXmBE0u4fH7-wZ7pxKa9UyW4FNtWubnZlPcYmdbSFe1v9fXp8D4Ecoo5Qe_qAujyEcBQWsg4xBFph-4hUYRcPlxhAU-i5Dj-ecGoK8a6qT06cW7fCHXZwhyzbxJ-8wy-kamCSZSSvjBXuIgFjPeARgdOkVhgnP6M3lbWDhZZY4NWEqONxZsbCblUXPg7w4KHHKm3VVE-8QLLebz3c0Bgst4IHhhKHvY6WXbHa23cZ5607oc-rjOoSlIvan3R2bCGn4uERSNXSbOHfJZgRf-uHjb7eR4W0_3H1unIpiBGnkQBd12q9650uEvLAsPfSPZLFAz3EGraL8AGfK8Jafb5cuzvZZr38xSlkL7ANkKnuhLi9wu3Fl7bAIa_B9MQVVaN4px8pccyEVNagkMUcZUF7RJMUY5BcalzYNDKcyAiTJdrPErafwDf7VqMMJTCoH1i5z2hB_Myd_ThAf20GXakJsfpTd6jmfddVlAl-VUgxwuki8SkopwPTbqVz-nNHGnzMI2Rm0QBY8q0hy8y-3cw0V7E3H4ApdJQlDl8A6OhNN-Cd78hekMmaT0fG1h8NsRJyW-L_DwBGTsSUt-SY7VvGjr_hZCUVQ2rF7IFeIHVOtooHZ7h-kPpem7MLMBHJ2OhybfArlKrSC1oP9sYzRjd7eiJTOqvzkHS9gQpzOvm2SAnFQ_aa-wMZxPAQ1IeC3DqCxlvlUslshaKAFra4iUXWHWwuLF-i4-xCf5UzMMGlx5gI5yLwCfFxB9QR2VBwFwxx5rTEVvGOo33672vsi-vRr43R6_bAIdZONUOHb38ZHytND48Ye24uFhYf7NASHT7TWVzUeNWEPm85T7QkM_mkzLY0yY2e0fZzA62FDbwpUc_497VccaI3CWXH8_Hc2A3CiKFix1jzllnQEZg218KT3E/https://www.amazon.com/dp/B0DCZLGJGM/?_encoding=UTF8&pd_rd_i=B0DCZLGJGM&pd_rd_i=B0DCZLGJGM&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - link "Apple MFi Certified 128GB Flash Drive for iPhone Thumb Drive Photo Stick, USB Memory Stick iPhone Flash Drive for Photos Videos, High Speed Jump Drive Compatible for iPhone/iPad/Android/PC (Blue)" [ref=e1474] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJkoanO9g6YFJueMVGrOVj0AAAGdFkeIGgEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBnZGmp/clv1c_ek-wBYHXErbWznynI-MgDzpZHJmQrgjI9Ja4jnTq-T8-DdvTu-WhgdVeUS97-wv_YPTwc7PR_EUEq6Lv1vw8yt8pF1CRuOsLby1t0KpqzQ4-hrBK5SlKKkjgYnp1q0iw6R_wOUhNxcjkrk_UTnKH0coT4NyXmi3KuewQrzUnwp4FQ5_zBdCKHI28x9UgMofV3yEK-olLGBTSTdBV9-jZUELQPf-fzEoUHaQf2LOSC8qjeGLFi0PdVQuvqdJl3pzrqEAUOcOBjM8bEjZCCh2Cv3Jmssoolr6Kx00zSlLKFxMcxdV8v1bxkthoGBoduwQdAdZVUspDIF4cT5xt9jgsDwDcbd8pdw6en_nXh1MTqoKOZpJNiKvYR3EbOxE6a2bB87TUMz7d0oBW41dwts2EJ2-c6mr-EWN3L6lpiatLan-I39TMkef_RwhK7SmF0zx4mmCS1R-myZlb8R2xaETuaCZkLi-Go6QUSCB3IVd4lxfvSd0crWsTVg1WWHkJS1msD5vVu3TDaGCJblkSZBDEwTPoU0jhyUKlXJdWLmg5UpCVQ1fNv3SsxYooTzlrczNAM5khmk4UO05mU8m-qC8Y0-Noi6TbLKeGcgzm2rX-eJ3WYWstBixuDYjwLFSOAuu_eI4aIg46WXmBE0u4fH7-wZ7pxKa9UyW4FNtWubnZlPcYmdbSFe1v9fXp8D4Ecoo5Qe_qAujyEcBQWsg4xBFph-4hUYRcPlxhAU-i5Dj-ecGoK8a6qT06cW7fCHXZwhyzbxJ-8wy-kamCSZSSvjBXuIgFjPeARgdOkVhgnP6M3lbWDhZZY4NWEqONxZsbCblUXPg7w4KHHKm3VVE-8QLLebz3c0Bgst4IHhhKHvY6WXbHa23cZ5607oc-rjOoSlIvan3R2bCGn4uERSNXSbOHfJZgRf-uHjb7eR4W0_3H1unIpiBGnkQBd12q9650uEvLAsPfSPZLFAz3EGraL8AGfK8Jafb5cuzvZZr38xSlkL7ANkKnuhLi9wu3Fl7bAIa_B9MQVVaN4px8pccyEVNagkMUcZUF7RJMUY5BcalzYNDKcyAiTJdrPErafwDf7VqMMJTCoH1i5z2hB_Myd_ThAf20GXakJsfpTd6jmfddVlAl-VUgxwuki8SkopwPTbqVz-nNHGnzMI2Rm0QBY8q0hy8y-3cw0V7E3H4ApdJQlDl8A6OhNN-Cd78hekMmaT0fG1h8NsRJyW-L_DwBGTsSUt-SY7VvGjr_hZCUVQ2rF7IFeIHVOtooHZ7h-kPpem7MLMBHJ2OhybfArlKrSC1oP9sYzRjd7eiJTOqvzkHS9gQpzOvm2SAnFQ_aa-wMZxPAQ1IeC3DqCxlvlUslshaKAFra4iUXWHWwuLF-i4-xCf5UzMMGlx5gI5yLwCfFxB9QR2VBwFwxx5rTEVvGOo33672vsi-vRr43R6_bAIdZONUOHb38ZHytND48Ye24uFhYf7NASHT7TWVzUeNWEPm85T7QkM_mkzLY0yY2e0fZzA62FDbwpUc_497VccaI3CWXH8_Hc2A3CiKFix1jzllnQEZg218KT3E/https://www.amazon.com/dp/B0DCZLGJGM/?_encoding=UTF8&pd_rd_i=B0DCZLGJGM&pd_rd_i=B0DCZLGJGM&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - link "Rated 4.2 out of 5 stars from 2,389 reviews" [ref=e1476] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JJkoanO9g6YFJueMVGrOVj0AAAGdFkeIGgEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBnZGmp/clv1c_ek-wBYHXErbWznynI-MgDzpZHJmQrgjI9Ja4jnTq-T8-DdvTu-WhgdVeUS97-wv_YPTwc7PR_EUEq6Lv1vw8yt8pF1CRuOsLby1t0KpqzQ4-hrBK5SlKKkjgYnp1q0iw6R_wOUhNxcjkrk_UTnKH0coT4NyXmi3KuewQrzUnwp4FQ5_zBdCKHI28x9UgMofV3yEK-olLGBTSTdBV9-jZUELQPf-fzEoUHaQf2LOSC8qjeGLFi0PdVQuvqdJl3pzrqEAUOcOBjM8bEjZCCh2Cv3Jmssoolr6Kx00zSlLKFxMcxdV8v1bxkthoGBoduwQdAdZVUspDIF4cT5xt9jgsDwDcbd8pdw6en_nXh1MTqoKOZpJNiKvYR3EbOxE6a2bB87TUMz7d0oBW41dwts2EJ2-c6mr-EWN3L6lpiatLan-I39TMkef_RwhK7SmF0zx4mmCS1R-myZlb8R2xaETuaCZkLi-Go6QUSCB3IVd4lxfvSd0crWsTVg1WWHkJS1msD5vVu3TDaGCJblkSZBDEwTPoU0jhyUKlXJdWLmg5UpCVQ1fNv3SsxYooTzlrczNAM5khmk4UO05mU8m-qC8Y0-Noi6TbLKeGcgzm2rX-eJ3WYWstBixuDYjwLFSOAuu_eI4aIg46WXmBE0u4fH7-wZ7pxKa9UyW4FNtWubnZlPcYmdbSFe1v9fXp8D4Ecoo5Qe_qAujyEcBQWsg4xBFph-4hUYRcPlxhAU-i5Dj-ecGoK8a6qT06cW7fCHXZwhyzbxJ-8wy-kamCSZSSvjBXuIgFjPeARgdOkVhgnP6M3lbWDhZZY4NWEqONxZsbCblUXPg7w4KHHKm3VVE-8QLLebz3c0Bgst4IHhhKHvY6WXbHa23cZ5607oc-rjOoSlIvan3R2bCGn4uERSNXSbOHfJZgRf-uHjb7eR4W0_3H1unIpiBGnkQBd12q9650uEvLAsPfSPZLFAz3EGraL8AGfK8Jafb5cuzvZZr38xSlkL7ANkKnuhLi9wu3Fl7bAIa_B9MQVVaN4px8pccyEVNagkMUcZUF7RJMUY5BcalzYNDKcyAiTJdrPErafwDf7VqMMJTCoH1i5z2hB_Myd_ThAf20GXakJsfpTd6jmfddVlAl-VUgxwuki8SkopwPTbqVz-nNHGnzMI2Rm0QBY8q0hy8y-3cw0V7E3H4ApdJQlDl8A6OhNN-Cd78hekMmaT0fG1h8NsRJyW-L_DwBGTsSUt-SY7VvGjr_hZCUVQ2rF7IFeIHVOtooHZ7h-kPpem7MLMBHJ2OhybfArlKrSC1oP9sYzRjd7eiJTOqvzkHS9gQpzOvm2SAnFQ_aa-wMZxPAQ1IeC3DqCxlvlUslshaKAFra4iUXWHWwuLF-i4-xCf5UzMMGlx5gI5yLwCfFxB9QR2VBwFwxx5rTEVvGOo33672vsi-vRr43R6_bAIdZONUOHb38ZHytND48Ye24uFhYf7NASHT7TWVzUeNWEPm85T7QkM_mkzLY0yY2e0fZzA62FDbwpUc_497VccaI3CWXH8_Hc2A3CiKFix1jzllnQEZg218KT3E/https://www.amazon.com/dp/B0DCZLGJGM/?_encoding=UTF8&pd_rd_i=B0DCZLGJGM&pd_rd_i=B0DCZLGJGM&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - text: "4.2"
+                      - generic [ref=e1478]: 4.2 out of 5 stars
+                      - text: 2,389
+            - listitem [ref=e1479]:
+              - generic [ref=e1484]:
+                - generic [ref=e1488]:
+                  - link "Sponsored video, click to navigate to featured page." [ref=e1489] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwP24_t6QqsqdPIVWl-v9wAAAGdFkeIGwEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICCeDE2R/clv1c_ek-wxYHXLbbWDdHYVp8JHgIJ7b4aDJo0U9GZUWyij1OLBc6mrTS73ETQsWsZ1wt4A3U3fw5-Fxrye5e7klFRtRTwSSArelCDOplgD6jjUh0Wu526ev8iGmf6trk0I360H0YW5GFJb45l2MTpxsIJOrX3sN2bnB1aEqH4r5erTYwvU2GJ0CI0U1W5vug79LIeqw-rF3ldSzcY9aea9krUt_3-j10TNnw_3BB6bb3sbtHZ2Zj2Pa-y6FXDTcJk1818GIakEk1W-Fr0XxRHGe-lVkuNhSdjN47eakygxiM1aNr4HvED2yyBOR-Ai0KuJ44kc1Gmh_3cN5yVGh0cecLPOSYuNdRtI-RmhiUy5HUnval9lrVko6drYw5HPbaPjhpfRaz-sp9qP0Zk08AeqHa_V5giOAbaBhBhod5Qm_kTqWOeJ2TLQgr6mFsB4SssArVAc-KKZkIhNFXtNp8cZzyTPqNdCA0GNwUeqs2UyHffdkEnVnqxi3LuLKlwYHiSbGwDfsx68cWcvWYSXfJQqqJQpxp7UbVmixsWQymGx6oZZx98iekGbQU23Nfj21zm6aNEKlQGIZBKtE-lbK96SRqB70TjOH1owEtQ8tvDjqPN17dY9joZZcs28auMOM9NeKROaV9W0GlHcdy3sw8KPl7TD_CBSvb5mjmc7KpNaDvxviWbCcwc5Ip72g91-poofJpD9mLxm4DnhHkgOSQOz4yWo99RAZQlg7bC45ShO38ZQTrbZJ91AiBj2PypTcGUhvvrMa3O31iFDCdymPdNA5l-r-L_5kRxvySap24Wa7G6-wQ12ww075OsZ8dhbcW02LSzGQXf4O86AmkVHnaNlAoKYcnqcXEu-ACwXfJ_ysMpyGnLiqbYNoIOha7TKgq9sN3yjwzsnPpexS2CegDamCE9xbluQd6O_BCJjs1cdFmVAy4yiNS8tWNH5brtJ7IPFhAew7wCrYguT8asqs4apO_5TjvTGhj73-xcbgD0hOaZ54ia87RbguE2-UyLR3nhtxsV3OMKA1J1WLFDjqoi-1Trn5XUvTDBWlCTtcr2dLuBiCnzIlMe21u3rJ3ShN6mSYWcLCBdM_l_eyMRfcAwfrleMwUJFtXCNPzAlLlX4F6uZth6EzJl-IqB0kINg95EVyhwYJoL8mP-ibbxTr6twLi4qSSmGUxVPyFZaP0tuy8baO9KPrrF8S-SQCeypFGrfYY-5cSiGPRnAmP1moh1NUzhyNcZ2ZpRBSBFhKW84iEYg1J_IR9vSDFLfyiN5UHwR90EmxHyC0EZHYoVkrPsI_8wOIs6P1KjylDwZ1CnTeQOatX2hofSzeiSQbOZSFKubcAJALKnbQkDVVctJXmjzX319A9Loncd24ZlKJHWBMCwFH0vmfmjZNeNSyPwvzm--s-o8gOTQOvYbvF07QyzieCPHfOKb6EfH7kCSxV4XT5uvVsA25uBPANKoJi0mzzGMmz8DhRZU9MUyz0FtMF6swDn39TQF_ttw7oW94DzIq8GWtjMu6rVixZFPwX5wsqRGlEBaUG3kTjQNGiqROsE9msbeP9ZYvwy1VGcL308/https://www.amazon.com/dp/B0CNT34ZQD/?_encoding=UTF8&pd_rd_i=B0CNT34ZQD&pd_rd_i=B0CNT34ZQD&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic "Sponsored video, click to navigate to featured page." [ref=e1490]
+                  - button "Play Sponsored Video" [ref=e1493] [cursor=pointer]:
+                    - img [ref=e1494]
+                - generic [ref=e1512]:
+                  - link "MFi Certified 128GB Flash Drive for iPhone Photo Stick, USB Thumb Drive Memory Stick High Speed USB Drive Photo Storage for iPhone Flash Drive Compatible for iPhone/iPad/Android/PC" [ref=e1515] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwP24_t6QqsqdPIVWl-v9wAAAGdFkeIGwEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICCeDE2R/clv1c_ek-wxYHXLbbWDdHYVp8JHgIJ7b4aDJo0U9GZUWyij1OLBc6mrTS73ETQsWsZ1wt4A3U3fw5-Fxrye5e7klFRtRTwSSArelCDOplgD6jjUh0Wu526ev8iGmf6trk0I360H0YW5GFJb45l2MTpxsIJOrX3sN2bnB1aEqH4r5erTYwvU2GJ0CI0U1W5vug79LIeqw-rF3ldSzcY9aea9krUt_3-j10TNnw_3BB6bb3sbtHZ2Zj2Pa-y6FXDTcJk1818GIakEk1W-Fr0XxRHGe-lVkuNhSdjN47eakygxiM1aNr4HvED2yyBOR-Ai0KuJ44kc1Gmh_3cN5yVGh0cecLPOSYuNdRtI-RmhiUy5HUnval9lrVko6drYw5HPbaPjhpfRaz-sp9qP0Zk08AeqHa_V5giOAbaBhBhod5Qm_kTqWOeJ2TLQgr6mFsB4SssArVAc-KKZkIhNFXtNp8cZzyTPqNdCA0GNwUeqs2UyHffdkEnVnqxi3LuLKlwYHiSbGwDfsx68cWcvWYSXfJQqqJQpxp7UbVmixsWQymGx6oZZx98iekGbQU23Nfj21zm6aNEKlQGIZBKtE-lbK96SRqB70TjOH1owEtQ8tvDjqPN17dY9joZZcs28auMOM9NeKROaV9W0GlHcdy3sw8KPl7TD_CBSvb5mjmc7KpNaDvxviWbCcwc5Ip72g91-poofJpD9mLxm4DnhHkgOSQOz4yWo99RAZQlg7bC45ShO38ZQTrbZJ91AiBj2PypTcGUhvvrMa3O31iFDCdymPdNA5l-r-L_5kRxvySap24Wa7G6-wQ12ww075OsZ8dhbcW02LSzGQXf4O86AmkVHnaNlAoKYcnqcXEu-ACwXfJ_ysMpyGnLiqbYNoIOha7TKgq9sN3yjwzsnPpexS2CegDamCE9xbluQd6O_BCJjs1cdFmVAy4yiNS8tWNH5brtJ7IPFhAew7wCrYguT8asqs4apO_5TjvTGhj73-xcbgD0hOaZ54ia87RbguE2-UyLR3nhtxsV3OMKA1J1WLFDjqoi-1Trn5XUvTDBWlCTtcr2dLuBiCnzIlMe21u3rJ3ShN6mSYWcLCBdM_l_eyMRfcAwfrleMwUJFtXCNPzAlLlX4F6uZth6EzJl-IqB0kINg95EVyhwYJoL8mP-ibbxTr6twLi4qSSmGUxVPyFZaP0tuy8baO9KPrrF8S-SQCeypFGrfYY-5cSiGPRnAmP1moh1NUzhyNcZ2ZpRBSBFhKW84iEYg1J_IR9vSDFLfyiN5UHwR90EmxHyC0EZHYoVkrPsI_8wOIs6P1KjylDwZ1CnTeQOatX2hofSzeiSQbOZSFKubcAJALKnbQkDVVctJXmjzX319A9Loncd24ZlKJHWBMCwFH0vmfmjZNeNSyPwvzm--s-o8gOTQOvYbvF07QyzieCPHfOKb6EfH7kCSxV4XT5uvVsA25uBPANKoJi0mzzGMmz8DhRZU9MUyz0FtMF6swDn39TQF_ttw7oW94DzIq8GWtjMu6rVixZFPwX5wsqRGlEBaUG3kTjQNGiqROsE9msbeP9ZYvwy1VGcL308/https://www.amazon.com/dp/B0CNT34ZQD/?_encoding=UTF8&pd_rd_i=B0CNT34ZQD&pd_rd_i=B0CNT34ZQD&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - img "MFi Certified 128GB Flash Drive for iPhone Photo Stick, USB Thumb Drive Memory Stick High Speed USB Drive Photo Storage for iPhone Flash Drive Compatible for iPhone/iPad/Android/PC" [ref=e1517]
+                  - generic [ref=e1519]:
+                    - link [ref=e1520] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwP24_t6QqsqdPIVWl-v9wAAAGdFkeIGwEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICCeDE2R/clv1c_ek-wxYHXLbbWDdHYVp8JHgIJ7b4aDJo0U9GZUWyij1OLBc6mrTS73ETQsWsZ1wt4A3U3fw5-Fxrye5e7klFRtRTwSSArelCDOplgD6jjUh0Wu526ev8iGmf6trk0I360H0YW5GFJb45l2MTpxsIJOrX3sN2bnB1aEqH4r5erTYwvU2GJ0CI0U1W5vug79LIeqw-rF3ldSzcY9aea9krUt_3-j10TNnw_3BB6bb3sbtHZ2Zj2Pa-y6FXDTcJk1818GIakEk1W-Fr0XxRHGe-lVkuNhSdjN47eakygxiM1aNr4HvED2yyBOR-Ai0KuJ44kc1Gmh_3cN5yVGh0cecLPOSYuNdRtI-RmhiUy5HUnval9lrVko6drYw5HPbaPjhpfRaz-sp9qP0Zk08AeqHa_V5giOAbaBhBhod5Qm_kTqWOeJ2TLQgr6mFsB4SssArVAc-KKZkIhNFXtNp8cZzyTPqNdCA0GNwUeqs2UyHffdkEnVnqxi3LuLKlwYHiSbGwDfsx68cWcvWYSXfJQqqJQpxp7UbVmixsWQymGx6oZZx98iekGbQU23Nfj21zm6aNEKlQGIZBKtE-lbK96SRqB70TjOH1owEtQ8tvDjqPN17dY9joZZcs28auMOM9NeKROaV9W0GlHcdy3sw8KPl7TD_CBSvb5mjmc7KpNaDvxviWbCcwc5Ip72g91-poofJpD9mLxm4DnhHkgOSQOz4yWo99RAZQlg7bC45ShO38ZQTrbZJ91AiBj2PypTcGUhvvrMa3O31iFDCdymPdNA5l-r-L_5kRxvySap24Wa7G6-wQ12ww075OsZ8dhbcW02LSzGQXf4O86AmkVHnaNlAoKYcnqcXEu-ACwXfJ_ysMpyGnLiqbYNoIOha7TKgq9sN3yjwzsnPpexS2CegDamCE9xbluQd6O_BCJjs1cdFmVAy4yiNS8tWNH5brtJ7IPFhAew7wCrYguT8asqs4apO_5TjvTGhj73-xcbgD0hOaZ54ia87RbguE2-UyLR3nhtxsV3OMKA1J1WLFDjqoi-1Trn5XUvTDBWlCTtcr2dLuBiCnzIlMe21u3rJ3ShN6mSYWcLCBdM_l_eyMRfcAwfrleMwUJFtXCNPzAlLlX4F6uZth6EzJl-IqB0kINg95EVyhwYJoL8mP-ibbxTr6twLi4qSSmGUxVPyFZaP0tuy8baO9KPrrF8S-SQCeypFGrfYY-5cSiGPRnAmP1moh1NUzhyNcZ2ZpRBSBFhKW84iEYg1J_IR9vSDFLfyiN5UHwR90EmxHyC0EZHYoVkrPsI_8wOIs6P1KjylDwZ1CnTeQOatX2hofSzeiSQbOZSFKubcAJALKnbQkDVVctJXmjzX319A9Loncd24ZlKJHWBMCwFH0vmfmjZNeNSyPwvzm--s-o8gOTQOvYbvF07QyzieCPHfOKb6EfH7kCSxV4XT5uvVsA25uBPANKoJi0mzzGMmz8DhRZU9MUyz0FtMF6swDn39TQF_ttw7oW94DzIq8GWtjMu6rVixZFPwX5wsqRGlEBaUG3kTjQNGiqROsE9msbeP9ZYvwy1VGcL308/https://www.amazon.com/dp/B0CNT34ZQD/?_encoding=UTF8&pd_rd_i=B0CNT34ZQD&pd_rd_i=B0CNT34ZQD&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic [ref=e1521]:
+                      - link [ref=e1522] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwP24_t6QqsqdPIVWl-v9wAAAGdFkeIGwEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICCeDE2R/clv1c_ek-wxYHXLbbWDdHYVp8JHgIJ7b4aDJo0U9GZUWyij1OLBc6mrTS73ETQsWsZ1wt4A3U3fw5-Fxrye5e7klFRtRTwSSArelCDOplgD6jjUh0Wu526ev8iGmf6trk0I360H0YW5GFJb45l2MTpxsIJOrX3sN2bnB1aEqH4r5erTYwvU2GJ0CI0U1W5vug79LIeqw-rF3ldSzcY9aea9krUt_3-j10TNnw_3BB6bb3sbtHZ2Zj2Pa-y6FXDTcJk1818GIakEk1W-Fr0XxRHGe-lVkuNhSdjN47eakygxiM1aNr4HvED2yyBOR-Ai0KuJ44kc1Gmh_3cN5yVGh0cecLPOSYuNdRtI-RmhiUy5HUnval9lrVko6drYw5HPbaPjhpfRaz-sp9qP0Zk08AeqHa_V5giOAbaBhBhod5Qm_kTqWOeJ2TLQgr6mFsB4SssArVAc-KKZkIhNFXtNp8cZzyTPqNdCA0GNwUeqs2UyHffdkEnVnqxi3LuLKlwYHiSbGwDfsx68cWcvWYSXfJQqqJQpxp7UbVmixsWQymGx6oZZx98iekGbQU23Nfj21zm6aNEKlQGIZBKtE-lbK96SRqB70TjOH1owEtQ8tvDjqPN17dY9joZZcs28auMOM9NeKROaV9W0GlHcdy3sw8KPl7TD_CBSvb5mjmc7KpNaDvxviWbCcwc5Ip72g91-poofJpD9mLxm4DnhHkgOSQOz4yWo99RAZQlg7bC45ShO38ZQTrbZJ91AiBj2PypTcGUhvvrMa3O31iFDCdymPdNA5l-r-L_5kRxvySap24Wa7G6-wQ12ww075OsZ8dhbcW02LSzGQXf4O86AmkVHnaNlAoKYcnqcXEu-ACwXfJ_ysMpyGnLiqbYNoIOha7TKgq9sN3yjwzsnPpexS2CegDamCE9xbluQd6O_BCJjs1cdFmVAy4yiNS8tWNH5brtJ7IPFhAew7wCrYguT8asqs4apO_5TjvTGhj73-xcbgD0hOaZ54ia87RbguE2-UyLR3nhtxsV3OMKA1J1WLFDjqoi-1Trn5XUvTDBWlCTtcr2dLuBiCnzIlMe21u3rJ3ShN6mSYWcLCBdM_l_eyMRfcAwfrleMwUJFtXCNPzAlLlX4F6uZth6EzJl-IqB0kINg95EVyhwYJoL8mP-ibbxTr6twLi4qSSmGUxVPyFZaP0tuy8baO9KPrrF8S-SQCeypFGrfYY-5cSiGPRnAmP1moh1NUzhyNcZ2ZpRBSBFhKW84iEYg1J_IR9vSDFLfyiN5UHwR90EmxHyC0EZHYoVkrPsI_8wOIs6P1KjylDwZ1CnTeQOatX2hofSzeiSQbOZSFKubcAJALKnbQkDVVctJXmjzX319A9Loncd24ZlKJHWBMCwFH0vmfmjZNeNSyPwvzm--s-o8gOTQOvYbvF07QyzieCPHfOKb6EfH7kCSxV4XT5uvVsA25uBPANKoJi0mzzGMmz8DhRZU9MUyz0FtMF6swDn39TQF_ttw7oW94DzIq8GWtjMu6rVixZFPwX5wsqRGlEBaUG3kTjQNGiqROsE9msbeP9ZYvwy1VGcL308/https://www.amazon.com/dp/B0CNT34ZQD/?_encoding=UTF8&pd_rd_i=B0CNT34ZQD&pd_rd_i=B0CNT34ZQD&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - link "MFi Certified 128GB Flash Drive for iPhone Photo Stick, USB Thumb Drive Memory Stick High Speed USB Drive Photo Storage for iPhone Flash Drive Compatible for iPhone/iPad/Android/PC" [ref=e1523] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwP24_t6QqsqdPIVWl-v9wAAAGdFkeIGwEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICCeDE2R/clv1c_ek-wxYHXLbbWDdHYVp8JHgIJ7b4aDJo0U9GZUWyij1OLBc6mrTS73ETQsWsZ1wt4A3U3fw5-Fxrye5e7klFRtRTwSSArelCDOplgD6jjUh0Wu526ev8iGmf6trk0I360H0YW5GFJb45l2MTpxsIJOrX3sN2bnB1aEqH4r5erTYwvU2GJ0CI0U1W5vug79LIeqw-rF3ldSzcY9aea9krUt_3-j10TNnw_3BB6bb3sbtHZ2Zj2Pa-y6FXDTcJk1818GIakEk1W-Fr0XxRHGe-lVkuNhSdjN47eakygxiM1aNr4HvED2yyBOR-Ai0KuJ44kc1Gmh_3cN5yVGh0cecLPOSYuNdRtI-RmhiUy5HUnval9lrVko6drYw5HPbaPjhpfRaz-sp9qP0Zk08AeqHa_V5giOAbaBhBhod5Qm_kTqWOeJ2TLQgr6mFsB4SssArVAc-KKZkIhNFXtNp8cZzyTPqNdCA0GNwUeqs2UyHffdkEnVnqxi3LuLKlwYHiSbGwDfsx68cWcvWYSXfJQqqJQpxp7UbVmixsWQymGx6oZZx98iekGbQU23Nfj21zm6aNEKlQGIZBKtE-lbK96SRqB70TjOH1owEtQ8tvDjqPN17dY9joZZcs28auMOM9NeKROaV9W0GlHcdy3sw8KPl7TD_CBSvb5mjmc7KpNaDvxviWbCcwc5Ip72g91-poofJpD9mLxm4DnhHkgOSQOz4yWo99RAZQlg7bC45ShO38ZQTrbZJ91AiBj2PypTcGUhvvrMa3O31iFDCdymPdNA5l-r-L_5kRxvySap24Wa7G6-wQ12ww075OsZ8dhbcW02LSzGQXf4O86AmkVHnaNlAoKYcnqcXEu-ACwXfJ_ysMpyGnLiqbYNoIOha7TKgq9sN3yjwzsnPpexS2CegDamCE9xbluQd6O_BCJjs1cdFmVAy4yiNS8tWNH5brtJ7IPFhAew7wCrYguT8asqs4apO_5TjvTGhj73-xcbgD0hOaZ54ia87RbguE2-UyLR3nhtxsV3OMKA1J1WLFDjqoi-1Trn5XUvTDBWlCTtcr2dLuBiCnzIlMe21u3rJ3ShN6mSYWcLCBdM_l_eyMRfcAwfrleMwUJFtXCNPzAlLlX4F6uZth6EzJl-IqB0kINg95EVyhwYJoL8mP-ibbxTr6twLi4qSSmGUxVPyFZaP0tuy8baO9KPrrF8S-SQCeypFGrfYY-5cSiGPRnAmP1moh1NUzhyNcZ2ZpRBSBFhKW84iEYg1J_IR9vSDFLfyiN5UHwR90EmxHyC0EZHYoVkrPsI_8wOIs6P1KjylDwZ1CnTeQOatX2hofSzeiSQbOZSFKubcAJALKnbQkDVVctJXmjzX319A9Loncd24ZlKJHWBMCwFH0vmfmjZNeNSyPwvzm--s-o8gOTQOvYbvF07QyzieCPHfOKb6EfH7kCSxV4XT5uvVsA25uBPANKoJi0mzzGMmz8DhRZU9MUyz0FtMF6swDn39TQF_ttw7oW94DzIq8GWtjMu6rVixZFPwX5wsqRGlEBaUG3kTjQNGiqROsE9msbeP9ZYvwy1VGcL308/https://www.amazon.com/dp/B0CNT34ZQD/?_encoding=UTF8&pd_rd_i=B0CNT34ZQD&pd_rd_i=B0CNT34ZQD&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - link "Rated 4.2 out of 5 stars from 993 reviews" [ref=e1525] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JIwP24_t6QqsqdPIVWl-v9wAAAGdFkeIGwEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICCeDE2R/clv1c_ek-wxYHXLbbWDdHYVp8JHgIJ7b4aDJo0U9GZUWyij1OLBc6mrTS73ETQsWsZ1wt4A3U3fw5-Fxrye5e7klFRtRTwSSArelCDOplgD6jjUh0Wu526ev8iGmf6trk0I360H0YW5GFJb45l2MTpxsIJOrX3sN2bnB1aEqH4r5erTYwvU2GJ0CI0U1W5vug79LIeqw-rF3ldSzcY9aea9krUt_3-j10TNnw_3BB6bb3sbtHZ2Zj2Pa-y6FXDTcJk1818GIakEk1W-Fr0XxRHGe-lVkuNhSdjN47eakygxiM1aNr4HvED2yyBOR-Ai0KuJ44kc1Gmh_3cN5yVGh0cecLPOSYuNdRtI-RmhiUy5HUnval9lrVko6drYw5HPbaPjhpfRaz-sp9qP0Zk08AeqHa_V5giOAbaBhBhod5Qm_kTqWOeJ2TLQgr6mFsB4SssArVAc-KKZkIhNFXtNp8cZzyTPqNdCA0GNwUeqs2UyHffdkEnVnqxi3LuLKlwYHiSbGwDfsx68cWcvWYSXfJQqqJQpxp7UbVmixsWQymGx6oZZx98iekGbQU23Nfj21zm6aNEKlQGIZBKtE-lbK96SRqB70TjOH1owEtQ8tvDjqPN17dY9joZZcs28auMOM9NeKROaV9W0GlHcdy3sw8KPl7TD_CBSvb5mjmc7KpNaDvxviWbCcwc5Ip72g91-poofJpD9mLxm4DnhHkgOSQOz4yWo99RAZQlg7bC45ShO38ZQTrbZJ91AiBj2PypTcGUhvvrMa3O31iFDCdymPdNA5l-r-L_5kRxvySap24Wa7G6-wQ12ww075OsZ8dhbcW02LSzGQXf4O86AmkVHnaNlAoKYcnqcXEu-ACwXfJ_ysMpyGnLiqbYNoIOha7TKgq9sN3yjwzsnPpexS2CegDamCE9xbluQd6O_BCJjs1cdFmVAy4yiNS8tWNH5brtJ7IPFhAew7wCrYguT8asqs4apO_5TjvTGhj73-xcbgD0hOaZ54ia87RbguE2-UyLR3nhtxsV3OMKA1J1WLFDjqoi-1Trn5XUvTDBWlCTtcr2dLuBiCnzIlMe21u3rJ3ShN6mSYWcLCBdM_l_eyMRfcAwfrleMwUJFtXCNPzAlLlX4F6uZth6EzJl-IqB0kINg95EVyhwYJoL8mP-ibbxTr6twLi4qSSmGUxVPyFZaP0tuy8baO9KPrrF8S-SQCeypFGrfYY-5cSiGPRnAmP1moh1NUzhyNcZ2ZpRBSBFhKW84iEYg1J_IR9vSDFLfyiN5UHwR90EmxHyC0EZHYoVkrPsI_8wOIs6P1KjylDwZ1CnTeQOatX2hofSzeiSQbOZSFKubcAJALKnbQkDVVctJXmjzX319A9Loncd24ZlKJHWBMCwFH0vmfmjZNeNSyPwvzm--s-o8gOTQOvYbvF07QyzieCPHfOKb6EfH7kCSxV4XT5uvVsA25uBPANKoJi0mzzGMmz8DhRZU9MUyz0FtMF6swDn39TQF_ttw7oW94DzIq8GWtjMu6rVixZFPwX5wsqRGlEBaUG3kTjQNGiqROsE9msbeP9ZYvwy1VGcL308/https://www.amazon.com/dp/B0CNT34ZQD/?_encoding=UTF8&pd_rd_i=B0CNT34ZQD&pd_rd_i=B0CNT34ZQD&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - text: "4.2"
+                      - generic [ref=e1527]: 4.2 out of 5 stars
+                      - text: "993"
+            - listitem [ref=e1528]:
+              - generic [ref=e1533]:
+                - generic [ref=e1537]:
+                  - link "Sponsored video, click to navigate to featured page." [ref=e1538] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA0DM8jkWit7TyF6WONSPOEAAAGdFkeIHAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBqlPdH/clv1c_ek-wxYHXFcbWDQHEa4vrJ16WtD5jqoDmYLfUNlSjP4Ca6xnaUjADCQg9lPHKpGpIzZKxUdnH9T7yZT9a7iWNqU-aeQS5J6qZbCp1zTb-0c66umU__xk0j2j18inV5rcCgf9GuVJ_XgkEwoKW3NAKutfS0H0cklqyE8T-yScCzMWYV_4P2Hy9y9wYIwTpuLlzPraPsENGAwvg5Q1tts1uOVjaHEEmnc6R2pqDLGySCslQqxvE-qENIbHiBr6rWWTZnn4b738VeLm9V3Bp-UVR2XiRzPX4VI5hUiYXaXr6_2ocnVYA2bCrpB6cgPwFAp2s-ts9xD4nd7F6UqiWwquAep4H5zMFgm0bdJUnO5rEA7M4MbLae9bNBhX9i9hlI6c6XDRYUAYfTygYaxkdNYDwXgzXQ0nkpJpSwGWA_1zTUYo-PGTIQgo6gqAUoCv5nnjKI2JPZyIpNNU-ZovmLkFxS68F7UWE5gUtTmlAVuX8He1153RV7E-3YLmwppcMhcugTRA-VA34KGwxIyShah3GR9Q2qfe-DuBuV0DfxrQaUh29WLis0zt9PGkf9LVSRBWCL_O_1MbzugfXQOpwdAPoBNAtwk54vSqMP8MHmEVRB3Qtno0iNVyUArZyEjucAQCbCCFlXW0XmqA08nOJALKfYTfMJEpQyFYWpn9g_q0sx5uPwHxfOHunaiP36prArZfCKAaq9NKUFAK3x0JCz1rqc8A_O-70Nwuq5Kjz5_eqZfA_28QpQU_SJnLJkOeP2aRLl-1FnBIRMrfh_Rkt1QzqfRTvZt0ALk_6-prPUiMPm92viIUvOW-olSYx4lDv8yKUjW62vkdY0tS9T0qYR-SGfFZr10pDiUsWoKivZzkENHYVHZxPLsTsPVbQqua08oisxjtH9jTpsbO24wpsC2RnVgwfO-u_exxMxq5aM7J_p0uc4KCcrP2Fi34wAcBq2ZDUV3k-FUERQeL6hyVCoKOi3mNu7LAk7C-YQU67cvcwgMHBwi6ePWRK9kZZ_UfVoe9QWQjNelljwB47x0hRFjhV1z0l9nixfQHlhnWx45nwyoQmmWaqzcb03bSPuR70bgXHZ5hoc9ZWq0DHXgqwh9KOi15uVtTeE3fCQzMLmlU0ti3s67WQ7W-DVsJd7ayEcL3sGvj8Hz3biT-Jv-CsS_ppqeO_pbx5kyx0xMHdYR36bweKJ6xb30YAe8cHpxsgz2H3Y_olcTQvRAPB1yf2iSzidMD0sk1LqaNTXY9qUf2qiXOEIiWskyHizASUVlTK-vp2nz-wdxq2acxImJc7ihNRdgwuvyTDxxz23almU_6NXUkdMejhKBmR5umOzAi-SotWsJUTiurtmHDZdeWRsAsJvtENEbCUpZ-lRiN0x2RYTYBaaE9Guj2tV5Oio1v7jNSiKZD34-Lr7LihTk0lq2qkMXIjoaQ5tJp3en0KXdcyQNn1oQ5GfUMjAR2q7IERuSjgQyK25b3x6xg9T8YEEf7HCEfUi4UeLrY0BDQIR1-pSJ_cSY7ZypSwZN7OM3pILOTXGfxBkXOTA442bTreIXzCM7NsGcz9KoAm/https://www.amazon.com/dp/1801715475/?_encoding=UTF8&pd_rd_i=1801715475&pd_rd_i=1801715475&ref_=sbx_be_s_sparkle_ssd_vid&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic "Sponsored video, click to navigate to featured page." [ref=e1539]
+                  - button "Play Sponsored Video" [ref=e1542] [cursor=pointer]:
+                    - img [ref=e1543]
+                - generic [ref=e1561]:
+                  - 'link "iPhone 16 for Seniors and Beginners: The Complete Step-by-Step User Guide for Mastering Your iPhone, Use Camera Features, Setting Up Wi-Fi, FaceTime, and Siri" [ref=e1564] [cursor=pointer]':
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA0DM8jkWit7TyF6WONSPOEAAAGdFkeIHAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBqlPdH/clv1c_ek-wxYHXFcbWDQHEa4vrJ16WtD5jqoDmYLfUNlSjP4Ca6xnaUjADCQg9lPHKpGpIzZKxUdnH9T7yZT9a7iWNqU-aeQS5J6qZbCp1zTb-0c66umU__xk0j2j18inV5rcCgf9GuVJ_XgkEwoKW3NAKutfS0H0cklqyE8T-yScCzMWYV_4P2Hy9y9wYIwTpuLlzPraPsENGAwvg5Q1tts1uOVjaHEEmnc6R2pqDLGySCslQqxvE-qENIbHiBr6rWWTZnn4b738VeLm9V3Bp-UVR2XiRzPX4VI5hUiYXaXr6_2ocnVYA2bCrpB6cgPwFAp2s-ts9xD4nd7F6UqiWwquAep4H5zMFgm0bdJUnO5rEA7M4MbLae9bNBhX9i9hlI6c6XDRYUAYfTygYaxkdNYDwXgzXQ0nkpJpSwGWA_1zTUYo-PGTIQgo6gqAUoCv5nnjKI2JPZyIpNNU-ZovmLkFxS68F7UWE5gUtTmlAVuX8He1153RV7E-3YLmwppcMhcugTRA-VA34KGwxIyShah3GR9Q2qfe-DuBuV0DfxrQaUh29WLis0zt9PGkf9LVSRBWCL_O_1MbzugfXQOpwdAPoBNAtwk54vSqMP8MHmEVRB3Qtno0iNVyUArZyEjucAQCbCCFlXW0XmqA08nOJALKfYTfMJEpQyFYWpn9g_q0sx5uPwHxfOHunaiP36prArZfCKAaq9NKUFAK3x0JCz1rqc8A_O-70Nwuq5Kjz5_eqZfA_28QpQU_SJnLJkOeP2aRLl-1FnBIRMrfh_Rkt1QzqfRTvZt0ALk_6-prPUiMPm92viIUvOW-olSYx4lDv8yKUjW62vkdY0tS9T0qYR-SGfFZr10pDiUsWoKivZzkENHYVHZxPLsTsPVbQqua08oisxjtH9jTpsbO24wpsC2RnVgwfO-u_exxMxq5aM7J_p0uc4KCcrP2Fi34wAcBq2ZDUV3k-FUERQeL6hyVCoKOi3mNu7LAk7C-YQU67cvcwgMHBwi6ePWRK9kZZ_UfVoe9QWQjNelljwB47x0hRFjhV1z0l9nixfQHlhnWx45nwyoQmmWaqzcb03bSPuR70bgXHZ5hoc9ZWq0DHXgqwh9KOi15uVtTeE3fCQzMLmlU0ti3s67WQ7W-DVsJd7ayEcL3sGvj8Hz3biT-Jv-CsS_ppqeO_pbx5kyx0xMHdYR36bweKJ6xb30YAe8cHpxsgz2H3Y_olcTQvRAPB1yf2iSzidMD0sk1LqaNTXY9qUf2qiXOEIiWskyHizASUVlTK-vp2nz-wdxq2acxImJc7ihNRdgwuvyTDxxz23almU_6NXUkdMejhKBmR5umOzAi-SotWsJUTiurtmHDZdeWRsAsJvtENEbCUpZ-lRiN0x2RYTYBaaE9Guj2tV5Oio1v7jNSiKZD34-Lr7LihTk0lq2qkMXIjoaQ5tJp3en0KXdcyQNn1oQ5GfUMjAR2q7IERuSjgQyK25b3x6xg9T8YEEf7HCEfUi4UeLrY0BDQIR1-pSJ_cSY7ZypSwZN7OM3pILOTXGfxBkXOTA442bTreIXzCM7NsGcz9KoAm/https://www.amazon.com/dp/1801715475/?_encoding=UTF8&pd_rd_i=1801715475&pd_rd_i=1801715475&ref_=sbx_be_s_sparkle_ssd_img&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - 'img "iPhone 16 for Seniors and Beginners: The Complete Step-by-Step User Guide for Mastering Your iPhone, Use Camera Features, Setting Up Wi-Fi, FaceTime, and Siri" [ref=e1566]'
+                  - generic [ref=e1568]:
+                    - link [ref=e1569] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA0DM8jkWit7TyF6WONSPOEAAAGdFkeIHAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBqlPdH/clv1c_ek-wxYHXFcbWDQHEa4vrJ16WtD5jqoDmYLfUNlSjP4Ca6xnaUjADCQg9lPHKpGpIzZKxUdnH9T7yZT9a7iWNqU-aeQS5J6qZbCp1zTb-0c66umU__xk0j2j18inV5rcCgf9GuVJ_XgkEwoKW3NAKutfS0H0cklqyE8T-yScCzMWYV_4P2Hy9y9wYIwTpuLlzPraPsENGAwvg5Q1tts1uOVjaHEEmnc6R2pqDLGySCslQqxvE-qENIbHiBr6rWWTZnn4b738VeLm9V3Bp-UVR2XiRzPX4VI5hUiYXaXr6_2ocnVYA2bCrpB6cgPwFAp2s-ts9xD4nd7F6UqiWwquAep4H5zMFgm0bdJUnO5rEA7M4MbLae9bNBhX9i9hlI6c6XDRYUAYfTygYaxkdNYDwXgzXQ0nkpJpSwGWA_1zTUYo-PGTIQgo6gqAUoCv5nnjKI2JPZyIpNNU-ZovmLkFxS68F7UWE5gUtTmlAVuX8He1153RV7E-3YLmwppcMhcugTRA-VA34KGwxIyShah3GR9Q2qfe-DuBuV0DfxrQaUh29WLis0zt9PGkf9LVSRBWCL_O_1MbzugfXQOpwdAPoBNAtwk54vSqMP8MHmEVRB3Qtno0iNVyUArZyEjucAQCbCCFlXW0XmqA08nOJALKfYTfMJEpQyFYWpn9g_q0sx5uPwHxfOHunaiP36prArZfCKAaq9NKUFAK3x0JCz1rqc8A_O-70Nwuq5Kjz5_eqZfA_28QpQU_SJnLJkOeP2aRLl-1FnBIRMrfh_Rkt1QzqfRTvZt0ALk_6-prPUiMPm92viIUvOW-olSYx4lDv8yKUjW62vkdY0tS9T0qYR-SGfFZr10pDiUsWoKivZzkENHYVHZxPLsTsPVbQqua08oisxjtH9jTpsbO24wpsC2RnVgwfO-u_exxMxq5aM7J_p0uc4KCcrP2Fi34wAcBq2ZDUV3k-FUERQeL6hyVCoKOi3mNu7LAk7C-YQU67cvcwgMHBwi6ePWRK9kZZ_UfVoe9QWQjNelljwB47x0hRFjhV1z0l9nixfQHlhnWx45nwyoQmmWaqzcb03bSPuR70bgXHZ5hoc9ZWq0DHXgqwh9KOi15uVtTeE3fCQzMLmlU0ti3s67WQ7W-DVsJd7ayEcL3sGvj8Hz3biT-Jv-CsS_ppqeO_pbx5kyx0xMHdYR36bweKJ6xb30YAe8cHpxsgz2H3Y_olcTQvRAPB1yf2iSzidMD0sk1LqaNTXY9qUf2qiXOEIiWskyHizASUVlTK-vp2nz-wdxq2acxImJc7ihNRdgwuvyTDxxz23almU_6NXUkdMejhKBmR5umOzAi-SotWsJUTiurtmHDZdeWRsAsJvtENEbCUpZ-lRiN0x2RYTYBaaE9Guj2tV5Oio1v7jNSiKZD34-Lr7LihTk0lq2qkMXIjoaQ5tJp3en0KXdcyQNn1oQ5GfUMjAR2q7IERuSjgQyK25b3x6xg9T8YEEf7HCEfUi4UeLrY0BDQIR1-pSJ_cSY7ZypSwZN7OM3pILOTXGfxBkXOTA442bTreIXzCM7NsGcz9KoAm/https://www.amazon.com/dp/1801715475/?_encoding=UTF8&pd_rd_i=1801715475&pd_rd_i=1801715475&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - generic [ref=e1570]:
+                      - link [ref=e1571] [cursor=pointer]:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA0DM8jkWit7TyF6WONSPOEAAAGdFkeIHAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBqlPdH/clv1c_ek-wxYHXFcbWDQHEa4vrJ16WtD5jqoDmYLfUNlSjP4Ca6xnaUjADCQg9lPHKpGpIzZKxUdnH9T7yZT9a7iWNqU-aeQS5J6qZbCp1zTb-0c66umU__xk0j2j18inV5rcCgf9GuVJ_XgkEwoKW3NAKutfS0H0cklqyE8T-yScCzMWYV_4P2Hy9y9wYIwTpuLlzPraPsENGAwvg5Q1tts1uOVjaHEEmnc6R2pqDLGySCslQqxvE-qENIbHiBr6rWWTZnn4b738VeLm9V3Bp-UVR2XiRzPX4VI5hUiYXaXr6_2ocnVYA2bCrpB6cgPwFAp2s-ts9xD4nd7F6UqiWwquAep4H5zMFgm0bdJUnO5rEA7M4MbLae9bNBhX9i9hlI6c6XDRYUAYfTygYaxkdNYDwXgzXQ0nkpJpSwGWA_1zTUYo-PGTIQgo6gqAUoCv5nnjKI2JPZyIpNNU-ZovmLkFxS68F7UWE5gUtTmlAVuX8He1153RV7E-3YLmwppcMhcugTRA-VA34KGwxIyShah3GR9Q2qfe-DuBuV0DfxrQaUh29WLis0zt9PGkf9LVSRBWCL_O_1MbzugfXQOpwdAPoBNAtwk54vSqMP8MHmEVRB3Qtno0iNVyUArZyEjucAQCbCCFlXW0XmqA08nOJALKfYTfMJEpQyFYWpn9g_q0sx5uPwHxfOHunaiP36prArZfCKAaq9NKUFAK3x0JCz1rqc8A_O-70Nwuq5Kjz5_eqZfA_28QpQU_SJnLJkOeP2aRLl-1FnBIRMrfh_Rkt1QzqfRTvZt0ALk_6-prPUiMPm92viIUvOW-olSYx4lDv8yKUjW62vkdY0tS9T0qYR-SGfFZr10pDiUsWoKivZzkENHYVHZxPLsTsPVbQqua08oisxjtH9jTpsbO24wpsC2RnVgwfO-u_exxMxq5aM7J_p0uc4KCcrP2Fi34wAcBq2ZDUV3k-FUERQeL6hyVCoKOi3mNu7LAk7C-YQU67cvcwgMHBwi6ePWRK9kZZ_UfVoe9QWQjNelljwB47x0hRFjhV1z0l9nixfQHlhnWx45nwyoQmmWaqzcb03bSPuR70bgXHZ5hoc9ZWq0DHXgqwh9KOi15uVtTeE3fCQzMLmlU0ti3s67WQ7W-DVsJd7ayEcL3sGvj8Hz3biT-Jv-CsS_ppqeO_pbx5kyx0xMHdYR36bweKJ6xb30YAe8cHpxsgz2H3Y_olcTQvRAPB1yf2iSzidMD0sk1LqaNTXY9qUf2qiXOEIiWskyHizASUVlTK-vp2nz-wdxq2acxImJc7ihNRdgwuvyTDxxz23almU_6NXUkdMejhKBmR5umOzAi-SotWsJUTiurtmHDZdeWRsAsJvtENEbCUpZ-lRiN0x2RYTYBaaE9Guj2tV5Oio1v7jNSiKZD34-Lr7LihTk0lq2qkMXIjoaQ5tJp3en0KXdcyQNn1oQ5GfUMjAR2q7IERuSjgQyK25b3x6xg9T8YEEf7HCEfUi4UeLrY0BDQIR1-pSJ_cSY7ZypSwZN7OM3pILOTXGfxBkXOTA442bTreIXzCM7NsGcz9KoAm/https://www.amazon.com/dp/1801715475/?_encoding=UTF8&pd_rd_i=1801715475&pd_rd_i=1801715475&ref_=sbx_be_s_sparkle_ssd_bkg&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - 'link "iPhone 16 for Seniors and Beginners: The Complete Step-by-Step User Guide for Mastering Your iPhone, Use Camera Features, Setting Up Wi-Fi, FaceTime, and Siri" [ref=e1572] [cursor=pointer]':
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA0DM8jkWit7TyF6WONSPOEAAAGdFkeIHAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBqlPdH/clv1c_ek-wxYHXFcbWDQHEa4vrJ16WtD5jqoDmYLfUNlSjP4Ca6xnaUjADCQg9lPHKpGpIzZKxUdnH9T7yZT9a7iWNqU-aeQS5J6qZbCp1zTb-0c66umU__xk0j2j18inV5rcCgf9GuVJ_XgkEwoKW3NAKutfS0H0cklqyE8T-yScCzMWYV_4P2Hy9y9wYIwTpuLlzPraPsENGAwvg5Q1tts1uOVjaHEEmnc6R2pqDLGySCslQqxvE-qENIbHiBr6rWWTZnn4b738VeLm9V3Bp-UVR2XiRzPX4VI5hUiYXaXr6_2ocnVYA2bCrpB6cgPwFAp2s-ts9xD4nd7F6UqiWwquAep4H5zMFgm0bdJUnO5rEA7M4MbLae9bNBhX9i9hlI6c6XDRYUAYfTygYaxkdNYDwXgzXQ0nkpJpSwGWA_1zTUYo-PGTIQgo6gqAUoCv5nnjKI2JPZyIpNNU-ZovmLkFxS68F7UWE5gUtTmlAVuX8He1153RV7E-3YLmwppcMhcugTRA-VA34KGwxIyShah3GR9Q2qfe-DuBuV0DfxrQaUh29WLis0zt9PGkf9LVSRBWCL_O_1MbzugfXQOpwdAPoBNAtwk54vSqMP8MHmEVRB3Qtno0iNVyUArZyEjucAQCbCCFlXW0XmqA08nOJALKfYTfMJEpQyFYWpn9g_q0sx5uPwHxfOHunaiP36prArZfCKAaq9NKUFAK3x0JCz1rqc8A_O-70Nwuq5Kjz5_eqZfA_28QpQU_SJnLJkOeP2aRLl-1FnBIRMrfh_Rkt1QzqfRTvZt0ALk_6-prPUiMPm92viIUvOW-olSYx4lDv8yKUjW62vkdY0tS9T0qYR-SGfFZr10pDiUsWoKivZzkENHYVHZxPLsTsPVbQqua08oisxjtH9jTpsbO24wpsC2RnVgwfO-u_exxMxq5aM7J_p0uc4KCcrP2Fi34wAcBq2ZDUV3k-FUERQeL6hyVCoKOi3mNu7LAk7C-YQU67cvcwgMHBwi6ePWRK9kZZ_UfVoe9QWQjNelljwB47x0hRFjhV1z0l9nixfQHlhnWx45nwyoQmmWaqzcb03bSPuR70bgXHZ5hoc9ZWq0DHXgqwh9KOi15uVtTeE3fCQzMLmlU0ti3s67WQ7W-DVsJd7ayEcL3sGvj8Hz3biT-Jv-CsS_ppqeO_pbx5kyx0xMHdYR36bweKJ6xb30YAe8cHpxsgz2H3Y_olcTQvRAPB1yf2iSzidMD0sk1LqaNTXY9qUf2qiXOEIiWskyHizASUVlTK-vp2nz-wdxq2acxImJc7ihNRdgwuvyTDxxz23almU_6NXUkdMejhKBmR5umOzAi-SotWsJUTiurtmHDZdeWRsAsJvtENEbCUpZ-lRiN0x2RYTYBaaE9Guj2tV5Oio1v7jNSiKZD34-Lr7LihTk0lq2qkMXIjoaQ5tJp3en0KXdcyQNn1oQ5GfUMjAR2q7IERuSjgQyK25b3x6xg9T8YEEf7HCEfUi4UeLrY0BDQIR1-pSJ_cSY7ZypSwZN7OM3pILOTXGfxBkXOTA442bTreIXzCM7NsGcz9KoAm/https://www.amazon.com/dp/1801715475/?_encoding=UTF8&pd_rd_i=1801715475&pd_rd_i=1801715475&ref_=sbx_be_s_sparkle_ssd_tt&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                    - link "Rated 4.3 out of 5 stars from 73 reviews" [ref=e1574] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA0DM8jkWit7TyF6WONSPOEAAAGdFkeIHAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBqlPdH/clv1c_ek-wxYHXFcbWDQHEa4vrJ16WtD5jqoDmYLfUNlSjP4Ca6xnaUjADCQg9lPHKpGpIzZKxUdnH9T7yZT9a7iWNqU-aeQS5J6qZbCp1zTb-0c66umU__xk0j2j18inV5rcCgf9GuVJ_XgkEwoKW3NAKutfS0H0cklqyE8T-yScCzMWYV_4P2Hy9y9wYIwTpuLlzPraPsENGAwvg5Q1tts1uOVjaHEEmnc6R2pqDLGySCslQqxvE-qENIbHiBr6rWWTZnn4b738VeLm9V3Bp-UVR2XiRzPX4VI5hUiYXaXr6_2ocnVYA2bCrpB6cgPwFAp2s-ts9xD4nd7F6UqiWwquAep4H5zMFgm0bdJUnO5rEA7M4MbLae9bNBhX9i9hlI6c6XDRYUAYfTygYaxkdNYDwXgzXQ0nkpJpSwGWA_1zTUYo-PGTIQgo6gqAUoCv5nnjKI2JPZyIpNNU-ZovmLkFxS68F7UWE5gUtTmlAVuX8He1153RV7E-3YLmwppcMhcugTRA-VA34KGwxIyShah3GR9Q2qfe-DuBuV0DfxrQaUh29WLis0zt9PGkf9LVSRBWCL_O_1MbzugfXQOpwdAPoBNAtwk54vSqMP8MHmEVRB3Qtno0iNVyUArZyEjucAQCbCCFlXW0XmqA08nOJALKfYTfMJEpQyFYWpn9g_q0sx5uPwHxfOHunaiP36prArZfCKAaq9NKUFAK3x0JCz1rqc8A_O-70Nwuq5Kjz5_eqZfA_28QpQU_SJnLJkOeP2aRLl-1FnBIRMrfh_Rkt1QzqfRTvZt0ALk_6-prPUiMPm92viIUvOW-olSYx4lDv8yKUjW62vkdY0tS9T0qYR-SGfFZr10pDiUsWoKivZzkENHYVHZxPLsTsPVbQqua08oisxjtH9jTpsbO24wpsC2RnVgwfO-u_exxMxq5aM7J_p0uc4KCcrP2Fi34wAcBq2ZDUV3k-FUERQeL6hyVCoKOi3mNu7LAk7C-YQU67cvcwgMHBwi6ePWRK9kZZ_UfVoe9QWQjNelljwB47x0hRFjhV1z0l9nixfQHlhnWx45nwyoQmmWaqzcb03bSPuR70bgXHZ5hoc9ZWq0DHXgqwh9KOi15uVtTeE3fCQzMLmlU0ti3s67WQ7W-DVsJd7ayEcL3sGvj8Hz3biT-Jv-CsS_ppqeO_pbx5kyx0xMHdYR36bweKJ6xb30YAe8cHpxsgz2H3Y_olcTQvRAPB1yf2iSzidMD0sk1LqaNTXY9qUf2qiXOEIiWskyHizASUVlTK-vp2nz-wdxq2acxImJc7ihNRdgwuvyTDxxz23almU_6NXUkdMejhKBmR5umOzAi-SotWsJUTiurtmHDZdeWRsAsJvtENEbCUpZ-lRiN0x2RYTYBaaE9Guj2tV5Oio1v7jNSiKZD34-Lr7LihTk0lq2qkMXIjoaQ5tJp3en0KXdcyQNn1oQ5GfUMjAR2q7IERuSjgQyK25b3x6xg9T8YEEf7HCEfUi4UeLrY0BDQIR1-pSJ_cSY7ZypSwZN7OM3pILOTXGfxBkXOTA442bTreIXzCM7NsGcz9KoAm/https://www.amazon.com/dp/1801715475/?_encoding=UTF8&pd_rd_i=1801715475&pd_rd_i=1801715475&ref_=sbx_be_s_sparkle_ssd_rev&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - text: "4.3"
+                      - generic [ref=e1576]: 4.3 out of 5 stars
+                      - text: "73"
+                    - link "$17.97" [ref=e1578] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JA0DM8jkWit7TyF6WONSPOEAAAGdFkeIHAEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDEgICBqlPdH/clv1c_ek-wxYHXFcbWDQHEa4vrJ16WtD5jqoDmYLfUNlSjP4Ca6xnaUjADCQg9lPHKpGpIzZKxUdnH9T7yZT9a7iWNqU-aeQS5J6qZbCp1zTb-0c66umU__xk0j2j18inV5rcCgf9GuVJ_XgkEwoKW3NAKutfS0H0cklqyE8T-yScCzMWYV_4P2Hy9y9wYIwTpuLlzPraPsENGAwvg5Q1tts1uOVjaHEEmnc6R2pqDLGySCslQqxvE-qENIbHiBr6rWWTZnn4b738VeLm9V3Bp-UVR2XiRzPX4VI5hUiYXaXr6_2ocnVYA2bCrpB6cgPwFAp2s-ts9xD4nd7F6UqiWwquAep4H5zMFgm0bdJUnO5rEA7M4MbLae9bNBhX9i9hlI6c6XDRYUAYfTygYaxkdNYDwXgzXQ0nkpJpSwGWA_1zTUYo-PGTIQgo6gqAUoCv5nnjKI2JPZyIpNNU-ZovmLkFxS68F7UWE5gUtTmlAVuX8He1153RV7E-3YLmwppcMhcugTRA-VA34KGwxIyShah3GR9Q2qfe-DuBuV0DfxrQaUh29WLis0zt9PGkf9LVSRBWCL_O_1MbzugfXQOpwdAPoBNAtwk54vSqMP8MHmEVRB3Qtno0iNVyUArZyEjucAQCbCCFlXW0XmqA08nOJALKfYTfMJEpQyFYWpn9g_q0sx5uPwHxfOHunaiP36prArZfCKAaq9NKUFAK3x0JCz1rqc8A_O-70Nwuq5Kjz5_eqZfA_28QpQU_SJnLJkOeP2aRLl-1FnBIRMrfh_Rkt1QzqfRTvZt0ALk_6-prPUiMPm92viIUvOW-olSYx4lDv8yKUjW62vkdY0tS9T0qYR-SGfFZr10pDiUsWoKivZzkENHYVHZxPLsTsPVbQqua08oisxjtH9jTpsbO24wpsC2RnVgwfO-u_exxMxq5aM7J_p0uc4KCcrP2Fi34wAcBq2ZDUV3k-FUERQeL6hyVCoKOi3mNu7LAk7C-YQU67cvcwgMHBwi6ePWRK9kZZ_UfVoe9QWQjNelljwB47x0hRFjhV1z0l9nixfQHlhnWx45nwyoQmmWaqzcb03bSPuR70bgXHZ5hoc9ZWq0DHXgqwh9KOi15uVtTeE3fCQzMLmlU0ti3s67WQ7W-DVsJd7ayEcL3sGvj8Hz3biT-Jv-CsS_ppqeO_pbx5kyx0xMHdYR36bweKJ6xb30YAe8cHpxsgz2H3Y_olcTQvRAPB1yf2iSzidMD0sk1LqaNTXY9qUf2qiXOEIiWskyHizASUVlTK-vp2nz-wdxq2acxImJc7ihNRdgwuvyTDxxz23almU_6NXUkdMejhKBmR5umOzAi-SotWsJUTiurtmHDZdeWRsAsJvtENEbCUpZ-lRiN0x2RYTYBaaE9Guj2tV5Oio1v7jNSiKZD34-Lr7LihTk0lq2qkMXIjoaQ5tJp3en0KXdcyQNn1oQ5GfUMjAR2q7IERuSjgQyK25b3x6xg9T8YEEf7HCEfUi4UeLrY0BDQIR1-pSJ_cSY7ZypSwZN7OM3pILOTXGfxBkXOTA442bTreIXzCM7NsGcz9KoAm/https://www.amazon.com/dp/1801715475/?_encoding=UTF8&pd_rd_i=1801715475&pd_rd_i=1801715475&ref_=sbx_be_s_sparkle_ssd_pce&pd_rd_w=fr4Rs&content-id=amzn1.sym.ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f&pf_rd_p=ccb770a9-35d1-4af6-8af2-bcbd12656fbb&pf_rd_r=T6XAG4CVTHVG7RGBNN29&pd_rd_wg=Ixxho&pd_rd_w=fr4Rs&pd_rd_r=2ce92cc5-e0c6-4b77-97e8-c5220882c50f
+                      - generic [ref=e1579]:
+                        - generic [ref=e1580]: $17.97
+                        - generic [ref=e1581]:
+                          - text: $
+                          - generic [ref=e1582]: "17."
+                          - text: "97"
+      - generic "Top reviews" [ref=e1585]:
+        - separator [ref=e1586]
+        - generic [ref=e1588]:
+          - generic [ref=e1589]:
+            - generic [ref=e1594]:
+              - heading "Customer reviews" [level=2] [ref=e1596]
+              - generic [ref=e1598]:
+                - generic [ref=e1601]: 4.1 out of 5 stars
+                - generic [ref=e1604]: 4.1 out of 5
+              - generic [ref=e1605]: 4,985 global ratings
+              - list [ref=e1609]:
+                - listitem [ref=e1610]:
+                  - link "68 percent of reviews have 5 stars" [ref=e1612] [cursor=pointer]:
+                    - /url: /product-reviews/B0CMPMY9ZZ/ref=acr_dp_hist_5?ie=UTF8&filterByStar=five_star&reviewerType=all_reviews#reviews-filter-bar
+                    - generic [ref=e1613]: 5 star
+                    - progressbar [ref=e1615]
+                    - generic [ref=e1616]: 68%
+                - listitem [ref=e1617]:
+                  - link "10 percent of reviews have 4 stars" [ref=e1619] [cursor=pointer]:
+                    - /url: /product-reviews/B0CMPMY9ZZ/ref=acr_dp_hist_4?ie=UTF8&filterByStar=four_star&reviewerType=all_reviews#reviews-filter-bar
+                    - generic [ref=e1620]: 4 star
+                    - progressbar [ref=e1622]
+                    - generic [ref=e1623]: 10%
+                - listitem [ref=e1624]:
+                  - link "5 percent of reviews have 3 stars" [ref=e1626] [cursor=pointer]:
+                    - /url: /product-reviews/B0CMPMY9ZZ/ref=acr_dp_hist_3?ie=UTF8&filterByStar=three_star&reviewerType=all_reviews#reviews-filter-bar
+                    - generic [ref=e1627]: 3 star
+                    - progressbar [ref=e1629]
+                    - generic [ref=e1630]: 5%
+                - listitem [ref=e1631]:
+                  - link "3 percent of reviews have 2 stars" [ref=e1633] [cursor=pointer]:
+                    - /url: /product-reviews/B0CMPMY9ZZ/ref=acr_dp_hist_2?ie=UTF8&filterByStar=two_star&reviewerType=all_reviews#reviews-filter-bar
+                    - generic [ref=e1634]: 2 star
+                    - progressbar [ref=e1636]
+                    - generic [ref=e1637]: 3%
+                - listitem [ref=e1638]:
+                  - link "14 percent of reviews have 1 stars" [ref=e1640] [cursor=pointer]:
+                    - /url: /product-reviews/B0CMPMY9ZZ/ref=acr_dp_hist_1?ie=UTF8&filterByStar=one_star&reviewerType=all_reviews#reviews-filter-bar
+                    - generic [ref=e1641]: 1 star
+                    - progressbar [ref=e1643]
+                    - generic [ref=e1644]: 14%
+              - button "How customer reviews and ratings work" [ref=e1649] [cursor=pointer]: How customer reviews and ratings work
+            - separator [ref=e1651]
+            - separator [ref=e1652]
+            - generic [ref=e1654]:
+              - generic "Sponsored Ad" [ref=e1657]:
+                - link "Click to learn more about this sponsored product" [ref=e1658] [cursor=pointer]:
+                  - /url: https://www.amazon.com/stores/page/98591C7B-1021-4604-BA88-77613C803C16?aaxitk=c8919c4d49828f9572698fc12536092f&channel=SDDogAwareness&aref=Z7hebVZt2q&sref=AR_591821159791416162_586495621449175767_582181281191401689
+                  - generic [ref=e1659]: Click to learn more about this sponsored product
+                - img "Click to learn more about this sponsored product" [ref=e1660]
+              - button "Leave feedback on Sponsored ad" [ref=e1662] [cursor=pointer]:
+                - generic [ref=e1663]: Sponsored
+          - generic [ref=e1668]:
+            - generic [ref=e1672]:
+              - heading "Customers say" [level=3] [ref=e1673]
+              - generic [ref=e1675]: Customers find the iPhone to be in perfect condition, like new, with a 100% battery life and good value for money. They appreciate its appearance, noting it looks like new with brand new screen and case, and one customer mentions the speakers work great. The phone's functionality receives mixed feedback, with some reporting it works like new while others say it doesn't work properly. Similarly, the unlock status is mixed, with some customers confirming it's unlocked while others report it being locked. The scratch resistance also gets mixed reviews, with some customers reporting no scratches while others mention scratches on the screen.
+              - generic [ref=e1676]:
+                - generic [ref=e1677]:
+                  - generic [ref=e1678]: AI Generated from the text of customer reviews
+                  - img [ref=e1679]
+                  - generic [ref=e1680]: Generated from the text of customer reviews
+                - heading "Select to learn more" [level=4] [ref=e1681]
+                - tablist "Select to learn more" [ref=e1682]:
+                  - generic [ref=e1683]:
+                    - tab "Positive aspect, phone quality, 477 mentions" [ref=e1687]:
+                      - button "Phone quality(477)" [ref=e1688] [cursor=pointer]:
+                        - generic [ref=e1689]:
+                          - img [ref=e1690]
+                          - generic [ref=e1692]: Phone quality(477)
+                    - tab "Positive aspect, battery life, 463 mentions" [ref=e1697]:
+                      - button "Battery life(463)" [ref=e1698] [cursor=pointer]:
+                        - generic [ref=e1699]:
+                          - img [ref=e1700]
+                          - generic [ref=e1702]: Battery life(463)
+                    - tab "Positive aspect, phone condition, 394 mentions" [ref=e1707]:
+                      - button "Phone condition(394)" [ref=e1708] [cursor=pointer]:
+                        - generic [ref=e1709]:
+                          - img [ref=e1710]
+                          - generic [ref=e1712]: Phone condition(394)
+                    - tab "Positive aspect, value for money, 235 mentions" [ref=e1717]:
+                      - button "Value for money(235)" [ref=e1718] [cursor=pointer]:
+                        - generic [ref=e1719]:
+                          - img [ref=e1720]
+                          - generic [ref=e1722]: Value for money(235)
+                    - tab "Positive aspect, looks great, 177 mentions" [ref=e1727]:
+                      - button "Looks great(177)" [ref=e1728] [cursor=pointer]:
+                        - generic [ref=e1729]:
+                          - img [ref=e1730]
+                          - generic [ref=e1732]: Looks great(177)
+                    - tab "Mixed aspect, works well, 509 mentions" [ref=e1737]:
+                      - button "Works well(509)" [ref=e1738] [cursor=pointer]:
+                        - generic [ref=e1739]:
+                          - img [ref=e1740]
+                          - generic [ref=e1742]: Works well(509)
+                    - tab "Mixed aspect, scratch resistance, 414 mentions" [ref=e1747]:
+                      - button "Scratch resistance(414)" [ref=e1748] [cursor=pointer]:
+                        - generic [ref=e1749]:
+                          - img [ref=e1750]
+                          - generic [ref=e1752]: Scratch resistance(414)
+                    - tab "Mixed aspect, phone unlock, 122 mentions" [ref=e1757]:
+                      - button "Phone unlock(122)" [ref=e1758] [cursor=pointer]:
+                        - generic [ref=e1759]:
+                          - img [ref=e1760]
+                          - generic [ref=e1762]: Phone unlock(122)
+            - generic [ref=e1765]:
+              - group [ref=e1767]:
+                - generic [ref=e1768]:
+                  - heading "Reviews with images" [level=3] [ref=e1770]
+                  - link "See all photos" [ref=e1773] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                - group [ref=e1777]:
+                  - list [ref=e1778]:
+                    - listitem [ref=e1779]:
+                      - button "Customer Image, click to open customer review" [ref=e1780] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1781]
+                    - listitem [ref=e1783]:
+                      - button "Customer Image, click to open customer review" [ref=e1784] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1785]
+                    - listitem [ref=e1787]:
+                      - button "Customer Image, click to open customer review" [ref=e1788] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1789]
+                    - listitem [ref=e1791]:
+                      - button "Customer Image, click to open customer review" [ref=e1792] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1793]
+                    - listitem [ref=e1795]:
+                      - button "Customer Image, click to open customer review" [ref=e1796] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1797]
+                    - listitem [ref=e1799]:
+                      - button "Customer Image, click to open customer review" [ref=e1800] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1801]
+                    - listitem [ref=e1803]:
+                      - button "Customer Image, click to open customer review" [ref=e1804] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1805]
+                    - listitem [ref=e1807]:
+                      - button "Customer Image, click to open customer review" [ref=e1808] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1809]
+                    - listitem [ref=e1811]:
+                      - button "Customer Image, click to open customer review" [ref=e1812] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1813]
+                    - listitem [ref=e1815]:
+                      - button "Customer Image, click to open customer review" [ref=e1816] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1817]
+                    - listitem [ref=e1819]:
+                      - button "Customer Image, click to open customer review" [ref=e1820] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1821]
+                    - listitem [ref=e1823]:
+                      - button "Customer Image, click to open customer review" [ref=e1824] [cursor=pointer]:
+                        - img "Customer Image, click to open customer review" [ref=e1825]
+              - separator [ref=e1827]
+            - generic [ref=e1828]:
+              - generic [ref=e1831]:
+                - heading "Top reviews from the United States" [level=3] [ref=e1833]
+                - list [ref=e1836]:
+                  - listitem [ref=e1837]:
+                    - generic [ref=e1840]:
+                      - link "@obpretty" [ref=e1842] [cursor=pointer]:
+                        - /url: /gp/profile/amzn1.account.AEJQSYQRYBWY2DTVK4ZXVTJWF6UQ
+                        - img [ref=e1845]
+                        - generic [ref=e1846]: "@obpretty"
+                      - heading "5.0 out of 5 stars Great phone for everything" [level=5] [ref=e1848]:
+                        - link "5.0 out of 5 stars Great phone for everything" [ref=e1849] [cursor=pointer]:
+                          - /url: /gp/customer-reviews/R26U6GZUG07A12/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8
+                          - generic [ref=e1851]: 5.0 out of 5 stars
+                          - text: Great phone for everything
+                      - heading "Reviewed in the United States on February 15, 2026" [level=6] [ref=e1852]
+                      - generic [ref=e1853]:
+                        - generic [ref=e1854]:
+                          - text: "Size: 128GB"
+                          - img [ref=e1855]
+                          - text: "Color: Blue"
+                          - img [ref=e1856]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e1857]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e1858]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e1859] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e1864]: Those phone came so fast. Since this was refurbished there wasn’t a box. It came with a usb c transfer cable and instructions. Everything works great. The touchscreen is calibrated. There wasn’t screen protection that came with it. Just a film wrapped over the phone itself. This phone is easy to use and set up. Very durable. I’m so happy I decided to buy this iPhone and not get a new one. This is just as good as new. Fit perfectly and compatible with my other devices and easy to transfer service because this was unlocked. Beautiful phone. Actually looks white more than blue. But I never see the actual phone anyway. Highly recommend the phone to anyone thinking about purchasing a refurbished phone
+                      - generic [ref=e1865]:
+                        - generic [ref=e1866]:
+                          - generic [ref=e1867]: 14 people found this helpful
+                          - link "Mark Review As Helpful" [ref=e1871] [cursor=pointer]:
+                            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dcm_cr_dp_d_vote_lft%3Fie%3DUTF8%26csrfT%3DhJFgK6nP3Y0t4toQTl4lJo3wwtYdiDsPVSgzuJbibzYwAAAAAGnAEk8AAAAB%26reviewId%3DR26U6GZUG07A12%23R26U6GZUG07A12&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&marketPlaceId=ATVPDKIKX0DER&language=en&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                            - generic [ref=e1872]: Helpful
+                        - generic [ref=e1874]:
+                          - img [ref=e1875]
+                          - link "Report review by @obpretty" [ref=e1877] [cursor=pointer]:
+                            - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hJFgK6nP3Y0t4toQTl4lJo3wwtYdiDsPVSgzuJbibzYwAAAAAGnAEk8AAAAB&reviewId=R26U6GZUG07A12
+                            - text: Report
+                  - listitem [ref=e1878]:
+                    - generic [ref=e1881]:
+                      - link "Bree" [ref=e1883] [cursor=pointer]:
+                        - /url: /gp/profile/amzn1.account.AETI3W2J2P7KXNMTLVEYZIOYDXFQ
+                        - img [ref=e1886]
+                        - generic [ref=e1887]: Bree
+                      - heading "5.0 out of 5 stars Pleasantly surprised, and very satisfied!" [level=5] [ref=e1889]:
+                        - link "5.0 out of 5 stars Pleasantly surprised, and very satisfied!" [ref=e1890] [cursor=pointer]:
+                          - /url: /gp/customer-reviews/R3RYIWXDP36O6L/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8
+                          - generic [ref=e1892]: 5.0 out of 5 stars
+                          - text: Pleasantly surprised, and very satisfied!
+                      - heading "Reviewed in the United States on February 1, 2026" [level=6] [ref=e1893]
+                      - generic [ref=e1894]:
+                        - generic [ref=e1895]:
+                          - text: "Size: 128GB"
+                          - img [ref=e1896]
+                          - text: "Color: Pink"
+                          - img [ref=e1897]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e1898]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e1899]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e1900] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e1905]: I was genuinely nervous to get a phone off Amazon, but I was pressed for time and money after my iPhone 11 got ran over. I am very pleased with this product, I got the iPhone 15 in pink, excellent condition. It arrived in one day, but for reference I am in the same state as the shipper warehouse (NY). It came in a small brown box and bubble wrap. After inspection, only saw a minor scuff on the side which does not bother me one bit since the case will cover that, and I just need a functioning phone lol. Battery capacity on the packaging stated 89% which upon setting phone up turned out to be true so I am stoked! Holds charge well, and runs smoothly too. Took around 1 hour to set up/transfer iCloud, and connecting to my carrier was a piece of cake since it was unlocked. Definitely more affordable in comparison to other sites... For reference, I paid around $430 at the time, and I am so pleased! Def go ahead and get the excellent condition to be safe. I've had it for a few days now and no issues, very happy :D
+                      - list [ref=e1907]:
+                        - listitem [ref=e1908]:
+                          - button "Customer image" [ref=e1910] [cursor=pointer]:
+                            - img "Customer image" [ref=e1911]
+                        - listitem [ref=e1912]:
+                          - button "Customer image" [ref=e1914] [cursor=pointer]:
+                            - img "Customer image" [ref=e1915]
+                        - listitem [ref=e1916]:
+                          - button "Customer image" [ref=e1918] [cursor=pointer]:
+                            - img "Customer image" [ref=e1919]
+                      - generic [ref=e1920]:
+                        - generic [ref=e1921]:
+                          - generic [ref=e1922]: 36 people found this helpful
+                          - link "Mark Review As Helpful" [ref=e1926] [cursor=pointer]:
+                            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dcm_cr_dp_d_vote_lft%3Fie%3DUTF8%26csrfT%3DhB4kcYyEWqho%25252Fh2qksUk3FQZlTOpI5uGUyOsmM2BqII4AAAAAGnAEk8AAAAB%26reviewId%3DR3RYIWXDP36O6L%23R3RYIWXDP36O6L&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&marketPlaceId=ATVPDKIKX0DER&language=en&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                            - generic [ref=e1927]: Helpful
+                        - generic [ref=e1929]:
+                          - img [ref=e1930]
+                          - link "Report review by Bree" [ref=e1932] [cursor=pointer]:
+                            - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hB4kcYyEWqho%2Fh2qksUk3FQZlTOpI5uGUyOsmM2BqII4AAAAAGnAEk8AAAAB&reviewId=R3RYIWXDP36O6L
+                            - text: Report
+                  - listitem [ref=e1933]:
+                    - generic [ref=e1936]:
+                      - link "Adirondak" [ref=e1938] [cursor=pointer]:
+                        - /url: /gp/profile/amzn1.account.AEXBCFJ6CO5BUZ3MIQJY2WFVRVUA
+                        - img [ref=e1941]
+                        - generic [ref=e1942]: Adirondak
+                      - heading "5.0 out of 5 stars Perfect!" [level=5] [ref=e1944]:
+                        - link "5.0 out of 5 stars Perfect!" [ref=e1945] [cursor=pointer]:
+                          - /url: /gp/customer-reviews/R1HC0BVJI0HHVY/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8
+                          - generic [ref=e1947]: 5.0 out of 5 stars
+                          - text: Perfect!
+                      - heading "Reviewed in the United States on March 8, 2026" [level=6] [ref=e1948]
+                      - generic [ref=e1949]:
+                        - generic [ref=e1950]:
+                          - text: "Size: 128GB"
+                          - img [ref=e1951]
+                          - text: "Color: Blue"
+                          - img [ref=e1952]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e1953]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e1954]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e1955] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e1960]: This came perfect! Couple scratches around the camera exterior but nothing on the lens, screw or the outside of the phone. Battery health is at 100% and super easy to set up and transfer from my iPhone 12. This is such an upgrade in camera, look and even size of the screen and for under $400, this was a great deal!
+                      - generic [ref=e1961]:
+                        - generic [ref=e1962]:
+                          - generic [ref=e1963]: 2 people found this helpful
+                          - link "Mark Review As Helpful" [ref=e1967] [cursor=pointer]:
+                            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dcm_cr_dp_d_vote_lft%3Fie%3DUTF8%26csrfT%3DhMgQp4vIBSZTbB3A0fj2gl5LTkR1%25252B7zAtUcjLQOYLVZLAAAAAGnAEk8AAAAB%26reviewId%3DR1HC0BVJI0HHVY%23R1HC0BVJI0HHVY&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&marketPlaceId=ATVPDKIKX0DER&language=en&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                            - generic [ref=e1968]: Helpful
+                        - generic [ref=e1970]:
+                          - img [ref=e1971]
+                          - link "Report review by Adirondak" [ref=e1973] [cursor=pointer]:
+                            - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hMgQp4vIBSZTbB3A0fj2gl5LTkR1%2B7zAtUcjLQOYLVZLAAAAAGnAEk8AAAAB&reviewId=R1HC0BVJI0HHVY
+                            - text: Report
+                  - listitem [ref=e1974]:
+                    - generic [ref=e1977]:
+                      - link "L shontell" [ref=e1979] [cursor=pointer]:
+                        - /url: /gp/profile/amzn1.account.AHVMV5WC2I2SVYWSCCF6ENOG3ZPA
+                        - img [ref=e1982]
+                        - generic [ref=e1983]: L shontell
+                      - heading "5.0 out of 5 stars Good product !" [level=5] [ref=e1985]:
+                        - link "5.0 out of 5 stars Good product !" [ref=e1986] [cursor=pointer]:
+                          - /url: /gp/customer-reviews/R20RNL8E6GBF8N/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8
+                          - generic [ref=e1988]: 5.0 out of 5 stars
+                          - text: Good product !
+                      - heading "Reviewed in the United States on February 24, 2026" [level=6] [ref=e1989]
+                      - generic [ref=e1990]:
+                        - generic [ref=e1991]:
+                          - text: "Size: 128GB"
+                          - img [ref=e1992]
+                          - text: "Color: Pink"
+                          - img [ref=e1993]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e1994]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e1995]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e1996] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2001]: So far I give it a 5 stars the battery was at 100% no visible scratches on the screen camera seems perfect everything is as if it’s brand new ! My carrier is unlocked I transferred everything from my old phone to this one it was very easy I HAVE EVERYTHING BARELY HSD TO EVEN LOG IN . I just left t mobile it’s on now they checked the screen to make sure if it was fixed it was with an apple screen . Not stolen ! PERFECT AND EASY
+                      - generic [ref=e2002]:
+                        - generic [ref=e2003]:
+                          - generic [ref=e2004]: 6 people found this helpful
+                          - link "Mark Review As Helpful" [ref=e2008] [cursor=pointer]:
+                            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dcm_cr_dp_d_vote_lft%3Fie%3DUTF8%26csrfT%3DhIlc5WXjSqoQxosS7MrGoXKAZzu3a3RJewSNXAl14TDhAAAAAGnAEk8AAAAB%26reviewId%3DR20RNL8E6GBF8N%23R20RNL8E6GBF8N&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&marketPlaceId=ATVPDKIKX0DER&language=en&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                            - generic [ref=e2009]: Helpful
+                        - generic [ref=e2011]:
+                          - img [ref=e2012]
+                          - link "Report review by L shontell" [ref=e2014] [cursor=pointer]:
+                            - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hIlc5WXjSqoQxosS7MrGoXKAZzu3a3RJewSNXAl14TDhAAAAAGnAEk8AAAAB&reviewId=R20RNL8E6GBF8N
+                            - text: Report
+                  - listitem [ref=e2015]:
+                    - generic [ref=e2018]:
+                      - link "Diego Moreno" [ref=e2020] [cursor=pointer]:
+                        - /url: /gp/profile/amzn1.account.AFSXGXQGV6BLWFUSWLP5X5CIQAKQ
+                        - img [ref=e2023]
+                        - generic [ref=e2024]: Diego Moreno
+                      - heading "4.0 out of 5 stars Great buy!" [level=5] [ref=e2026]:
+                        - link "4.0 out of 5 stars Great buy!" [ref=e2027] [cursor=pointer]:
+                          - /url: /gp/customer-reviews/R3TZSH715ZZ98C/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8
+                          - generic [ref=e2029]: 4.0 out of 5 stars
+                          - text: Great buy!
+                      - heading "Reviewed in the United States on December 25, 2025" [level=6] [ref=e2030]
+                      - generic [ref=e2031]:
+                        - generic [ref=e2032]:
+                          - text: "Size: 128GB"
+                          - img [ref=e2033]
+                          - text: "Color: Blue"
+                          - img [ref=e2034]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2035]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e2036]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2037] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2042]: The phone comes in great physical condition, no scratches on any sides or dents whatsoever. The camera works great as well. However, the battery life was definitely underwhelming, as I was expecting much higher battery health considering I paid for the “excellent condition” one. Nevertheless, the phone works as new, looks new, and feels new! Would definitely recommend.
+                      - list [ref=e2044]:
+                        - listitem [ref=e2045]:
+                          - button "Customer image" [ref=e2047] [cursor=pointer]:
+                            - img "Customer image" [ref=e2048]
+                        - listitem [ref=e2049]:
+                          - button "Customer image" [ref=e2051] [cursor=pointer]:
+                            - img "Customer image" [ref=e2052]
+                      - generic [ref=e2053]:
+                        - generic [ref=e2054]:
+                          - generic [ref=e2055]: 15 people found this helpful
+                          - link "Mark Review As Helpful" [ref=e2059] [cursor=pointer]:
+                            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dcm_cr_dp_d_vote_lft%3Fie%3DUTF8%26csrfT%3DhNreIul2HAwcwIMYS7qYm7ZQKjrqiw1vgggWQhN8YIqyAAAAAGnAEk8AAAAB%26reviewId%3DR3TZSH715ZZ98C%23R3TZSH715ZZ98C&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&marketPlaceId=ATVPDKIKX0DER&language=en&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                            - generic [ref=e2060]: Helpful
+                        - generic [ref=e2062]:
+                          - img [ref=e2063]
+                          - link "Report review by Diego Moreno" [ref=e2065] [cursor=pointer]:
+                            - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hNreIul2HAwcwIMYS7qYm7ZQKjrqiw1vgggWQhN8YIqyAAAAAGnAEk8AAAAB&reviewId=R3TZSH715ZZ98C
+                            - text: Report
+                  - listitem [ref=e2066]:
+                    - generic [ref=e2069]:
+                      - link "Steff cruz" [ref=e2071] [cursor=pointer]:
+                        - /url: /gp/profile/amzn1.account.AGQEWDPKYXU2SBQHHPHPXTJ74RSA
+                        - img [ref=e2074]
+                        - generic [ref=e2075]: Steff cruz
+                      - heading "5.0 out of 5 stars Iphone" [level=5] [ref=e2077]:
+                        - link "5.0 out of 5 stars Iphone" [ref=e2078] [cursor=pointer]:
+                          - /url: /gp/customer-reviews/R3LZ8NR8MEGEXJ/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8
+                          - generic [ref=e2080]: 5.0 out of 5 stars
+                          - text: Iphone
+                      - heading "Reviewed in the United States on March 5, 2026" [level=6] [ref=e2081]
+                      - generic [ref=e2082]:
+                        - generic [ref=e2083]:
+                          - text: "Size: 256GB"
+                          - img [ref=e2084]
+                          - text: "Color: Blue"
+                          - img [ref=e2085]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2086]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e2087]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2088] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2093]: I was honestly very skeptical about buying a used iPhone. There are bad and good reviews. I bought the blue iPhone 15 in excellent condition and indeed it was in great condition. Battery health was 87 but honestly the phone holds up well the whole day. I would advise y’all stay away from the private sellers. I only made sure I got it from Amazon meaning Amazon being the seller. You get a 90 day guarantee warranty but honestly the phone is in great shape. The only thing that sucks is the packaging but other than that I have no complaints.
+                      - generic [ref=e2094]:
+                        - generic [ref=e2095]:
+                          - generic [ref=e2096]: 3 people found this helpful
+                          - link "Mark Review As Helpful" [ref=e2100] [cursor=pointer]:
+                            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dcm_cr_dp_d_vote_lft%3Fie%3DUTF8%26csrfT%3DhGcmHDdrHK1nLY88CjFWhGmlAzFdy6WwUF%25252FYxs%25252FIh7AUAAAAAGnAEk8AAAAB%26reviewId%3DR3LZ8NR8MEGEXJ%23R3LZ8NR8MEGEXJ&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&marketPlaceId=ATVPDKIKX0DER&language=en&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                            - generic [ref=e2101]: Helpful
+                        - generic [ref=e2103]:
+                          - img [ref=e2104]
+                          - link "Report review by Steff cruz" [ref=e2106] [cursor=pointer]:
+                            - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hGcmHDdrHK1nLY88CjFWhGmlAzFdy6WwUF%2FYxs%2FIh7AUAAAAAGnAEk8AAAAB&reviewId=R3LZ8NR8MEGEXJ
+                            - text: Report
+                  - listitem [ref=e2107]:
+                    - generic [ref=e2110]:
+                      - link "Crow Mike" [ref=e2112] [cursor=pointer]:
+                        - /url: /gp/profile/amzn1.account.AEMC6JXN6X7NSVB4OIIMUHJEPRHQ
+                        - img [ref=e2115]
+                        - generic [ref=e2116]: Crow Mike
+                      - heading "5.0 out of 5 stars Works like a charm" [level=5] [ref=e2118]:
+                        - link "5.0 out of 5 stars Works like a charm" [ref=e2119] [cursor=pointer]:
+                          - /url: /gp/customer-reviews/R7TKQ0QO1VG54/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8
+                          - generic [ref=e2121]: 5.0 out of 5 stars
+                          - text: Works like a charm
+                      - heading "Reviewed in the United States on January 23, 2026" [level=6] [ref=e2122]
+                      - generic [ref=e2123]:
+                        - generic [ref=e2124]:
+                          - text: "Size: 128GB"
+                          - img [ref=e2125]
+                          - text: "Color: Black"
+                          - img [ref=e2126]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2127]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e2128]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2129] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2134]:
+                        - text: This phone was such a good deal and has worked flawlessly from the moment I turned it on
+                        - text: It looked brand new. The battery was that almost 100% and everything works as you would expect a brand new phone to work if you don’t care about having the newest and the latest and the greatest than this is a great way to own a quality, Apple product and pay way less.
+                        - text: They highly recommend you purchase your renewed iPhones here
+                      - generic [ref=e2135]:
+                        - generic [ref=e2136]:
+                          - generic [ref=e2137]: 13 people found this helpful
+                          - link "Mark Review As Helpful" [ref=e2141] [cursor=pointer]:
+                            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dcm_cr_dp_d_vote_lft%3Fie%3DUTF8%26csrfT%3DhPc7TtMWFxhBy4koXgo709Axxv8TrzihoulvSXakle%25252B%25252BAAAAAGnAEk8AAAAB%26reviewId%3DR7TKQ0QO1VG54%23R7TKQ0QO1VG54&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&marketPlaceId=ATVPDKIKX0DER&language=en&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                            - generic [ref=e2142]: Helpful
+                        - generic [ref=e2144]:
+                          - img [ref=e2145]
+                          - link "Report review by Crow Mike" [ref=e2147] [cursor=pointer]:
+                            - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hPc7TtMWFxhBy4koXgo709Axxv8TrzihoulvSXakle%2B%2BAAAAAGnAEk8AAAAB&reviewId=R7TKQ0QO1VG54
+                            - text: Report
+                  - listitem [ref=e2148]:
+                    - generic [ref=e2151]:
+                      - link "Hazel" [ref=e2153] [cursor=pointer]:
+                        - /url: /gp/profile/amzn1.account.AGK6YPANXCE6JK3WCRZCTXRGOWZA
+                        - img [ref=e2156]
+                        - generic [ref=e2157]: Hazel
+                      - heading "4.0 out of 5 stars Good phone - wrong color!" [level=5] [ref=e2159]:
+                        - link "4.0 out of 5 stars Good phone - wrong color!" [ref=e2160] [cursor=pointer]:
+                          - /url: /gp/customer-reviews/ROXVJYTXPD7K2/ref=cm_cr_dp_d_rvw_ttl?ie=UTF8
+                          - generic [ref=e2162]: 4.0 out of 5 stars
+                          - text: Good phone - wrong color!
+                      - heading "Reviewed in the United States on February 14, 2026" [level=6] [ref=e2163]
+                      - generic [ref=e2164]:
+                        - generic [ref=e2165]:
+                          - text: "Size: 256GB"
+                          - img [ref=e2166]
+                          - text: "Color: Blue"
+                          - img [ref=e2167]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2168]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e2169]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2170] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2175]: The phone worked great right out of the box and looks brand new. The only problem is I ordered a blue phone but the phone is white. The box even had a label that said “blue”. It’s not a big deal and I didn’t feel like going through the effort to return it and wait for a new one because my old phone was dying. Otherwise, the phone works as described.
+                      - generic [ref=e2176]:
+                        - generic [ref=e2177]:
+                          - generic [ref=e2178]: 4 people found this helpful
+                          - link "Mark Review As Helpful" [ref=e2182] [cursor=pointer]:
+                            - /url: https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dcm_cr_dp_d_vote_lft%3Fie%3DUTF8%26csrfT%3DhDnCR%25252FuC%25252BJSgme4HVO3hrbIEVYaDReWbAnRtak%25252FsgAzzAAAAAGnAEk8AAAAB%26reviewId%3DROXVJYTXPD7K2%23ROXVJYTXPD7K2&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&marketPlaceId=ATVPDKIKX0DER&language=en&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                            - generic [ref=e2183]: Helpful
+                        - generic [ref=e2185]:
+                          - img [ref=e2186]
+                          - link "Report review by Hazel" [ref=e2188] [cursor=pointer]:
+                            - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hDnCR%2FuC%2BJSgme4HVO3hrbIEVYaDReWbAnRtak%2FsgAzzAAAAAGnAEk8AAAAB&reviewId=ROXVJYTXPD7K2
+                            - text: Report
+                - generic [ref=e2190]:
+                  - separator [ref=e2191]
+                  - link "See more reviews" [ref=e2192] [cursor=pointer]:
+                    - /url: /product-reviews/B0CMPMY9ZZ/ref=cm_cr_dp_d_show_all_btm?ie=UTF8
+              - generic [ref=e2196]:
+                - generic [ref=e2197]:
+                  - heading "Top reviews from other countries" [level=3] [ref=e2198]
+                  - link "Translate all reviews to English" [ref=e2204] [cursor=pointer]:
+                    - /url: "#customerReviews"
+                - list [ref=e2207]:
+                  - listitem [ref=e2208]:
+                    - generic [ref=e2211]:
+                      - generic [ref=e2213]:
+                        - img [ref=e2216]
+                        - generic [ref=e2217]: Shane
+                      - heading "5.0 out of 5 stars Perfect phone." [level=5] [ref=e2219]:
+                        - generic [ref=e2221]: 5.0 out of 5 stars
+                        - generic [ref=e2222]: Perfect phone.
+                      - heading "Reviewed in Canada on March 9, 2026" [level=6] [ref=e2223]
+                      - generic [ref=e2224]:
+                        - generic [ref=e2225]:
+                          - text: "Size: 128GB"
+                          - img [ref=e2226]
+                          - text: "Color: Black"
+                          - img [ref=e2227]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2228]
+                          - text: "Product grade: Renewed"
+                        - img [ref=e2229]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2230] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2235]: I was sceptical about buying a new phone on Amazon but honestly this was awesome. I upgraded from an XR and the phone came basically brand new 114 charge cycles 100% battery health and was very easy to set up. Didn’t come with a single scratch either. Would highly recommend getting this.
+                      - link "Report review by Shane" [ref=e2240] [cursor=pointer]:
+                        - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hLclqrqWRgUIASprXn%2FwjSXKyjZTSk9njgrIuXPYXxMIAAAAAGnAEk8AAAAB&reviewId=R11TURY6TR67CF
+                        - text: Report
+                  - listitem [ref=e2241]:
+                    - generic [ref=e2244]:
+                      - generic [ref=e2246]:
+                        - img [ref=e2249]
+                        - generic [ref=e2250]: Diaz Fer
+                      - heading "5.0 out of 5 stars una excelente compra." [level=5] [ref=e2252]:
+                        - generic [ref=e2254]: 5.0 out of 5 stars
+                        - generic [ref=e2255]: una excelente compra.
+                      - heading "Reviewed in Mexico on February 13, 2026" [level=6] [ref=e2256]
+                      - generic [ref=e2257]:
+                        - generic [ref=e2258]:
+                          - text: "Size: 128GB"
+                          - img [ref=e2259]
+                          - text: "Color: Blue"
+                          - img [ref=e2260]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2261]
+                          - text: "Product grade: Renewed Premium"
+                        - img [ref=e2262]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2263] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2268]:
+                        - text: excelente equipo, pedí la versión premium y llego con batería al 100% solo dos cargas traía.
+                        - text: cero rayones de verdad parece nuevo. obviamente trae cargador genérico pero funcional.
+                        - text: dos meses de uso y todo funcionando como se espera.
+                      - generic [ref=e2269]:
+                        - link "Report review by Diaz Fer" [ref=e2273] [cursor=pointer]:
+                          - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hJnlnEvXEfSO8Z13REh7eBRkVJoava5smtGEh%2B5ubfqdAAAAAGnAEk8AAAAB&reviewId=R18AONHU3BP06R
+                          - text: Report
+                        - link "Translate review to English" [ref=e2276] [cursor=pointer]:
+                          - /url: "#customerReviews"
+                  - listitem [ref=e2277]:
+                    - generic [ref=e2280]:
+                      - generic [ref=e2282]:
+                        - img [ref=e2285]
+                        - generic [ref=e2286]: Terrymcp
+                      - heading "5.0 out of 5 stars Good phone" [level=5] [ref=e2288]:
+                        - generic [ref=e2290]: 5.0 out of 5 stars
+                        - generic [ref=e2291]: Good phone
+                      - heading "Reviewed in Canada on February 16, 2025" [level=6] [ref=e2292]
+                      - generic [ref=e2293]:
+                        - generic [ref=e2294]:
+                          - text: "Size: 128GB"
+                          - img [ref=e2295]
+                          - text: "Color: Yellow"
+                          - img [ref=e2296]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2297]
+                          - text: "Product grade: Renewed Premium"
+                        - img [ref=e2298]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2299] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2304]: It does what I need it to do
+                      - link "Report review by Terrymcp" [ref=e2309] [cursor=pointer]:
+                        - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hGnh5%2FZgczWXV%2BQSy3cckW3Ud2n1LOnIkAY1hHEPqODxAAAAAGnAEk8AAAAB&reviewId=R2N0FH506MLQYY
+                        - text: Report
+                  - listitem [ref=e2310]:
+                    - generic [ref=e2313]:
+                      - generic [ref=e2315]:
+                        - img [ref=e2318]
+                        - generic [ref=e2319]: Maggie
+                      - heading "4.0 out of 5 stars No glaring issues, 99% battery and miniscule cosmetic scuffs" [level=5] [ref=e2321]:
+                        - generic [ref=e2323]: 4.0 out of 5 stars
+                        - generic [ref=e2324]: No glaring issues, 99% battery and miniscule cosmetic scuffs
+                      - heading "Reviewed in Canada on April 30, 2025" [level=6] [ref=e2325]
+                      - generic [ref=e2326]:
+                        - generic [ref=e2327]:
+                          - text: "Size: 128GB"
+                          - img [ref=e2328]
+                          - text: "Color: Black"
+                          - img [ref=e2329]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2330]
+                          - text: "Product grade: Renewed Premium"
+                        - img [ref=e2331]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2332] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2337]: Great phone overall! It has a little chip on the bezel of one of the cameras that I didn't notice until I looked closely, but no cosmetic damage otherwise. It's on 99% battery health and 62 cycles - I was hoping for the 100% health I saw some other reviewers have, but 99% isn't bad by any means. I had no issues putting my sim card into the slot, no eSim necessary. I have been using my phone for about a day now, and have no issues so far.
+                      - link "Report review by Maggie" [ref=e2342] [cursor=pointer]:
+                        - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hHcAGWn7OMCokD5yZ8PQCOEZAEHWj7mejiVz90ycZSsUAAAAAGnAEk8AAAAB&reviewId=RVWNAZ8Z7J4SJ
+                        - text: Report
+                  - listitem [ref=e2343]:
+                    - generic [ref=e2346]:
+                      - generic [ref=e2348]:
+                        - img [ref=e2351]
+                        - generic [ref=e2352]: Edgar escobar
+                      - heading "5.0 out of 5 stars Excelente" [level=5] [ref=e2354]:
+                        - generic [ref=e2356]: 5.0 out of 5 stars
+                        - generic [ref=e2357]: Excelente
+                      - heading "Reviewed in Mexico on February 17, 2026" [level=6] [ref=e2358]
+                      - generic [ref=e2359]:
+                        - generic [ref=e2360]:
+                          - text: "Size: 128GB"
+                          - img [ref=e2361]
+                          - text: "Color: Black"
+                          - img [ref=e2362]
+                          - text: "Service provider: Unlocked"
+                          - img [ref=e2363]
+                          - text: "Product grade: Renewed Premium"
+                        - img [ref=e2364]
+                        - 'link "Verified Purchase: Learn more how customers reviews work on Amazon" [ref=e2365] [cursor=pointer]':
+                          - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?nodeId=G8UYX7LALQC8V9KA
+                          - text: Verified Purchase
+                      - generic [ref=e2370]: Excelente! llego con el 100% de bateria la verdad no lo esperaba y sin ningún rasguño ni daño, está nuevo.
+                      - generic [ref=e2371]:
+                        - link "Report review by Edgar escobar" [ref=e2375] [cursor=pointer]:
+                          - /url: /hz/reviews-render/report-review/ref=cm_cr_dp_d_report?csrfT=hLrCLh2bhE71lbti8lTz1wEwoxYgew63je5JS6HQimBsAAAAAGnAEk8AAAAB&reviewId=R349AW1VZRH5K4
+                          - text: Report
+                        - link "Translate review to English" [ref=e2378] [cursor=pointer]:
+                          - /url: "#customerReviews"
+                - generic [ref=e2379]:
+                  - separator [ref=e2380]
+                  - link "See more reviews" [ref=e2381] [cursor=pointer]:
+                    - /url: /product-reviews/B0CMPMY9ZZ/ref=cm_cr_dp_d_show_all_btm?ie=UTF8
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=e2386]:
+      - button "Back to top" [ref=e2387] [cursor=pointer]:
+        - generic [ref=e2388]: Back to top
+      - generic [ref=e2389]:
+        - generic [ref=e2390]:
+          - heading "Get to Know Us" [level=6] [ref=e2391]
+          - list [ref=e2392]:
+            - listitem [ref=e2393]:
+              - link "Careers" [ref=e2394] [cursor=pointer]:
+                - /url: https://www.amazon.jobs
+            - listitem [ref=e2395]:
+              - link "Blog" [ref=e2396] [cursor=pointer]:
+                - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=e2397]:
+              - link "About Amazon" [ref=e2398] [cursor=pointer]:
+                - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=e2399]:
+              - link "Investor Relations" [ref=e2400] [cursor=pointer]:
+                - /url: https://www.amazon.com/ir
+            - listitem [ref=e2401]:
+              - link "Amazon Devices" [ref=e2402] [cursor=pointer]:
+                - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+            - listitem [ref=e2403]:
+              - link "Amazon Science" [ref=e2404] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=e2406]:
+          - heading "Make Money with Us" [level=6] [ref=e2407]
+          - list [ref=e2408]:
+            - listitem [ref=e2409]:
+              - link "Sell products on Amazon" [ref=e2410] [cursor=pointer]:
+                - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+            - listitem [ref=e2411]:
+              - link "Sell on Amazon Business" [ref=e2412] [cursor=pointer]:
+                - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+            - listitem [ref=e2413]:
+              - link "Sell apps on Amazon" [ref=e2414] [cursor=pointer]:
+                - /url: https://developer.amazon.com
+            - listitem [ref=e2415]:
+              - link "Become an Affiliate" [ref=e2416] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.com/
+            - listitem [ref=e2417]:
+              - link "Advertise Your Products" [ref=e2418] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+            - listitem [ref=e2419]:
+              - link "Self-Publish with Us" [ref=e2420] [cursor=pointer]:
+                - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+            - listitem [ref=e2421]:
+              - link "Host an Amazon Hub" [ref=e2422] [cursor=pointer]:
+                - /url: https://go.thehub-amazon.com/amazon-hub-locker
+            - listitem [ref=e2423]:
+              - text: ›
+              - link "See More Make Money with Us" [ref=e2424] [cursor=pointer]:
+                - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+        - generic [ref=e2426]:
+          - heading "Amazon Payment Products" [level=6] [ref=e2427]
+          - list [ref=e2428]:
+            - listitem [ref=e2429]:
+              - link "Amazon Business Card" [ref=e2430] [cursor=pointer]:
+                - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+            - listitem [ref=e2431]:
+              - link "Shop with Points" [ref=e2432] [cursor=pointer]:
+                - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+            - listitem [ref=e2433]:
+              - link "Reload Your Balance" [ref=e2434] [cursor=pointer]:
+                - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+            - listitem [ref=e2435]:
+              - link "Amazon Currency Converter" [ref=e2436] [cursor=pointer]:
+                - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+        - generic [ref=e2438]:
+          - heading "Let Us Help You" [level=6] [ref=e2439]
+          - list [ref=e2440]:
+            - listitem [ref=e2441]:
+              - link "Amazon and COVID-19" [ref=e2442] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=GDFU3JS5AL6SYHRD&ref_=footer_covid
+            - listitem [ref=e2443]:
+              - link "Your Account" [ref=e2444] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=e2445]:
+              - link "Your Orders" [ref=e2446] [cursor=pointer]:
+                - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+            - listitem [ref=e2447]:
+              - link "Shipping Rates & Policies" [ref=e2448] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+            - listitem [ref=e2449]:
+              - link "Returns & Replacements" [ref=e2450] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=e2451]:
+              - link "Manage Your Content and Devices" [ref=e2452] [cursor=pointer]:
+                - /url: /gp/digital/fiona/manage?ref_=footer_myk
+            - listitem [ref=e2453]:
+              - link "Help" [ref=e2454] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+      - generic [ref=e2456]:
+        - link "Amazon US Home" [ref=e2459] [cursor=pointer]:
+          - /url: /?ref_=footer_logo
+        - generic [ref=e2462]:
+          - generic [ref=e2463]:
+            - link "Choose a language for shopping. Current selection is English." [ref=e2464] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=e2466]: English
+            - button "Expand to Change Language or Country" [ref=e2467] [cursor=pointer]
+          - link "$ USD - U.S. Dollar" [ref=e2468] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2FApple-iPhone-15-128GB-Black%2Fdp%2FB0CMPMY9ZZ%2Fref%3Dsr_1_1
+            - generic [ref=e2469]: $
+            - generic [ref=e2470]: USD - U.S. Dollar
+          - button "Choose a country/region for shopping. The current selection is United States." [ref=e2471] [cursor=pointer]:
+            - generic [ref=e2473]: United States
+      - navigation "More on Amazon" [ref=e2474]:
+        - generic "More on Amazon" [ref=e2475]:
+          - list [ref=e2476]:
+            - listitem [ref=e2477]:
+              - link "Amazon Music Stream millions of songs" [ref=e2478] [cursor=pointer]:
+                - /url: https://music.amazon.com?ref=dm_aff_amz_com
+                - heading "Amazon Music" [level=5] [ref=e2479]
+                - generic [ref=e2480]:
+                  - text: Stream millions
+                  - text: of songs
+            - listitem [ref=e2481]
+            - listitem [ref=e2482]:
+              - link "Amazon Ads Reach customers wherever they spend their time" [ref=e2483] [cursor=pointer]:
+                - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+                - heading "Amazon Ads" [level=5] [ref=e2484]
+                - generic [ref=e2485]:
+                  - text: Reach customers
+                  - text: wherever they
+                  - text: spend their time
+            - listitem [ref=e2486]
+            - listitem [ref=e2487]:
+              - link "6pm Score deals on fashion brands" [ref=e2488] [cursor=pointer]:
+                - /url: https://www.6pm.com
+                - heading "6pm" [level=5] [ref=e2489]
+                - generic [ref=e2490]:
+                  - text: Score deals
+                  - text: on fashion brands
+            - listitem [ref=e2491]
+            - listitem [ref=e2492]:
+              - link "AbeBooks Books, art & collectibles" [ref=e2493] [cursor=pointer]:
+                - /url: https://www.abebooks.com
+                - heading "AbeBooks" [level=5] [ref=e2494]
+                - generic [ref=e2495]:
+                  - text: Books, art
+                  - text: "& collectibles"
+            - listitem [ref=e2496]
+            - listitem [ref=e2497]:
+              - link "ACX Audiobook Publishing Made Easy" [ref=e2498] [cursor=pointer]:
+                - /url: https://www.acx.com/
+                - heading "ACX" [level=5] [ref=e2499]
+                - generic [ref=e2500]:
+                  - text: Audiobook Publishing
+                  - text: Made Easy
+            - listitem [ref=e2501]
+            - listitem [ref=e2502]:
+              - link "Sell on Amazon Start a Selling Account" [ref=e2503] [cursor=pointer]:
+                - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+                - heading "Sell on Amazon" [level=5] [ref=e2504]
+                - generic [ref=e2505]: Start a Selling Account
+            - listitem [ref=e2506]
+            - listitem [ref=e2507]:
+              - link "Veeqo Shipping Software Inventory Management" [ref=e2508] [cursor=pointer]:
+                - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+                - heading "Veeqo" [level=5] [ref=e2509]
+                - generic [ref=e2510]:
+                  - text: Shipping Software
+                  - text: Inventory Management
+          - list [ref=e2511]:
+            - listitem [ref=e2512]:
+              - link "Amazon Business Everything For Your Business" [ref=e2513] [cursor=pointer]:
+                - /url: /business?ref_=footer_retail_b2b
+                - heading "Amazon Business" [level=5] [ref=e2514]
+                - generic [ref=e2515]:
+                  - text: Everything For
+                  - text: Your Business
+            - listitem [ref=e2516]
+            - listitem [ref=e2517]:
+              - link "AmazonGlobal Ship Orders Internationally" [ref=e2518] [cursor=pointer]:
+                - /url: /gp/browse.html?node=230659011&ref_=footer_amazonglobal
+                - heading "AmazonGlobal" [level=5] [ref=e2519]
+                - generic [ref=e2520]:
+                  - text: Ship Orders
+                  - text: Internationally
+            - listitem [ref=e2521]
+            - listitem [ref=e2522]:
+              - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e2523] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=e2524]
+                - generic [ref=e2525]:
+                  - text: Scalable Cloud
+                  - text: Computing Services
+            - listitem [ref=e2526]
+            - listitem [ref=e2527]:
+              - link "Audible Listen to Books & Original Audio Performances" [ref=e2528] [cursor=pointer]:
+                - /url: https://www.audible.com
+                - heading "Audible" [level=5] [ref=e2529]
+                - generic [ref=e2530]:
+                  - text: Listen to Books & Original
+                  - text: Audio Performances
+            - listitem [ref=e2531]
+            - listitem [ref=e2532]:
+              - link "Box Office Mojo Find Movie Box Office Data" [ref=e2533] [cursor=pointer]:
+                - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+                - heading "Box Office Mojo" [level=5] [ref=e2534]
+                - generic [ref=e2535]:
+                  - text: Find Movie
+                  - text: Box Office Data
+            - listitem [ref=e2536]
+            - listitem [ref=e2537]:
+              - link "Goodreads Book reviews & recommendations" [ref=e2538] [cursor=pointer]:
+                - /url: https://www.goodreads.com
+                - heading "Goodreads" [level=5] [ref=e2539]
+                - generic [ref=e2540]:
+                  - text: Book reviews
+                  - text: "& recommendations"
+            - listitem [ref=e2541]
+            - listitem [ref=e2542]:
+              - link "IMDb Movies, TV & Celebrities" [ref=e2543] [cursor=pointer]:
+                - /url: https://www.imdb.com
+                - heading "IMDb" [level=5] [ref=e2544]
+                - generic [ref=e2545]:
+                  - text: Movies, TV
+                  - text: "& Celebrities"
+          - list [ref=e2546]:
+            - listitem [ref=e2547]:
+              - link "IMDbPro Get Info Entertainment Professionals Need" [ref=e2548] [cursor=pointer]:
+                - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+                - heading "IMDbPro" [level=5] [ref=e2549]
+                - generic [ref=e2550]:
+                  - text: Get Info Entertainment
+                  - text: Professionals Need
+            - listitem [ref=e2551]
+            - listitem [ref=e2552]:
+              - link "Kindle Direct Publishing Indie Digital & Print Publishing Made Easy" [ref=e2553] [cursor=pointer]:
+                - /url: https://kdp.amazon.com
+                - heading "Kindle Direct Publishing" [level=5] [ref=e2554]
+                - generic [ref=e2555]:
+                  - text: Indie Digital & Print Publishing
+                  - text: Made Easy
+            - listitem [ref=e2556]
+            - listitem [ref=e2557]:
+              - link "Prime Video Direct Video Distribution Made Easy" [ref=e2558] [cursor=pointer]:
+                - /url: https://videodirect.amazon.com/home/landing
+                - heading "Prime Video Direct" [level=5] [ref=e2559]
+                - generic [ref=e2560]:
+                  - text: Video Distribution
+                  - text: Made Easy
+            - listitem [ref=e2561]
+            - listitem [ref=e2562]:
+              - link "Shopbop Designer Fashion Brands" [ref=e2563] [cursor=pointer]:
+                - /url: https://www.shopbop.com
+                - heading "Shopbop" [level=5] [ref=e2564]
+                - generic [ref=e2565]:
+                  - text: Designer
+                  - text: Fashion Brands
+            - listitem [ref=e2566]
+            - listitem [ref=e2567]:
+              - link "Woot! Deals and Shenanigans" [ref=e2568] [cursor=pointer]:
+                - /url: https://www.woot.com/
+                - heading "Woot!" [level=5] [ref=e2569]
+                - generic [ref=e2570]:
+                  - text: Deals and
+                  - text: Shenanigans
+            - listitem [ref=e2571]
+            - listitem [ref=e2572]:
+              - link "Zappos Shoes & Clothing" [ref=e2573] [cursor=pointer]:
+                - /url: https://www.zappos.com
+                - heading "Zappos" [level=5] [ref=e2574]
+                - generic [ref=e2575]:
+                  - text: Shoes &
+                  - text: Clothing
+            - listitem [ref=e2576]
+            - listitem [ref=e2577]:
+              - link "Ring Smart Home Security Systems" [ref=e2578] [cursor=pointer]:
+                - /url: https://ring.com
+                - heading "Ring" [level=5] [ref=e2579]
+                - generic [ref=e2580]:
+                  - text: Smart Home
+                  - text: Security Systems
+          - list [ref=e2581]:
+            - listitem [ref=e2582]
+            - listitem [ref=e2583]
+            - listitem [ref=e2584]:
+              - link "eero WiFi Stream 4K Video in Every Room" [ref=e2585] [cursor=pointer]:
+                - /url: https://eero.com/
+                - heading "eero WiFi" [level=5] [ref=e2586]
+                - generic [ref=e2587]:
+                  - text: Stream 4K Video
+                  - text: in Every Room
+            - listitem [ref=e2588]
+            - listitem [ref=e2589]:
+              - link "Blink Smart Security for Every Home" [ref=e2590] [cursor=pointer]:
+                - /url: https://blinkforhome.com/?ref=nav_footer
+                - heading "Blink" [level=5] [ref=e2591]
+                - generic [ref=e2592]:
+                  - text: Smart Security
+                  - text: for Every Home
+            - listitem [ref=e2593]
+            - listitem [ref=e2594]:
+              - link "Neighbors App Real-Time Crime & Safety Alerts" [ref=e2595] [cursor=pointer]:
+                - /url: https://shop.ring.com/pages/neighbors-app
+                - heading "Neighbors App" [level=5] [ref=e2596]
+                - generic [ref=e2597]:
+                  - text: Real-Time Crime
+                  - text: "& Safety Alerts"
+            - listitem [ref=e2598]
+            - listitem [ref=e2599]:
+              - link "Amazon Subscription Boxes Top subscription boxes – right to your door" [ref=e2600] [cursor=pointer]:
+                - /url: /gp/browse.html?node=14498690011&ref_=amzn_nav_ftr_swa
+                - heading "Amazon Subscription Boxes" [level=5] [ref=e2601]
+                - generic [ref=e2602]: Top subscription boxes – right to your door
+            - listitem [ref=e2603]
+            - listitem [ref=e2604]:
+              - link "PillPack Pharmacy Simplified" [ref=e2605] [cursor=pointer]:
+                - /url: https://www.pillpack.com
+                - heading "PillPack" [level=5] [ref=e2606]
+                - generic [ref=e2607]: Pharmacy Simplified
+            - listitem [ref=e2608]
+            - listitem [ref=e2609]
+      - generic [ref=e2610]:
+        - list [ref=e2611]:
+          - listitem [ref=e2612]:
+            - link "Conditions of Use" [ref=e2613] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+          - listitem [ref=e2614]:
+            - link "Privacy Notice" [ref=e2615] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ&ref_=footer_privacy
+          - listitem [ref=e2616]:
+            - link "Consumer Health Data Privacy Disclosure" [ref=e2617] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+          - listitem [ref=e2618]:
+            - link "Your Ads Privacy Choices" [ref=e2619] [cursor=pointer]:
+              - /url: /privacyprefs?ref_=footer_iba
+          - listitem [ref=e2620]
+        - generic [ref=e2622]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=e2624]:
+      - iframe [ref=f7e2]:
+        - generic [active]:
+          - img [ref=f8e1]
+          - img [ref=f8e2]
+          - img [ref=f8e3]
+          - img [ref=f8e4]
+          - img [ref=f8e5]
+          - img [ref=f8e6]
+  - generic: "Test: amzn-nv-flyout-healthy-choice"
+  - generic: "Test: nav-rufus-disc-txt"
+  - generic: "Test: a-truncate-cut"
+  - generic: "Test: sp-cc-wrapper"
+  - generic: "Test: .mo-wp"
+  - generic: "Test: .a-image-container"
+  - generic: "Test: sp-cc"
+  - generic: "Test: .amzn-box-inner"
+  - generic: "Test: .js-order-card"
+  - generic: "Test: pldn-deep-link"
+  - generic: "Test: add-to-cart-btn"
+  - generic: "Test: amzn-nav-app-banner-container"
+  - generic: "Test: .sparkle-container"
